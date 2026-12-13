@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ludothèque</title>
+<meta name="description" content="Tous les jeux de la ludothèque : recherche, thématiques et fiches.">
+<meta name="theme-color" content="#2b2118">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f0e6; --card:#fffdf8; --ink:#2b2118; --muted:#7a6a58; --line:#e6dccb;
+  --accent:#c2522d; --accent-soft:#f3dccf; --chip:#efe5d4;
+  --radius:16px; --shadow:0 1px 2px rgba(43,33,24,.06),0 6px 20px rgba(43,33,24,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;letter-spacing:-.01em}
+
+/* En-tête */
+header{padding:28px 16px 8px;max-width:1100px;margin:0 auto}
+header h1{font-size:clamp(28px,6vw,42px);font-weight:800}
+header p{margin:4px 0 0;color:var(--muted)}
+
+/* Barre collante : recherche + filtres */
+.bar{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 85%,rgba(246,240,230,0));padding:10px 16px 14px}
+.bar-in{max-width:1100px;margin:0 auto}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 16px;box-shadow:var(--shadow)}
+.search input{flex:1;border:0;outline:0;background:transparent;font:inherit;padding:10px 0;min-width:0}
+.search button{border:0;background:var(--chip);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.search button:hover{background:var(--accent-soft)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;cursor:pointer;font-size:14px;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row2{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:14px;color:var(--muted)}
+.row2 .chip{padding:5px 11px;font-size:13px}
+.lbl{margin-right:2px}
+
+/* Grille */
+main{max-width:1100px;margin:0 auto;padding:4px 16px 60px}
+.count{color:var(--muted);font-size:14px;margin:4px 2px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.count button{border:0;background:none;color:var(--accent);cursor:pointer;font-weight:600;padding:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;text-align:left;padding:0;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.thumb{aspect-ratio:1/1;background:var(--chip);display:grid;place-items:center;position:relative;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:contain;background:#fff}
+.ph{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:44px;color:#fff;width:100%;height:100%;display:grid;place-items:center}
+.badge{position:absolute;top:8px;right:8px;background:var(--ink);color:#fff;font-size:12px;border-radius:999px;padding:2px 8px}
+.card .txt{padding:10px 12px 12px}
+.card h3{font-size:16px;line-height:1.25;font-weight:600}
+.meta{font-size:13px;color:var(--muted);margin-top:4px}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+
+/* Fiche */
+dialog{border:0;padding:0;width:min(720px,100%);max-width:100%;max-height:100%;height:100%;margin:0 auto;background:var(--bg);color:var(--ink)}
+@media(min-width:760px){dialog{height:auto;max-height:92vh;margin:4vh auto;border-radius:20px}}
+dialog::backdrop{background:rgba(43,33,24,.55)}
+.sheet{padding:0 0 32px}
+.close{position:sticky;top:0;display:flex;justify-content:flex-end;padding:10px;z-index:2}
+.close button{border:0;background:var(--card);border-radius:999px;width:40px;height:40px;font-size:22px;cursor:pointer;box-shadow:var(--shadow)}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 16px;margin-top:-50px}
+.pics figure{margin:0;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.pics img{aspect-ratio:4/3;width:100%;object-fit:cover;display:block;background:#fff}
+.pics .ph{aspect-ratio:4/3;height:auto;font-size:40px}
+.pics figcaption{font-size:12px;color:var(--muted);padding:6px 10px}
+.body{padding:18px 20px 0}
+.body h2{font-size:28px;line-height:1.15}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:14px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.tag{background:var(--accent-soft);color:#7d2f14;border-radius:999px;padding:3px 10px;font-size:13px;cursor:pointer;border:0}
+.body h3{font-size:18px;margin:20px 0 6px}
+.body p{margin:0}
+.ext{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ext li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.ext b{display:block}
+.ext span{font-size:14px;color:var(--muted)}
+.todo{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px;color:var(--muted);margin-top:16px}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:13px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ludothèque</h1>
+  <p id="sub">Chargement…</p>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <div class="search">
+    <span aria-hidden="true">🔎</span>
+    <input id="q" type="search" placeholder="Chercher un jeu, une extension…" autocomplete="off" aria-label="Rechercher">
+    <button id="rand" type="button" title="Tirer un jeu au hasard parmi la sélection">🎲 Au hasard</button>
+  </div>
+  <div class="chips" id="themes" role="group" aria-label="Thématiques"></div>
+  <div class="row2">
+    <span class="lbl">Nous sommes</span><span id="players" class="chips" style="padding:0"></span>
+  </div>
+</div></div>
+
+<main>
+  <div class="count"><span id="count"></span><button id="reset" type="button" hidden>Tout effacer</button></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>Aucun jeu ne correspond. Essaie un autre mot ou retire un filtre.</div>
+</main>
+
+<footer>Données de jeu : <a href="https://boardgamegeek.com" target="_blank" rel="noopener">BoardGameGeek</a>. Images : leurs auteurs respectifs.</footer>
+
+<dialog id="dlg" aria-label="Fiche du jeu"><div class="sheet" id="sheet"></div></dialog>
+
+<script>
+// Thématiques : certaines sont calculées (nombre de joueurs, durée), les autres viennent des données
+const THEMES = [
+  {id:"duo",      label:"À deux",           test:g=>g.joueurs&&g.joueurs[1]===2},
+  {id:"rapide",   label:"Parties rapides",  test:g=>g.duree&&g.duree[1]<=30},
+  {id:"ambiance", label:"Ambiance"},
+  {id:"coop",     label:"Coopératif"},
+  {id:"plis",     label:"Jeu de plis"},
+  {id:"enquete",  label:"Enquête & escape"},
+  {id:"horreur",  label:"Horreur"},
+  {id:"bluff",    label:"Bluff"},
+  {id:"famille",  label:"Famille"},
+  {id:"strategie",label:"Stratégie"},
+  {id:"groupe",   label:"Grand groupe (7+)",test:g=>g.joueurs&&g.joueurs[1]>=7},
+];
+const PLAYERS = [1,2,3,4,5,6,7,8];
+const COLORS = ["#c2522d","#3d6b5a","#5b4b8a","#b5832a","#2f5d8a","#8a3d5b","#4f6b2f","#7a4b2a"];
+
+let pushed = false, JEUX = [], state = {q:"", themes:new Set(), players:null};
+const $ = s => document.querySelector(s);
+const norm = s => (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+
+// Recherche tolérante : sous-chaîne, puis similarité par trigrammes pour les fautes de frappe
+function trigrams(s){ s="  "+s+" "; const t=new Set(); for(let i=0;i<s.length-2;i++) t.add(s.slice(i,i+3)); return t; }
+function sim(a,b){ const A=trigrams(a),B=trigrams(b); let n=0; A.forEach(x=>{if(B.has(x))n++}); return n/Math.max(A.size,B.size); }
+function score(g,q){
+  if(!q) return 1;
+  const words = q.split(" ");
+  const hay = g._hay;
+  if(words.every(w=>hay.includes(w))) return 2;
+  let best=0; for(const h of g._names){ best=Math.max(best,sim(q,h)); for(const w of h.split(" ")) best=Math.max(best,sim(q,w)); }
+  return best>=0.45 ? best : 0;
+}
+function hasTheme(g,id){ const t=THEMES.find(x=>x.id===id); return t.test ? t.test(g) : (g.themes||[]).includes(id); }
+function fmtP(g){ if(!g.joueurs) return null; const [a,b]=g.joueurs; return a===b?`${a} joueur${a>1?"s":""}`:`${a} à ${b} joueurs`; }
+function fmtD(g){ if(!g.duree) return null; const [a,b]=g.duree; return a===b?`${a} min`:`${a} à ${b} min`; }
+function color(id){ let h=0; for(const c of id) h=(h*31+c.charCodeAt(0))>>>0; return COLORS[h%COLORS.length]; }
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function ph(g){ return `<div class="ph" style="background:${color(g.id)}">${esc(g.titre.replace(/^(le|la|les|l'|the)\s*/i,"").charAt(0).toUpperCase())}</div>`; }
+
+function filtered(){
+  const q = norm(state.q);
+  return JEUX.map(g=>({g,s:score(g,q)}))
+    .filter(({g,s})=> s>0
+      && [...state.themes].every(t=>hasTheme(g,t))
+      && (state.players==null || (g.joueurs && g.joueurs[0]<=state.players && g.joueurs[1]>=state.players)))
+    .sort((a,b)=> b.s-a.s || a.g._sort.localeCompare(b.g._sort,'fr',{numeric:true}))
+    .map(x=>x.g);
+}
+
+function render(){
+  const list = filtered();
+  $("#grid").innerHTML = list.map(g=>{
+    const meta = [fmtP(g),fmtD(g)].filter(Boolean).join(" · ") || "Fiche à venir";
+    const img = g.img_boite ? `<img src="${esc(g.img_boite)}" alt="" loading="lazy">` : ph(g);
+    const n = g.extensions.length;
+    return `<button class="card" data-id="${g.id}">
+      <div class="thumb">${img}${n?`<span class="badge">+${n} ext.</span>`:""}</div>
+      <div class="txt"><h3>${esc(g.titre)}</h3><div class="meta">${meta}</div></div></button>`;
+  }).join("");
+  $("#empty").hidden = list.length>0;
+  const active = state.q || state.themes.size || state.players!=null;
+  $("#count").textContent = active ? `${list.length} jeu${list.length>1?"x":""} sur ${JEUX.length}` : `${JEUX.length} jeux`;
+  $("#reset").hidden = !active;
+  document.querySelectorAll("#themes .chip").forEach(b=>b.setAttribute("aria-pressed",state.themes.has(b.dataset.t)));
+  document.querySelectorAll("#players .chip").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.p===state.players)));
+}
+
+function openGame(id, push=true){
+  const g = JEUX.find(x=>x.id===id); if(!g) return;
+  const facts = [fmtP(g)&&"👥 "+fmtP(g), fmtD(g)&&"⏱ "+fmtD(g), g.age&&"🎂 dès "+g.age+" ans"].filter(Boolean);
+  const tags = THEMES.filter(t=>hasTheme(g,t.id));
+  const pic = (src,cap) => `<figure>${src?`<img src="${esc(src)}" alt="${esc(cap+" : "+g.titre)}" loading="lazy">`:ph(g)}<figcaption>${cap}</figcaption></figure>`;
+  $("#sheet").innerHTML = `
+    <div class="close"><button type="button" aria-label="Fermer" onclick="closeGame()">×</button></div>
+    <div class="pics">${pic(g.img_boite,"La boîte")}${pic(g.img_jeu,"En place")}</div>
+    <div class="body">
+      <h2>${esc(g.titre)}</h2>
+      ${facts.length?`<div class="facts">${facts.map(f=>`<span class="fact">${f}</span>`).join("")}</div>`:""}
+      ${tags.length?`<div class="tags">${tags.map(t=>`<button class="tag" onclick="pickTheme('${t.id}')">${t.label}</button>`).join("")}</div>`:""}
+      ${g.resume?`<h3>En bref</h3><p>${esc(g.resume)}</p>`:""}
+      ${g.tour?`<h3>Un tour de jeu</h3><p>${esc(g.tour)}</p>`:""}
+      ${!g.resume?`<div class="todo">La fiche détaillée de ce jeu arrive bientôt.</div>`:""}
+      ${g.extensions.length?`<h3>Extensions${g.extensions.length>1?" ("+g.extensions.length+")":""}</h3>
+        <ul class="ext">${g.extensions.map(e=>`<li><b>${esc(e.titre)}</b>${e.desc?`<span>${esc(e.desc)}</span>`:""}</li>`).join("")}</ul>`:""}
+    </div>`;
+  const d = $("#dlg"); if(!d.open) d.showModal(); d.scrollTop=0;
+  if(push){ history.pushState({id},"","#"+id); pushed=true; }
+}
+function closeGame(){ if(pushed){ pushed=false; history.back(); } else $("#dlg").close(); }
+function pickTheme(t){ state.themes=new Set([t]); state.q=""; $("#q").value=""; closeGame(); render(); window.scrollTo({top:0}); }
+
+window.addEventListener("popstate",()=>{ const id=location.hash.slice(1); if(id) openGame(id,false); else if($("#dlg").open){ pushed=false; $("#dlg").close(); } });
+$("#dlg").addEventListener("close",()=>{ if(location.hash) history.replaceState(null,"",location.pathname+location.search); });
+$("#dlg").addEventListener("click",e=>{ if(e.target.id==="dlg") closeGame(); });
+
+$("#q").addEventListener("input",e=>{ state.q=e.target.value; render(); });
+$("#grid").addEventListener("click",e=>{ const c=e.target.closest(".card"); if(c) openGame(c.dataset.id); });
+$("#reset").addEventListener("click",()=>{ state={q:"",themes:new Set(),players:null}; $("#q").value=""; render(); });
+$("#rand").addEventListener("click",()=>{ const l=filtered(); if(l.length) openGame(l[Math.floor(Math.random()*l.length)].id); });
+
+$("#themes").innerHTML = THEMES.map(t=>`<button class="chip" data-t="${t.id}" aria-pressed="false">${t.label}</button>`).join("");
+$("#themes").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; const t=b.dataset.t; state.themes.has(t)?state.themes.delete(t):state.themes.add(t); render(); });
+$("#players").innerHTML = PLAYERS.map(p=>`<button class="chip" data-p="${p}" aria-pressed="false">${p===8?"8+":p}</button>`).join("");
+$("#players").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; const p=+b.dataset.p; state.players = state.players===p?null:p; render(); });
+
+fetch("data/jeux.json",{cache:"no-cache"}).then(r=>r.json()).then(data=>{
+  JEUX = data.map(g=>{
+    const names=[g.titre,...(g.alias||[]),...g.extensions.map(e=>e.titre)].map(norm);
+    return {...g,_names:names,_hay:names.join(" | "),_sort:norm(g.titre)};
+  });
+  const nExt = JEUX.reduce((n,g)=>n+g.extensions.length,0);
+  $("#sub").textContent = `${JEUX.length} jeux et ${nExt} extensions. Cherche un titre ou pioche une thématique.`;
+  render();
+  const id=location.hash.slice(1); if(id) openGame(id,false);
+}).catch(()=>{ $("#sub").textContent="Impossible de charger la liste des jeux."; });
+</script>
+</body>
+</html>
