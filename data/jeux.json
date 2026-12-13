@@ -14,7 +14,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "6-qui-surprend",
@@ -32,7 +33,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "7-wonders-duel",
@@ -64,7 +66,8 @@
   "tour": "Tu prends une carte accessible dans la pyramide du centre, puis tu la construis, tu la défausses contre de l'argent, ou tu t'en sers pour bâtir une merveille. Attention : chaque carte prise peut en dévoiler une meilleure pour l'adversaire.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 2.2
  },
  {
   "id": "a-fake-artist-goes-to-new-york",
@@ -79,7 +82,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "abyss",
@@ -94,7 +98,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "aftermath",
@@ -109,7 +114,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "agricola",
@@ -124,7 +130,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "alice-is-missing",
@@ -139,7 +146,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "alma-mater",
@@ -154,7 +162,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "ark-nova",
@@ -169,7 +178,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "azul",
@@ -193,7 +203,8 @@
   "tour": "À ton tour, tu prends toutes les tuiles d'une même couleur sur un présentoir (le reste part au centre) ou au centre de la table, puis tu les ranges sur une ligne de ton plateau. En fin de manche, chaque ligne complète envoie une tuile sur ton mur et rapporte des points selon ses voisines.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 1.8
  },
  {
   "id": "betrayal-at-house-on-the-hill",
@@ -217,7 +228,8 @@
   "tour": "Tu te déplaces, tu découvres une nouvelle pièce et tu appliques ce qu'elle déclenche (événement, objet ou présage). Chaque présage peut lancer la Hantise : on consulte alors le livret, le traître lit le sien en secret, et la partie devient une confrontation.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 2.4
  },
  {
   "id": "blanc-manger-coco",
@@ -232,7 +244,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "bomb-busters",
@@ -247,7 +260,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "brazil-imperial",
@@ -262,7 +276,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "canvas",
@@ -277,7 +292,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "carcassonne",
@@ -311,7 +327,8 @@
   "tour": "Tu pioches une tuile et tu la poses en continuité du paysage. Tu peux ensuite y poser un de tes meeples. Quand une ville, une route ou une abbaye est terminée, elle rapporte des points et tu récupères ton meeple.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 1.9
  },
  {
   "id": "carro-combo",
@@ -326,7 +343,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "cartographers",
@@ -341,7 +359,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "cerbere",
@@ -358,7 +377,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "chateau-combo",
@@ -373,7 +393,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "citadelles",
@@ -388,7 +409,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "codex-naturalis",
@@ -405,7 +427,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "comanautes",
@@ -420,7 +443,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "concept",
@@ -435,7 +459,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "convoi-express",
@@ -450,7 +475,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "cryptide",
@@ -465,7 +491,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "daimyo-la-renaissance-de-l-empire",
@@ -480,7 +507,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dany",
@@ -495,7 +523,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "daydream",
@@ -510,7 +539,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dead-of-winter-a-la-croisee-des-chemins",
@@ -525,7 +555,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "deep-blue",
@@ -540,7 +571,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "delit-de-facies",
@@ -555,7 +587,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "detective-a-modern-crime-board-game",
@@ -570,7 +603,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "detective-club",
@@ -585,7 +619,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dice-theme-park",
@@ -600,7 +635,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange",
@@ -615,7 +651,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dice-throne-marvel-scarlet-witch-thor-loki-spider-man",
@@ -630,7 +667,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dice-throne-saison-1-moine-vs-paladin",
@@ -648,7 +686,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dig-your-way-out",
@@ -663,7 +702,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dix",
@@ -678,7 +718,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dj-set",
@@ -693,7 +734,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "dominion",
@@ -708,7 +750,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "duck-cover",
@@ -725,7 +768,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "enigma",
@@ -740,7 +784,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "enquetes-a-los-angeles",
@@ -755,7 +800,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "escape-tales-the-awakening",
@@ -770,7 +816,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "esquisse-8-joueurs",
@@ -785,7 +832,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "exploding-kittens-party-pack",
@@ -800,7 +848,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "fantasy-realms",
@@ -815,7 +864,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "fiesta-de-los-muertos",
@@ -830,7 +880,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "five-tribes",
@@ -845,7 +896,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "flip-7",
@@ -860,7 +912,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "flotilla",
@@ -875,7 +928,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "fog-of-love",
@@ -890,7 +944,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "fort",
@@ -905,7 +960,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "full-metal-planete",
@@ -920,7 +976,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "galaxy-trucker",
@@ -935,7 +992,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "galerapagos",
@@ -950,7 +1008,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "glasgow",
@@ -965,7 +1024,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "gloomhaven",
@@ -980,7 +1040,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "gods-love-dinosaurs",
@@ -995,7 +1056,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "greenville-1989",
@@ -1012,7 +1074,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "gutenberg",
@@ -1027,7 +1090,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "happy-city",
@@ -1042,7 +1106,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "harry-potter-bataille-a-poudlard",
@@ -1057,7 +1122,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "hidden-leaders",
@@ -1072,7 +1138,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "hit",
@@ -1087,7 +1154,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "hit-extreme",
@@ -1102,7 +1170,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "hula-hoo",
@@ -1117,7 +1186,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "humanity",
@@ -1132,7 +1202,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "iki",
@@ -1147,7 +1218,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "isle-of-skye",
@@ -1162,7 +1234,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "it-s-a-wonderful-world",
@@ -1187,7 +1260,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "jaipur",
@@ -1202,7 +1276,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "jamaica",
@@ -1217,7 +1292,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "k3",
@@ -1236,7 +1312,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "khora-l-apogee-d-un-empire",
@@ -1253,7 +1330,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "king-of-tokyo-dark-edition",
@@ -1268,7 +1346,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "kitara",
@@ -1283,7 +1362,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "kosmopoli-t",
@@ -1300,7 +1380,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "kronologic-paris-1920",
@@ -1317,7 +1398,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "l-auberge-sanglante",
@@ -1332,7 +1414,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "l-insondable",
@@ -1347,7 +1430,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "la-baie-des-marchands",
@@ -1362,7 +1446,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "las-vegas",
@@ -1377,7 +1462,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "le-dilemme-du-roi",
@@ -1394,7 +1480,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "le-roi-des-12",
@@ -1409,7 +1496,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "le-trone-de-fer-b-twix",
@@ -1424,7 +1512,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "les-chateaux-de-bourgogne",
@@ -1439,7 +1528,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "les-loups-garous-de-thiercelieux-best-of",
@@ -1458,7 +1548,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "les-petites-bourgades",
@@ -1473,7 +1564,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "les-ruines-perdues-de-narak",
@@ -1491,7 +1583,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "ligretto",
@@ -1506,7 +1599,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "little-town",
@@ -1521,7 +1615,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "llama-land",
@@ -1538,7 +1633,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "loading",
@@ -1553,7 +1649,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "longueur-d-onde",
@@ -1568,7 +1665,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "lost-cities-le-duel",
@@ -1583,7 +1681,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "loups-garous-pour-une-nuit",
@@ -1598,7 +1697,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "love-letter",
@@ -1622,7 +1722,8 @@
   "tour": "Tu as une carte en main, tu en pioches une et tu en joues une des deux. Chaque personnage a un pouvoir : deviner la carte d'un adversaire, comparer vos mains, se protéger… Le dernier en lice, ou celui qui a la carte la plus forte à la fin, gagne la manche.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 1.2
  },
  {
   "id": "mafia-de-cuba",
@@ -1637,7 +1738,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "maracaibo",
@@ -1652,7 +1754,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "mes-amis-sont",
@@ -1667,7 +1770,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "micromacro-crime-city-2-full-house",
@@ -1684,7 +1788,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "minuit-meurtre-en-mer",
@@ -1699,7 +1804,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "mission-pas-possible",
@@ -1716,7 +1822,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "moon-colony-bloodbath",
@@ -1731,7 +1838,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "mot-malin",
@@ -1748,7 +1856,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "mysterium",
@@ -1773,7 +1882,8 @@
   "tour": "Le fantôme distribue à chaque médium une ou plusieurs cartes Vision censées évoquer un suspect, puis un lieu, puis l'arme. Les médiums discutent, devinent, et avancent sur leur piste. Tout le monde doit finir avant le septième coup d'horloge.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 1.9
  },
  {
   "id": "near-and-far",
@@ -1788,7 +1898,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "nouvelles-contrees",
@@ -1803,7 +1914,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "ole-guacamole",
@@ -1818,7 +1930,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "oltree",
@@ -1833,7 +1946,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "operation-zebre",
@@ -1848,7 +1962,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "oriflamme",
@@ -1863,7 +1978,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "orleans",
@@ -1882,7 +1998,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "paleo",
@@ -1901,7 +2018,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "palm-island",
@@ -1916,7 +2034,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "paris-new-eden",
@@ -1931,7 +2050,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "parks",
@@ -1946,7 +2066,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "perspectives",
@@ -1961,7 +2082,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "pessoa",
@@ -1976,7 +2098,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "petits-meurtres-faits-divers",
@@ -1991,7 +2114,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "pili-pili",
@@ -2006,7 +2130,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "port-royal",
@@ -2021,7 +2146,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "port-royal-big-box",
@@ -2036,7 +2162,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "presages",
@@ -2051,7 +2178,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "q-e-quantitative-easing",
@@ -2069,7 +2197,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "res-arcana",
@@ -2084,7 +2213,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "revelations",
@@ -2099,7 +2229,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "ricochet-a-la-poursuite-du-comte-courant",
@@ -2114,7 +2245,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "riftforce",
@@ -2129,7 +2261,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "romeo-et-juliette",
@@ -2144,7 +2277,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "root",
@@ -2159,7 +2293,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "schotten-totten",
@@ -2176,7 +2311,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "scythe",
@@ -2195,7 +2331,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "sea-salt-paper",
@@ -2210,7 +2347,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "seasons",
@@ -2232,7 +2370,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "secret-hitler",
@@ -2247,7 +2386,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "shadow-house-mascarade",
@@ -2265,7 +2405,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "shadows-amsterdam",
@@ -2280,7 +2421,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "similo-contes",
@@ -2295,7 +2437,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "skull-king",
@@ -2319,7 +2462,8 @@
   "tour": "Chaque manche, on reçoit une carte de plus que la précédente. Tout le monde annonce en même temps le nombre de plis qu'il pense faire, puis on joue les plis. Pari réussi : points. Raté : malus.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 1.7
  },
  {
   "id": "sky-team",
@@ -2334,7 +2478,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "skyjo",
@@ -2357,7 +2502,8 @@
   "tour": "Tu pioches (dans la pioche ou la défausse) et tu remplaces une de tes cartes, ou tu défausses et retournes une carte cachée. Trois cartes identiques dans une colonne disparaissent. Quand quelqu'un a tout retourné, dernier tour pour les autres.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 1.1
  },
  {
   "id": "small-world-of-warcraft",
@@ -2374,7 +2520,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "space-gate-odyssey",
@@ -2389,7 +2536,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "spicy",
@@ -2404,7 +2552,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "splendor-marvel",
@@ -2419,7 +2568,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "spy-club",
@@ -2434,7 +2584,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "star-realms",
@@ -2449,7 +2600,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "stranger-things-attack-of-the-mind-flayer",
@@ -2464,7 +2616,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "sucre-ou-sale",
@@ -2481,7 +2634,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "sur-une-echelle-de-1-a-t-rex",
@@ -2496,7 +2650,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "sushi-go",
@@ -2511,7 +2666,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "symbiose",
@@ -2526,7 +2682,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "t-i-m-e-stories",
@@ -2560,7 +2717,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "tag-team",
@@ -2575,7 +2733,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "terraforming-mars",
@@ -2594,7 +2753,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "the-crew-la-quete-de-la-planete-nine",
@@ -2618,7 +2778,8 @@
   "tour": "Chaque mission attribue des tâches : tel joueur doit remporter le pli contenant telle carte. On joue les plis normalement, mais on n'a pas le droit de parler de ses cartes, sauf une fois par mission pour en montrer une.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 2.0
  },
  {
   "id": "the-gang",
@@ -2633,7 +2794,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "the-mind",
@@ -2648,7 +2810,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "tichu",
@@ -2663,7 +2826,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "tiny-epic-dinosaurs",
@@ -2680,7 +2844,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "top-ten",
@@ -2695,7 +2860,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "toy-battle",
@@ -2710,7 +2876,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "trek-12",
@@ -2725,7 +2892,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "tres-fute",
@@ -2740,7 +2908,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "trio",
@@ -2755,7 +2924,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "ttmc-tu-te-mets-combien",
@@ -2772,7 +2942,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "two-rooms-and-a-boom",
@@ -2789,7 +2960,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "under-falling-skies",
@@ -2804,7 +2976,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "unlock",
@@ -2842,7 +3015,8 @@
   "tour": "On fouille les cartes révélées : chaque numéro visible permet de piocher la carte correspondante. On additionne un objet rouge et un objet bleu pour les combiner, et on tape les codes trouvés dans l'appli. Les erreurs coûtent des minutes.",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": 2.0
  },
  {
   "id": "varuna-demeter-2",
@@ -2859,7 +3033,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "velonimo",
@@ -2874,7 +3049,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "villainous",
@@ -2899,7 +3075,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "visite-royale",
@@ -2914,7 +3091,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "viticulture",
@@ -2929,7 +3107,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "welcome-to-the-moon",
@@ -2944,7 +3123,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "welcome-to-your-perfect-home",
@@ -2959,7 +3139,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "wonder-book",
@@ -2974,7 +3155,8 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  },
  {
   "id": "zenith",
@@ -2989,6 +3171,7 @@
   "tour": "",
   "img_boite": "",
   "img_jeu": "",
-  "bgg_id": null
+  "bgg_id": null,
+  "poids": null
  }
 ]
