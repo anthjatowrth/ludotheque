@@ -3893,8 +3893,11 @@
  },
  {
   "id": "perspectives",
-  "titre": "Perspectives",
-  "alias": [],
+  "titre": "Perspectives : Boîte Orange",
+  "alias": [
+   "perspectives",
+   "boite orange"
+  ],
   "extensions": [],
   "joueurs": [
    2,
@@ -4121,53 +4124,93 @@
    "qe"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 14,
+  "themes": [
+   "bluff",
+   "strategie"
+  ],
+  "resume": "Chacun dirige une banque centrale et rachète des entreprises en faillite à coups d'enchères, sans aucune limite de montant. Mais celui qui a le plus dépensé perd d'office.",
+  "tour": "À chaque tour, le commissaire-priseur met une entreprise aux enchères en annonçant une offre de départ, et les autres écrivent la leur en secret : n'importe quel montant, même astronomique. La meilleure offre l'emporte. Les entreprises rapportent des points selon les secteurs et les pays qu'on collectionne. Mais à la fin, le joueur qui a dépensé le plus est éliminé avant le décompte.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.9,
+  "mecaniques": [
+   "encheres",
+   "collection"
+  ],
+  "univers": [
+   "economie",
+   "humour"
+  ]
  },
  {
   "id": "res-arcana",
   "titre": "Res Arcana",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   60
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Des mages rivaux combinent artefacts, lieux de pouvoir et monuments pour produire des essences magiques. Un jeu de moteur compact et nerveux avec seulement 8 cartes par joueur.",
+  "tour": "À ton tour, tu fais une action : poser un artefact en payant en essences (or, vie, élan, calme, mort), utiliser le pouvoir d'une de tes cartes, acquérir un lieu de pouvoir ou un monument, ou passer. Les essences se produisent et se convertissent d'une carte à l'autre, et tout l'art est d'enchaîner les bonnes combinaisons. Le premier à 10 points déclenche la fin.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.6,
+  "mecaniques": [
+   "moteur",
+   "gestion_main"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "revelations",
   "titre": "Révélations",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 16,
+  "themes": [
+   "ambiance",
+   "coop"
+  ],
+  "resume": "Un jeu coopératif pour adultes où l'on se découvre : on exprime ce qu'on ressentirait dans des situations délicates, puis on tente de deviner ce qu'ont ressenti les autres.",
+  "tour": "On lit une situation (« Un millionnaire vous propose 50 000 € », « votre collègue laisse tomber un sachet de drogue »…). Chacun choisit en secret la carte Vote qui correspond le mieux à l'émotion qu'il ressentirait, puis on essaie de deviner les émotions des autres. Les bonnes réponses font avancer l'équipe sur la piste d'empathie. Huit situations par partie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.1,
+  "mecaniques": [
+   "vote",
+   "simultane"
+  ],
   "univers": []
  },
  {
@@ -4175,72 +4218,130 @@
   "titre": "Ricochet : À la poursuite du Comte Courant",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   50
+  ],
+  "duree": [
+   15,
+   40
+  ],
+  "age": 14,
+  "themes": [
+   "deduction",
+   "coop"
+  ],
+  "resume": "Trente énigmes de mots à résoudre seul ou en équipe pour traquer le Comte Courant, avec des rébus et beaucoup de jeux de mots.",
+  "tour": "Chaque énigme est un dialogue dont il manque la dernière phrase. Pour la trouver, on part d'une grille de 25 mots et on cache, par associations d'idées en ricochet, des paires de mots alignés. À la fin, il reste quelques mots qui, lus à voix haute dans le bon ordre, forment un rébus : c'est la phrase manquante.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "mots",
+   "deduction"
+  ],
+  "univers": [
+   "espionnage",
+   "humour"
+  ]
  },
  {
   "id": "riftforce",
   "titre": "Riftforce",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Duel d'élémentaires sur une ligne de front : chacun compose son armée en choisissant quatre guildes aux pouvoirs différents.",
+  "tour": "On choisit d'abord à tour de rôle 4 guildes d'élémentaires (feu, glace, ombre, foudre…) pour former son paquet. À ton tour, une seule action : poser jusqu'à 3 cartes de même couleur ou de même valeur sur les zones de front, activer jusqu'à 3 cartes de même couleur ou même valeur déjà en jeu (chaque guilde a son pouvoir), ou repiocher et marquer des points pour les zones que tu tiens seul. Premier à 12 points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "gestion_main",
+   "pouvoirs",
+   "draft"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "romeo-et-juliette",
   "titre": "Roméo et Juliette",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   35
+  ],
+  "age": 12,
+  "themes": [
+   "coop",
+   "narratif"
+  ],
+  "resume": "Un jeu coopératif à deux inspiré de Shakespeare : Roméo et Juliette tentent de se retrouver dans Vérone malgré la haine de leurs familles.",
+  "tour": "Chaque joueur incarne un des amants. Ensemble, ils préparent leurs rendez-vous avec prudence en se comprenant à demi-mot, sans pouvoir tout se dire, pendant que les familles et le destin compliquent tout. La partie suit les actes de la pièce, avec une tension qui monte jusqu'au dénouement.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.7,
+  "mecaniques": [
+   "com_limitee",
+   "gestion_main"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "root",
   "titre": "Root",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Une guerre de factions animales pour le contrôle de la forêt, où chaque camp joue avec ses propres règles. Mignon en apparence, très stratégique en vrai.",
+  "tour": "Chaque faction a un fonctionnement à part : la Marquise de Chat développe une industrie et tient la forêt, la Dynastie de la Canopée suit un décret qui s'allonge chaque tour et s'effondre si elle ne peut l'appliquer, l'Alliance de la Forêt sème la révolte en gagnant la sympathie des clairières, et le Vagabond voyage seul, aidant ou attaquant qui il veut. Tout le monde utilise les mêmes cartes, liées aux couleurs des clairières. Premier à 30 points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.7,
+  "mecaniques": [
+   "territoire",
+   "pouvoirs",
+   "gestion_main"
+  ],
+  "univers": [
+   "nature",
+   "fantasy"
+  ]
  },
  {
   "id": "schotten-totten",
@@ -4249,18 +4350,31 @@
    "shotten totem"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un duel de cartes de Reiner Knizia : deux clans écossais se disputent neuf bornes avec des combinaisons dignes du poker.",
+  "tour": "Neuf bornes séparent les deux joueurs. À ton tour, tu poses une carte de ton côté d'une borne (3 cartes maximum par côté), puis tu repioches. Une borne revient à celui qui y a la meilleure combinaison de 3 cartes (suite de même couleur, brelan, couleur, suite…). Cinq bornes, ou trois bornes voisines, et c'est gagné.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "gestion_main",
+   "majorite"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "scythe",
@@ -4271,36 +4385,64 @@
     "titre": "Le Réveil de Fenris"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   90,
+   115
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Une Europe alternative des années 1920, peuplée de méchas géants : chaque faction développe son économie, explore et défend son territoire.",
+  "tour": "Ton plateau a quatre actions en haut (bouger, produire, commercer, renforcer) et quatre en bas (améliorer, déployer un mécha, construire, recruter). À ton tour, tu choisis une colonne différente de la précédente et tu fais son action du haut puis, si tu peux payer, celle du bas. Méchas et héros explorent la carte, des rencontres proposent des choix, et les combats se règlent avec un cadran de puissance choisi en secret. Dès qu'un joueur pose sa 6e étoile, la partie s'arrête et on compte l'argent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.4,
+  "mecaniques": [
+   "pouvoirs",
+   "territoire",
+   "moteur"
+  ],
+  "univers": [
+   "sf",
+   "historique"
+  ]
  },
  {
   "id": "sea-salt-paper",
   "titre": "Sea Salt & Paper",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un petit jeu de cartes en origami au bord de la mer : collections, paires et prise de risque pour savoir quand arrêter la manche.",
+  "tour": "À ton tour, tu pioches 2 cartes et tu en gardes une, ou tu prends le dessus d'une des défausses. Tu peux ensuite poser des paires (deux crabes, deux bateaux…) dont l'effet se déclenche. Dès que tu as 7 points ou plus, tu peux arrêter la manche : « Stop » et tout le monde compte, ou « Dernière chance » : les autres jouent encore un tour, et tu gagnes un bonus si tu restes devant, mais tu perds gros sinon.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "collection",
+   "stop_encore"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "seasons",
@@ -4314,36 +4456,65 @@
     "titre": "Path of Destiny"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Des sorciers s'affrontent pendant trois ans au fil des saisons, en invoquant familiers et objets magiques pour accumuler des cristaux.",
+  "tour": "On drafte d'abord 9 cartes, qu'on répartit en trois paquets, un par année. Chaque tour, on lance les dés de la saison et chacun en choisit un : il donne des énergies, des cristaux, une carte ou augmente sa limite d'invocation, et fait avancer le temps. On invoque ensuite des cartes magiques dont les effets se combinent. Au bout de trois ans, le plus de cristaux l'emporte.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.8,
+  "mecaniques": [
+   "des",
+   "draft",
+   "moteur"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "secret-hitler",
   "titre": "Secret Hitler",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   5,
+   10
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 13,
+  "themes": [
+   "bluff",
+   "deduction",
+   "ambiance"
+  ],
+  "resume": "Dans l'Allemagne des années 1930, libéraux et fascistes cachés s'affrontent au parlement. Les fascistes savent qui est qui, pas les libéraux.",
+  "tour": "À chaque tour, le président propose un chancelier et tout le monde vote. Si le gouvernement passe, le président pioche 3 lois, en défausse une en secret et passe les 2 autres au chancelier, qui en promulgue une. Certaines lois fascistes donnent des pouvoirs au président (enquêter, exécuter…). Les libéraux gagnent avec 5 lois libérales ou en éliminant Hitler ; les fascistes avec 6 lois fascistes ou si Hitler devient chancelier en fin de partie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.7,
+  "mecaniques": [
+   "roles_caches",
+   "vote"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "shadow-house-mascarade",
@@ -4353,54 +4524,99 @@
    "masquerade"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   8
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Le vicomte Shadow est mort et le coupable est parmi vous… et ce rôle change de main en cours de partie. Entre Love Letter et Loups-Garous pour une nuit.",
+  "tour": "À ton tour, tu joues une carte devant toi : Détective, Complice, Alibi, Shérif… Certaines cartes permettent de mentir, de faire défausser ou d'échanger des cartes, y compris celle du Coupable, qui passe ainsi de main en main. On n'appartient vraiment à un camp qu'une fois sa carte rôle posée. Le Coupable ne peut se jouer qu'en dernière carte, et sa révélation termine la manche. Premier à 5 points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "roles_caches",
+   "gestion_main"
+  ],
+  "univers": [
+   "polar",
+   "fantastique"
+  ]
  },
  {
   "id": "shadows-amsterdam",
   "titre": "Shadows : Amsterdam",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "deduction"
+  ],
+  "resume": "Deux équipes d'agents s'affrontent en temps réel dans Amsterdam, guidées uniquement par des images.",
+  "tour": "Les deux équipes avancent sur la même grille de tuiles illustrées. Dans chaque équipe, le QG sait où sont les indices et guide ses agents uniquement en posant des cartes images, sans parler. Il faut récupérer trois indices et rejoindre le point d'extraction avant l'autre équipe, en évitant la police.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "temps_reel",
+   "com_limitee"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "similo-contes",
   "titre": "Similo : Contes",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   10,
+   15
+  ],
+  "age": 7,
+  "themes": [
+   "famille",
+   "coop",
+   "deduction"
+  ],
+  "resume": "Un petit jeu coopératif de déduction avec des personnages de contes : il faut retrouver le personnage secret à partir de ressemblances.",
+  "tour": "Douze personnages sont posés sur la table et un joueur connaît le personnage secret. À chaque tour, il pose une carte de sa main à la verticale (le secret lui ressemble) ou à l'horizontale (il ne lui ressemble pas). Les autres éliminent alors 1, puis 2, puis 3, puis 4 personnages. Il faut que le secret soit le dernier restant.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "com_limitee",
+   "deduction"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "skull-king",
@@ -4438,18 +4654,31 @@
   "titre": "Sky Team",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 12,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Pilote et copilote doivent faire atterrir un avion de ligne ensemble… sans pouvoir se parler une fois les dés lancés.",
+  "tour": "Chacun lance ses dés en secret, puis on les pose à tour de rôle sur le tableau de bord : axe de l'avion, puissance des moteurs, radio, train d'atterrissage, volets, freins, café… Chaque réglage doit tomber juste pour garder l'avion à l'horizontale, dégager la piste et arriver assez lentement pour se poser. Plusieurs aéroports, de plus en plus difficiles.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "des",
+   "com_limitee"
+  ],
+  "univers": [
+   "trains"
+  ]
  },
  {
   "id": "skyjo",
@@ -4486,126 +4715,227 @@
    "smallworld"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   40,
+   80
+  ],
+  "age": 8,
+  "themes": [
+   "strategie",
+   "famille"
+  ],
+  "resume": "Le célèbre Small World dans l'univers de Warcraft : des peuples aux pouvoirs loufoques se disputent un monde trop petit pour tout le monde.",
+  "tour": "Chaque peuple est associé au hasard à un pouvoir spécial. À ton tour, tu conquiers des régions en y engageant tes pions (deux, plus un par défenseur ou obstacle), puis tu marques une pièce par région tenue. Quand ton peuple s'essouffle, tu le passes en déclin et tu en prends un nouveau ; les peuples en déclin rapportent encore un peu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "territoire",
+   "pouvoirs"
+  ],
+  "univers": [
+   "licence",
+   "fantasy"
+  ]
  },
  {
   "id": "space-gate-odyssey",
   "titre": "Space Gate Odyssey",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun développe une station spatiale qui envoie des colons vers de nouvelles planètes grâce à des téléporteurs.",
+  "tour": "Le jeu mêle sélection d'actions et construction : on agrandit sa station avec de nouveaux modules, on y fait circuler ses astronautes jusqu'aux téléporteurs, puis on les envoie sur des planètes où l'on se dispute les majorités de colonisation.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.6,
+  "mecaniques": [
+   "placement",
+   "majorite"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "spicy",
   "titre": "Spicy",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "bluff",
+   "famille",
+   "ambiance"
+  ],
+  "resume": "Un petit jeu de bluff aux épices et aux chats gourmands : on annonce des cartes… et on ment quand il le faut.",
+  "tour": "À ton tour, tu poses une carte face cachée en annonçant une épice et un chiffre, qui doivent suivre la carte précédente (même épice, chiffre plus élevé). Tu peux mentir. Le joueur suivant peut te défier sur l'épice ou sur le chiffre : celui qui a raison remporte la pile, celui qui a tort pioche des cartes.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "splendor-marvel",
   "titre": "Splendor Marvel",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "strategie",
+   "famille"
+  ],
+  "resume": "Splendor dans l'univers Marvel : on recrute des super-héros pour réunir les Pierres d'Infinité avant Thanos.",
+  "tour": "À ton tour, une seule action : prendre des jetons (3 couleurs différentes ou 2 identiques), réserver une carte ou acheter une carte. Chaque carte achetée donne une réduction permanente sur les suivantes et parfois des points. Pour gagner, il faut 16 points, au moins une carte de chaque Pierre d'Infinité et la tuile Avengers.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "moteur",
+   "collection"
+  ],
+  "univers": [
+   "licence"
+  ]
  },
  {
   "id": "spy-club",
   "titre": "Spy Club",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "coop",
+   "deduction",
+   "aventure"
+  ],
+  "resume": "De jeunes détectives enquêtent ensemble sur des mystères de quartier, en collectionnant des indices avant que le suspect ne file. Jouable en campagne.",
+  "tour": "Les joueurs coopèrent pour réunir des indices de même type (suspect, mobile, lieu, objet, crime) en échangeant et en déplaçant des cartes entre leur main et le centre. Chaque type complété fait avancer la résolution du mystère, à condition de finir avant que le suspect ne s'échappe. Un mode campagne enchaîne les affaires avec des événements qui évoluent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.4,
+  "mecaniques": [
+   "campagne",
+   "collection"
+  ],
+  "univers": [
+   "espionnage",
+   "polar"
+  ]
  },
  {
   "id": "star-realms",
   "titre": "Star Realms",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un deckbuilding de combat spatial en duel, rapide et nerveux : on achète des vaisseaux et des bases pour réduire l'influence adverse à zéro.",
+  "tour": "Chacun part avec 10 cartes et 50 points d'influence. À ton tour, tu joues toute ta main : le commerce sert à acheter des vaisseaux et des bases dans la rangée commune, le combat à frapper l'adversaire ou ses bases. Les cartes d'une même faction se renforcent entre elles. Celui qui tombe à 0 a perdu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.9,
+  "mecaniques": [
+   "deckbuilding"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "stranger-things-attack-of-the-mind-flayer",
   "titre": "Stranger Things : Attack of the Mind Flayer",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   10
+  ],
+  "duree": [
+   10,
+   30
+  ],
+  "age": 14,
+  "themes": [
+   "bluff",
+   "semicoop",
+   "horreur",
+   "ambiance"
+  ],
+  "resume": "Un jeu de rôles cachés dans l'univers de Stranger Things : quelques joueurs sont secrètement possédés par le Flagelleur mental.",
+  "tour": "Les habitants de Hawkins doivent démasquer les possédés en débattant et en observant ce que chacun joue, pendant que le mal se propage et que les possédés sabotent en douce. Votes et accusations rythment la partie, jusqu'à ce qu'un camp atteigne son objectif.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.5,
+  "mecaniques": [
+   "roles_caches",
+   "vote"
+  ],
+  "univers": [
+   "licence",
+   "fantastique"
+  ]
  },
  {
   "id": "sucre-ou-sale",
@@ -4614,54 +4944,94 @@
    "sucre sale"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   12
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "coop"
+  ],
+  "resume": "Un jeu d'ambiance coopératif : l'Extralucide connaît le mot secret et répond à des dilemmes absurdes pour mettre les autres sur la piste.",
+  "tour": "Un joueur, l'Extralucide, connaît le mot mystère. Il ne peut pas le dire, mais répond à des dilemmes drôles ou surprenants (« sucré ou salé ? ») pour orienter les autres. Le groupe interprète ses choix et tente de trouver le mot ensemble.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "deduction",
+   "mots"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "sur-une-echelle-de-1-a-t-rex",
   "titre": "Sur une échelle de 1 à T-Rex",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 7,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Un jeu de mime pour ceux qui sont nuls au mime : il ne faut pas faire deviner quoi, mais à quel point.",
+  "tour": "Trois cartes consignes de couleurs différentes sont posées sur la table (« Fais le T-Rex », « gratte-toi là où tu n'atteins pas »…). Chacun reçoit une carte avec une couleur et un niveau de 1 à 10, et doit mimer la consigne de sa couleur à ce niveau d'intensité. Les autres devinent le niveau : plus on est proche, plus on marque.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "mime"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "sushi-go",
   "titre": "Sushi Go!",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un petit jeu de draft tout mignon autour d'un tapis roulant de sushis : choisir le bon plat au bon moment.",
+  "tour": "Tout le monde choisit en même temps une carte de sa main, la pose devant lui, puis passe le reste à son voisin, jusqu'à épuisement des mains. Chaque plat marque à sa façon : makis à la majorité, sashimis par trois, tempuras par deux, wasabi qui triple le nigiri suivant… Trois manches, et les puddings comptent à la toute fin.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "draft",
+   "collection"
+  ],
+  "univers": [
+   "cuisine"
+  ]
  },
  {
   "id": "symbiose",
