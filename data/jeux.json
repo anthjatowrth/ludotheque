@@ -5038,18 +5038,30 @@
   "titre": "Symbiose",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un petit jeu de cartes malin : on compose sa mare idéale, dont les points dépendent aussi des mares de ses voisins.",
+  "tour": "Ta Mare compte 8 cartes, face cachée au départ. À chaque tour, tu prends une carte dans la Rivière au centre et tu l'échanges contre une carte de ta Mare, qui part dans la Rivière ; il doit toujours y avoir une nouvelle carte révélée chez toi. Les cartes de gauche et de droite marquent selon les Mares voisines, celles du centre selon la tienne. Huit tours, avec un mode duel et un mode équipe.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "collection"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "t-i-m-e-stories",
@@ -5075,36 +5087,65 @@
     "titre": "Lumen Fidei"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "coop",
+   "narratif",
+   "escape",
+   "aventure"
+  ],
+  "resume": "Les agents de l'Agence T.I.M.E. envoient leur esprit dans des corps d'une autre époque pour réparer des failles temporelles. Chaque boîte est une nouvelle aventure.",
+  "tour": "Chaque scénario est un paquet de cartes. On explore des lieux affichés en panorama, chaque déplacement et chaque fouille coûtant des unités de temps, et on résout les épreuves avec des dés. Si le temps s'écoule avant la fin, on recommence le scénario depuis le début, avec tout ce qu'on a appris pour faire mieux.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.6,
+  "mecaniques": [
+   "deduction",
+   "des"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "tag-team",
   "titre": "Tag Team",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   15,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un jeu de combat en duel façon arcade : chacun forme un duo de combattants et prépare son enchaînement de coups.",
+  "tour": "Chacun choisit deux combattants et assemble leurs paquets en un seul, dans un ordre précis. Pendant le combat, les cartes se révèlent et se résolvent automatiquement, dans l'ordre, des deux côtés. Entre les rounds, tu ajoutes une carte à ton paquet en choisissant où l'insérer dans la séquence : c'est une chorégraphie de coups, de défenses et d'effets à préparer en anticipant celle d'en face.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "deckbuilding",
+   "programmation"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "terraforming-mars",
@@ -5115,18 +5156,32 @@
     "titre": "Prélude"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   120,
+   120
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Des corporations rivalisent pour rendre Mars habitable : température, oxygène et océans à faire grimper, à coups de centaines de projets différents.",
+  "tour": "Chaque génération, tu achètes des cartes Projet, puis à tour de rôle tu fais une ou deux actions : jouer un projet en payant en mégacrédits, poser une tuile (forêt, océan, ville), utiliser l'action d'une carte ou faire un projet standard. Tes productions (argent, acier, titane, plantes, énergie, chaleur) tombent à chaque génération. Faire progresser la température, l'oxygène ou les océans augmente ton score. Quand les trois sont au maximum, la partie s'arrête.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.2,
+  "mecaniques": [
+   "moteur",
+   "gestion_main",
+   "tuiles"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "the-crew-la-quete-de-la-planete-nine",
@@ -5165,54 +5220,93 @@
   "titre": "The Gang",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Un poker coopératif : la bande doit réussir ses casses en devinant l'ordre de force de ses mains, sans jamais montrer ses cartes.",
+  "tour": "Comme au Texas Hold'em, chacun a 2 cartes en main et 5 cartes communes se révèlent en plusieurs étapes. À chaque étape, chacun prend un jeton étoilé qui indique où il pense se classer (1 étoile pour la main la plus faible), sans rien dire de ses cartes. À la fin, on révèle : si l'ordre est juste, le casse réussit. Trois casses réussis et c'est gagné, trois ratés et c'est perdu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.5,
+  "mecaniques": [
+   "com_limitee",
+   "paris"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "the-mind",
   "titre": "The Mind",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Un jeu coopératif presque télépathique : poser des cartes dans l'ordre sans jamais se parler.",
+  "tour": "Chacun reçoit autant de cartes (de 1 à 100) que le numéro du niveau. Sans parler ni faire de signe, il faut poser toutes les cartes au centre dans l'ordre croissant : on attend, on sent le moment, et on pose. Une erreur coûte une vie, les shurikens permettent de défausser la plus petite carte de chacun. Il faut franchir tous les niveaux.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "com_limitee"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "tichu",
   "titre": "Tichu",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   4
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "plis",
+   "strategie"
+  ],
+  "resume": "Un grand classique de cartes en équipes, entre bridge et président : il faut se débarrasser de ses cartes en premier et annoncer ses ambitions.",
+  "tour": "Deux équipes de deux. Chacun reçoit 14 cartes et en donne une à chacun des trois autres. On pose ensuite des combinaisons (simple, paire, suite, brelan, full…) plus fortes que la précédente, ou on passe ; les bombes peuvent interrompre à tout moment. Annoncer « Tichu » avant sa première carte, c'est parier qu'on finira premier : 100 points gagnés ou perdus. Le Dragon, le Phénix, le Chien et le Mah-jong pimentent tout. Première équipe à 1 000 points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.4,
+  "mecaniques": [
+   "gestion_main",
+   "paris"
+  ],
+  "univers": [
+   "asie"
+  ]
  },
  {
   "id": "tiny-epic-dinosaurs",
@@ -5221,108 +5315,185 @@
    "epic dinosaurs"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun gère son ranch de dinosaures dans une toute petite boîte bien remplie : enclos, nourriture et contrats.",
+  "tour": "Chaque manche, tu places tes ouvriers sur le plateau pour récolter de la nourriture, acheter des enclos, des améliorations ou de nouveaux dinosaures, et remplir des contrats. Tu organises tes enclos pour que les dinosaures s'y reproduisent, à condition de pouvoir tous les nourrir en fin de manche.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.5,
+  "mecaniques": [
+   "placement"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "top-ten",
   "titre": "Top Ten",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   9
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 14,
+  "themes": [
+   "ambiance",
+   "coop"
+  ],
+  "resume": "Un jeu d'ambiance coopératif où il faut classer les réponses des autres sur une échelle de 1 à 10.",
+  "tour": "Chacun reçoit en secret un numéro de 1 à 10. Le capitaine lit un thème, par exemple « ce que tu crierais en marchant sur un Lego, du moins grave au plus grave ». Chacun répond à voix haute en fonction de son numéro, puis le capitaine doit retrouver l'ordre. Chaque erreur coûte des cœurs à toute l'équipe.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "mots"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "toy-battle",
   "titre": "Toy Battle",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un duel de jouets sur un petit plateau : dinosaures, robots et canards s'affrontent pour prendre le QG adverse. As d'Or 2026.",
+  "tour": "À ton tour, soit tu pioches 2 jouets pour ton chevalet, soit tu poses un jouet sur le plateau, relié à ton QG, et tu appliques son effet. Plus un jouet est faible, plus son pouvoir est fort : le squelette (1) fait piocher, le soldat (2) permet d'en poser un autre aussitôt, le robot (5) défausse un jouet adverse, le T-Rex (7) n'a pas de pouvoir mais il est costaud. On gagne en atteignant le QG adverse ou avec le nombre de médailles demandé par le plateau.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.5,
+  "mecaniques": [
+   "tuiles",
+   "territoire"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "trek-12",
   "titre": "Trek 12",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   50
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un roll & write de montagne : on trace son itinéraire en reliant des nombres pour atteindre les sommets.",
+  "tour": "Tout le monde joue en même temps. On lance deux dés et chacun choisit un résultat possible (l'un ou l'autre dé, la somme, la différence, le produit…) pour l'écrire sur un emplacement de sa montagne. Il faut former des chaînes de nombres qui se suivent et des groupes de nombres identiques, sans se retrouver bloqué. Les sommets et les zones complétées rapportent des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "rollwrite",
+   "des"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "tres-fute",
   "titre": "Très Futé",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Le roll & write des combos : chaque case cochée peut déclencher un bonus, qui en déclenche un autre…",
+  "tour": "Le joueur actif lance six dés de couleur, en garde un et l'inscrit dans la zone de sa couleur, puis relance les autres, trois fois au maximum. Les dés plus faibles que celui gardé vont sur le plateau d'argent, où les autres joueurs pourront en prendre un. Chaque zone de couleur a ses règles et ses bonus, qui s'enchaînent en cascade.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "rollwrite",
+   "des"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "trio",
   "titre": "Trio",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 6,
+  "themes": [
+   "famille",
+   "ambiance"
+  ],
+  "resume": "Un petit jeu de mémoire et de déduction : trouver trois cartes identiques en fouillant les mains des autres.",
+  "tour": "Des cartes de 1 à 12 sont réparties entre les mains des joueurs et le centre, face cachée. À ton tour, tu révèles des cartes : demander à un joueur sa plus petite ou sa plus grande carte, ou retourner une carte du centre. Tant que les cartes révélées sont identiques, tu continues ; sinon elles retournent à leur place. Trois cartes identiques font un trio. Trois trios, ou le trio de 7, et c'est gagné.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "memoire"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "ttmc-tu-te-mets-combien",
@@ -5331,18 +5502,32 @@
    "tu te mets combien"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   16
+  ],
+  "duree": [
+   60,
+   150
+  ],
+  "age": 14,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Le quiz où c'est toi qui choisis la difficulté : sur ce thème, tu te mets combien ?",
+  "tour": "À ton tour, on t'annonce un thème et tu dis combien tu te mets, de 1 à 10, selon ta confiance. On te pose la question de ce niveau : si tu as bon, tu avances d'autant de cases. Des cases spéciales proposent des défis, des débats ou des questions pour tout le monde. Le premier au bout du plateau gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "quiz",
+   "paris"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "two-rooms-and-a-boom",
@@ -5351,36 +5536,64 @@
    "two rooms and a bomb"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   6,
+   30
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 13,
+  "themes": [
+   "ambiance",
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Un jeu de rôles cachés pour grands groupes, réparti dans deux pièces : les Bleus protègent le Président, les Rouges veulent le faire sauter.",
+  "tour": "Les joueurs sont répartis dans deux pièces. Pendant chaque manche chronométrée, on discute, on montre sa couleur ou sa carte à qui on veut, et chaque pièce élit un chef. En fin de manche, les chefs échangent des otages entre les pièces. Après la dernière manche, si le Président et le Poseur de bombe sont dans la même pièce, les Rouges gagnent ; sinon, ce sont les Bleus.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.5,
+  "mecaniques": [
+   "roles_caches",
+   "negociation"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "under-falling-skies",
   "titre": "Under Falling Skies",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   1
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un jeu solo : des vaisseaux extraterrestres descendent sur la ville, et il faut tenir assez longtemps pour trouver l'arme qui les arrêtera. Campagne incluse.",
+  "tour": "Chaque manche, tu lances tes dés et tu les places dans les salles de ta base souterraine pour produire énergie, recherche et robots, ou pour tirer sur les vaisseaux. Plus la valeur d'un dé est haute, plus l'action est forte… mais plus les vaisseaux de sa colonne descendent vite. Il faut boucler la recherche avant que la ville ne soit détruite.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "des",
+   "placement"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "unlock",
@@ -5433,36 +5646,62 @@
    "demeter"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "La suite de Demeter : une expédition en sous-marin sur une lune couverte d'océans, à la recherche de dinosaures aquatiques. Un flip & write plus exigeant.",
+  "tour": "À chaque tour, on retourne une carte de chacune des cinq pioches de couleur ; tout le monde choisit l'une de ces cartes et applique son action sur sa propre feuille : explorer avec le sous-marin, étudier des espèces, recruter, construire… On marque grâce aux découvertes et aux objectifs de mission, en cherchant les meilleurs combos.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "rollwrite"
+  ],
+  "univers": [
+   "sf",
+   "nature"
+  ]
  },
  {
   "id": "velonimo",
   "titre": "Vélonimo",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Une course cycliste d'animaux signée Reiner Knizia, en plusieurs étapes, où il faut se débarrasser de ses cartes au bon moment.",
+  "tour": "À ton tour, tu poses une combinaison de cartes plus forte que celle d'avant, ou tu passes. Le premier à vider sa main remporte l'étape. On enchaîne plusieurs étapes et on additionne les résultats.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "nature",
+   "humour"
+  ]
  },
  {
   "id": "villainous",
@@ -5479,125 +5718,215 @@
     "titre": "La Fin est Proche"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   40,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun incarne un méchant Disney avec son propre objectif à accomplir, pendant que les autres lui envoient des héros dans les pattes.",
+  "tour": "Chaque méchant a son objectif (Ursula doit récupérer la couronne, Jafar contrôler le Génie…). À ton tour, tu déplaces ton méchant dans un lieu de son royaume et tu fais les actions indiquées : gagner du pouvoir, jouer des cartes, déplacer des objets, vaincre un héros. Tu peux aussi piocher des cartes Destin pour placer un héros gênant chez un adversaire. Le premier à remplir son objectif gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.5,
+  "mecaniques": [
+   "pouvoirs",
+   "gestion_main"
+  ],
+  "univers": [
+   "licence"
+  ]
  },
  {
   "id": "visite-royale",
   "titre": "Visite Royale",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un petit duel de Bruno Cathala : le Roi traverse la rue et chacun veut l'attirer vers son château.",
+  "tour": "À ton tour, tu joues des cartes pour déplacer le Roi, ses gardes, le bouffon ou le sorcier dans la rue qui sépare les deux châteaux. Chaque personnage a ses règles de déplacement et ses effets. La partie s'arrête quand le Roi entre dans un château, ou à la fin de la pioche selon son côté de la rue.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "viticulture",
   "titre": "Viticulture",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   6
+  ],
+  "duree": [
+   45,
+   90
+  ],
+  "age": 13,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Tu hérites d'un petit vignoble en Toscane et tu le développes : planter, vendanger, presser, vieillir et vendre ton vin.",
+  "tour": "L'année suit les saisons : au printemps on choisit l'ordre de réveil, puis en été et en hiver on place ses ouvriers pour planter des vignes, construire, recevoir des visiteurs, vendanger, presser le raisin et remplir des commandes de vin. Le vin vieillit d'année en année dans la cave. Premier à 20 points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.9,
+  "mecaniques": [
+   "placement"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "welcome-to-the-moon",
   "titre": "Welcome to the Moon",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   6
+  ],
+  "duree": [
+   25,
+   25
+  ],
+  "age": 10,
+  "themes": [
+   "strategie",
+   "aventure"
+  ],
+  "resume": "Un flip & write en campagne de 8 aventures sur la Lune, chacune avec sa propre feuille et ses règles, et une histoire qui continue d'une partie à l'autre.",
+  "tour": "Chaque tour, on retourne trois paires de cartes (un nombre et une action) et chacun en choisit une : on inscrit le nombre sur sa feuille selon les règles de l'aventure en cours et on applique l'action. Chaque aventure renouvelle les contraintes et les façons de marquer.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "rollwrite",
+   "campagne"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "welcome-to-your-perfect-home",
   "titre": "Welcome To… Your Perfect Home",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   25,
+   25
+  ],
+  "age": 10,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un flip & write dans une banlieue américaine des années 50 : on numérote ses maisons et on aménage son quartier.",
+  "tour": "On retourne trois paires de cartes (un numéro de maison et un effet). Tout le monde en choisit une et inscrit le numéro dans une maison de sa rue, en ordre croissant. L'effet permet d'ajouter une piscine, un parc, une clôture, ou de modifier un numéro… Il faut remplir les plans de lotissement avant les autres.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "rollwrite"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "wonder-book",
   "titre": "Wonder Book",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 10,
+  "themes": [
+   "coop",
+   "aventure"
+  ],
+  "resume": "Un jeu d'aventure coopératif dont le plateau est un grand livre pop-up : les pages se déploient en décors en relief.",
+  "tour": "Les joueurs vivent ensemble une histoire découpée en chapitres. On déplace ses figurines dans le décor en 3D du livre, on combat des créatures avec des dés et des cartes, et on fait des choix qui orientent la suite de l'aventure.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "des",
+   "livre"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "zenith",
   "titre": "Zenith",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un duel de cartes spatial (à deux ou en équipes de deux) : chaque camp tire des planètes vers lui à coups d'influence.",
+  "tour": "À ton tour, tu joues une carte : soit pour son effet, ce qui tire d'autant la planète de sa couleur vers toi, soit pour progresser en technologie ou gagner des ressources. Une planète qui arrive de ton côté est gagnée, et certaines combinaisons de planètes gagnées font remporter la partie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "gestion_main",
+   "majorite"
+  ],
+  "univers": [
+   "sf"
+  ]
  }
 ]
