@@ -6,16 +6,25 @@
    "missions 50"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "coop",
+   "famille"
+  ],
+  "resume": "Un petit jeu de cartes coopératif : ensemble, on essaie d'accomplir un maximum de missions imposées, sans jamais montrer ni annoncer ses cartes.",
+  "tour": "Tu poses une de tes cartes sur l'une des piles du centre, à condition qu'elle partage la valeur ou le symbole avec la carte du dessus. Dès que les cartes visibles remplissent une mission, elle est validée et remplacée. On peut parler, mais pas dire ce qu'on a en main.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.3
  },
  {
   "id": "6-qui-surprend",
@@ -25,16 +34,25 @@
    "le 6 qui sur-prend"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   10
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "La version anniversaire du 6 qui prend, avec des cartes spéciales en plus. Le but : ramasser le moins de têtes de bœuf possible.",
+  "tour": "Tout le monde choisit une carte en secret et on les révèle ensemble. Dans l'ordre croissant, chaque carte va au bout de la rangée qui lui correspond. Celui qui pose la sixième carte d'une rangée ramasse les cinq autres et leurs têtes de bœuf.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.2
  },
  {
   "id": "7-wonders-duel",
@@ -74,112 +92,169 @@
   "titre": "A Fake Artist Goes to New York",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   5,
+   10
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "bluff"
+  ],
+  "resume": "Tout le monde dessine la même chose sur une seule feuille, un trait chacun. Tout le monde sauf un : le faux artiste, qui ne connaît pas le mot et doit faire semblant.",
+  "tour": "Chacun ajoute un seul trait au dessin commun, deux tours de table. Puis on vote pour démasquer le faux artiste. S'il est démasqué, il peut encore gagner en devinant le mot.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.1
  },
  {
   "id": "abyss",
   "titre": "Abyss",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Intrigues dans un royaume sous-marin : on rassemble des alliés pour recruter des seigneurs puissants et prendre le contrôle de territoires. Le matériel est superbe.",
+  "tour": "À ton tour, tu explores les profondeurs (tu révèles des alliés, que les autres peuvent t'acheter au passage), tu demandes le soutien du Conseil pour récupérer une pile de cartes, ou tu recrutes un seigneur en payant avec tes alliés.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 2.3
  },
  {
   "id": "aftermath",
   "titre": "Aftermath",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Une aventure coopérative et narrative : l'humanité a disparu et de petits animaux tentent de faire vivre leur colonie dans les ruines. Le plateau est un grand livre dont les pages forment les lieux visités.",
+  "tour": "On part en mission sur une page du livre. Chacun déplace son personnage, fouille, combat ou interagit avec le décor, puis l'histoire avance selon ce qu'on découvre. Entre deux missions, on revient développer la colonie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 2.4
  },
  {
   "id": "agricola",
   "titre": "Agricola",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   120
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Le grand classique du placement d'ouvriers : on développe sa ferme au XVIIe siècle en labourant, semant, élevant des animaux et agrandissant sa maison, tout en nourrissant sa famille.",
+  "tour": "Chacun à son tour, on place un membre de sa famille sur une case d'action encore libre : prendre du bois, labourer, semer, construire… Lors des moissons, il faut nourrir toute la famille, sinon on prend des pénalités.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 3.6
  },
  {
   "id": "alice-is-missing",
   "titre": "Alice is Missing",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 15,
+  "themes": [
+   "enquete"
+  ],
+  "resume": "Un jeu de rôle silencieux : Alice a disparu, et ses proches enquêtent pendant 90 minutes en ne communiquant que par SMS sur leurs téléphones, avec une bande-son en fond.",
+  "tour": "Pas de vrais tours : pendant que le chrono tourne, chacun écrit en personnage dans la conversation de groupe ou en privé. À certains moments, on révèle des cartes indices qu'il faut intégrer à l'histoire. À la fin, on découvre ce qui est arrivé à Alice.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.6
  },
  {
   "id": "alma-mater",
   "titre": "Alma Mater",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "On dirige une université à la Renaissance : attirer étudiants et professeurs, acheter des livres et faire rayonner son établissement. Un jeu de placement exigeant.",
+  "tour": "À ton tour, tu envoies tes étudiants et tes professeurs sur les emplacements d'action pour récupérer des livres, de l'argent ou de nouvelles recrues. Les combinaisons entre professeurs et étudiants font la différence.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 3.4
  },
  {
   "id": "ark-nova",
   "titre": "Ark Nova",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   90,
+   150
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "On conçoit un zoo moderne : enclos, animaux, mécènes et programmes de conservation. Un des jeux experts les mieux notés de ces dernières années.",
+  "tour": "Tu as cinq cartes Action en ligne (cartes, construction, animaux, association, sponsors). Plus une action est à droite, plus elle est puissante. Une fois jouée, elle revient tout à gauche, donc il faut bien choisir l'ordre.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 3.8
  },
  {
   "id": "azul",
@@ -236,64 +311,96 @@
   "titre": "Blanc Manger Coco",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   12
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 18,
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Le jeu d'apéro à l'humour noir et volontairement pas politiquement correct : on complète des phrases à trous avec la réponse la plus drôle ou la plus trash.",
+  "tour": "Un joueur lit une carte Question avec un trou. Les autres posent en secret la carte Réponse de leur main qui leur semble la plus drôle. Le lecteur choisit sa préférée, et son auteur marque le point.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.0
  },
  {
   "id": "bomb-busters",
   "titre": "Bomb Busters",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 12,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Une équipe de démineurs doit désamorcer une bombe, mais les fils sont répartis entre les joueurs et chacun ne voit que les siens. Coopératif, avec 66 missions de plus en plus corsées. Spiel des Jahres 2025.",
+  "tour": "Tu désignes un fil caché chez un coéquipier en annonçant sa valeur, qui doit être celle d'un de tes fils. Si c'est bon, les deux sont coupés. Sinon, le détonateur avance, et si c'était un fil rouge, tout explose.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.8
  },
  {
   "id": "brazil-imperial",
   "titre": "Brazil : Imperial",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun développe son empire dans le Brésil du XIXe siècle : explorer, fonder des villes, construire, et affronter les voisins quand il le faut.",
+  "tour": "À ton tour, tu joues une action pour étendre ton empire : explorer de nouvelles régions, bâtir, recruter ou combattre. On marque des points en développant son territoire et ses bâtiments.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 3.0
  },
  {
   "id": "canvas",
   "titre": "Canvas",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 14,
+  "themes": [
+   "famille"
+  ],
+  "resume": "On compose des tableaux en superposant des cartes transparentes. Très beau, simple, et chaque peinture doit répondre aux critères de score du moment.",
+  "tour": "Tu prends une carte Art dans la rangée du milieu (en payant pour celles qui sont loin), ou tu termines un tableau en superposant trois cartes. Le tableau fini rapporte selon les symboles visibles et les objectifs en jeu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.6
  },
  {
   "id": "carcassonne",
@@ -335,32 +442,48 @@
   "titre": "Carro Combo",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Un jeu de cartes où il faut se débarrasser de sa main avant les autres. Particularité : on ne peut jamais réorganiser l'ordre de ses cartes.",
+  "tour": "Tu joues une ou plusieurs cartes qui se suivent dans ta main pour battre la combinaison posée, ou tu passes. Le premier à vider sa main fait rendre des jetons aux autres. Celui qui doit rendre un jeton alors qu'il n'en a plus perd la partie, et tous les autres gagnent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.4
  },
  {
   "id": "cartographers",
   "titre": "Cartographers",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un « flip and write » : chacun dessine sa carte d'un royaume sur sa propre feuille, avec les mêmes formes de terrain pour tout le monde, en essayant de remplir les objectifs de la saison.",
+  "tour": "On révèle une carte Exploration qui indique un terrain et une forme. Tout le monde la dessine en même temps où il veut sur sa carte. Parfois, une embuscade de monstres : c'est le voisin qui dessine sur ta carte.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.9
  },
  {
   "id": "cerbere",
@@ -369,48 +492,74 @@
    "cerberes"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   7
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "bluff"
+  ],
+  "resume": "On fuit les Enfers avec Cerbère aux trousses. Au début on s'entraide, mais la barque n'a pas assez de places pour tout le monde. Les joueurs rattrapés changent de camp et aident Cerbère.",
+  "tour": "Tu joues une carte de ta main pour avancer, faire avancer d'autres joueurs ou piocher. Chaque action a un coût qui rapproche Cerbère. Si Cerbère te rattrape, tu passes de son côté et tu gagnes si les autres échouent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.7
  },
  {
   "id": "chateau-combo",
   "titre": "Château Combo",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   25,
+   25
+  ],
+  "age": 10,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Chacun construit une grille de 3 × 3 personnages, venus du château ou du village. Les effets et les combos entre cartes font tout le sel du jeu.",
+  "tour": "Tu prends une des cartes de la rangée où se trouve le messager, tu la paies en or et tu la places dans ta grille pour appliquer son effet. Si tu ne veux pas payer, tu la poses face cachée contre de l'or et des clés. Après 9 cartes, on compte les points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.6
  },
  {
   "id": "citadelles",
   "titre": "Citadelles",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "bluff",
+   "strategie"
+  ],
+  "resume": "Un classique du bluff : chaque tour, on choisit secrètement un personnage (assassin, voleur, roi, architecte…) pour construire sa cité au plus vite.",
+  "tour": "Les personnages sont choisis en secret, puis appelés dans l'ordre. Quand le tien est appelé, tu prends de l'or ou des cartes, tu peux construire un quartier et tu utilises le pouvoir de ton personnage. Fin quand une cité est complète.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 2.1
  },
  {
   "id": "codex-naturalis",
@@ -419,80 +568,120 @@
    "codex naturalia"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   25,
+   25
+  ],
+  "age": 7,
+  "themes": [
+   "famille"
+  ],
+  "resume": "On construit un manuscrit enluminé en posant des cartes sur les coins des précédentes, pour collecter des ressources et remplir des objectifs.",
+  "tour": "Tu poses une carte de ta main en recouvrant au moins un coin d'une carte déjà posée. Elle peut rapporter des points selon les ressources visibles. Puis tu pioches pour revenir à trois cartes.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.6
  },
  {
   "id": "comanautes",
   "titre": "Comanautes",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Une aventure coopérative dans l'esprit d'un savant plongé dans le coma. Comme Aftermath, le plateau est un grand livre dont les pages sont les lieux de l'histoire.",
+  "tour": "On explore les pages du livre : chacun lance des dés et les utilise pour se déplacer, combattre ou fouiller. L'histoire avance selon les choix et les découvertes. On gagne ensemble en réveillant le patient.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 2.4
  },
  {
   "id": "concept",
   "titre": "Concept",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   12
+  ],
+  "duree": [
+   40,
+   40
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Un jeu de devinettes : il faut faire deviner un mot ou une expression en posant des pions sur un plateau rempli d'icônes, sans parler.",
+  "tour": "Une équipe de deux choisit un mot à faire deviner et place des pions sur les icônes qui le décrivent (couleur, forme, « animal », « grand »…). Les autres proposent des réponses à voix haute. Le premier qui trouve marque des points avec l'équipe qui fait deviner.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 1.3
  },
  {
   "id": "convoi-express",
   "titre": "Convoi Express",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Un jeu coopératif ferroviaire : ensemble, on gère un réseau de trains pour livrer toutes les marchandises à temps.",
+  "tour": "Chacun utilise ses actions pour faire avancer les trains, régler les aiguillages et charger ou livrer les marchandises. Il faut se coordonner : si le temps est écoulé avant la dernière livraison, toute l'équipe perd.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 2.2
  },
  {
   "id": "cryptide",
   "titre": "Cryptide",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   30,
+   50
+  ],
+  "age": 10,
+  "themes": [
+   "enquete"
+  ],
+  "resume": "Chaque joueur détient un indice sur le repaire d'une créature mystérieuse. En combinant les indices des autres sans qu'ils les révèlent, il faut trouver la seule case qui les respecte tous.",
+  "tour": "Tu interroges un joueur sur une case : il pose un disque si son indice l'autorise, un cube sinon. Ou tu tentes de trouver la créature. Si tu poses un cube, tu dois aussi révéler une case où elle ne peut pas être.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": 2.2
  },
  {
   "id": "daimyo-la-renaissance-de-l-empire",
