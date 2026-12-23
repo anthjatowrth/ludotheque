@@ -878,35 +878,65 @@
   "titre": "Daimyo : La Renaissance de l'Empire",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Après un grand cataclysme, le Japon se reconstruit et chaque clan veut devenir le nouveau Daimyo. Un gros jeu de développement, réservé aux joueurs aguerris.",
+  "tour": "Le jeu mélange beaucoup de mécaniques : tu améliores ton paquet de cartes au fil de la partie (deckbuilding), tu utilises des dés pour déclencher des actions, tu gères tes ressources et tu déploies tes troupes sur la carte pour y prendre des majorités. La popularité, qui fait gagner, vient de ces majorités, d'objectifs et de plusieurs pistes de progression.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.2,
+  "mecaniques": [
+   "deckbuilding",
+   "des",
+   "territoire",
+   "majorite"
+  ],
+  "univers": [
+   "asie",
+   "postapo"
+  ]
  },
  {
   "id": "dany",
   "titre": "Dany",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   8
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 14,
+  "themes": [
+   "ambiance",
+   "semicoop",
+   "bluff"
+  ],
+  "resume": "Tout se passe dans la tête de Dany. Chaque joueur y incarne en secret une personnalité… sauf un, qui est Dany lui-même et veut faire taire toutes ces voix.",
+  "tour": "La personnalité active reçoit une idée parmi cinq et doit la faire deviner en composant une scène avec des cartes Souvenir illustrées, sans parler ni mimer. Après discussion, un joueur donne la réponse et toute la table marque un succès ou un échec. Dany, caché parmi vous, brouille les pistes pour faire échouer le groupe, sans se faire griller. À la fin, on vote pour l'éliminer.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.2,
+  "mecaniques": [
+   "roles_caches",
+   "com_limitee",
+   "vote"
+  ],
   "univers": []
  },
  {
@@ -914,54 +944,98 @@
   "titre": "Daydream",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   15,
+   30
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un roll & write tout doux, ambiance lo-fi et boisson chaude : on remplit une grille de nuages pour dessiner des objets sur une étagère.",
+  "tour": "Tout le monde joue en même temps. On lance deux dés et chacun inscrit les deux chiffres dans deux nuages de sa grille, à côté d'un nuage déjà rempli. Quand une ligne est complète avec des chiffres tous différents, tu dessines un objet sur l'étagère. Le plateau se plie et se déplie : 8 décors, chacun avec ses petites règles, plus ou moins longs.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "rollwrite",
+   "des",
+   "simultane"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "dead-of-winter-a-la-croisee-des-chemins",
   "titre": "Dead of Winter : À la croisée des chemins",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "semicoop",
+   "narratif",
+   "horreur"
+  ],
+  "resume": "Un hiver sans fin, des zombies dehors et une colonie de survivants à faire tenir. On gagne ensemble… sauf que chacun a un objectif secret, et qu'il y a peut-être un traître à table.",
+  "tour": "Chaque manche, chacun lance ses dés d'action (un par survivant, plus un). Les dés servent à fouiller les lieux, tuer des zombies, barricader ou nettoyer la colonie ; chaque déplacement fait lancer le dé d'exposition, qui peut blesser ou contaminer. Pendant ton tour, ton voisin tire une carte Croisée des chemins et la lit si sa condition se déclenche : un petit moment d'histoire avec un choix à faire. En fin de manche, il faut nourrir tout le monde et régler la crise en cours, sinon le moral chute. On peut voter l'exil d'un joueur suspect.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.2,
+  "mecaniques": [
+   "des",
+   "roles_caches",
+   "vote",
+   "gestion_main"
+  ],
+  "univers": [
+   "postapo"
+  ]
  },
  {
   "id": "deep-blue",
   "titre": "Deep Blue",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Des plongeurs partent explorer des épaves et des récifs à la recherche de trésors. Plus on reste au fond, plus on risque de tout perdre.",
+  "tour": "À ton tour, tu joues des cartes Équipage pour déplacer ton bateau, recruter de nouveaux équipiers (ton paquet s'améliore au fil de la partie) ou lancer une plongée. En plongée, on révèle des cartes Danger une par une et chaque bateau présent sur le site choisit de continuer ou de remonter. Trop de dangers et ceux qui sont restés repartent les mains vides.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.7,
+  "mecaniques": [
+   "deckbuilding",
+   "stop_encore"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "delit-de-facies",
@@ -986,53 +1060,95 @@
   "titre": "Detective : A Modern Crime Board Game",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   120,
+   180
+  ],
+  "age": 16,
+  "themes": [
+   "deduction",
+   "narratif",
+   "coop"
+  ],
+  "resume": "Une vraie enquête de police moderne : on suit des pistes, on interroge des témoins et on fouille une base de données en ligne pour reconstituer l'affaire. Un scénario occupe une soirée.",
+  "tour": "Les enquêteurs disposent d'un nombre d'heures limité. Chaque piste suivie (aller sur un lieu, interroger quelqu'un, demander une analyse) coûte du temps et fait lire une carte. Certaines infos se vérifient sur la base de données Antares, sur internet. On prend des notes, on débat, on choisit quoi creuser, et quand le temps est écoulé on remplit le rapport final.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.9,
+  "mecaniques": [
+   "deduction",
+   "appli"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "detective-club",
   "titre": "Detective Club",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Un cousin de Dixit avec un intrus : un joueur ne connaît pas le mot et doit faire comme si.",
+  "tour": "Le joueur actif choisit un mot et le donne à tout le monde, sauf à un joueur : le Conspirateur. Chacun pose deux cartes illustrées en lien avec le mot, le Conspirateur improvise. Puis chacun explique ses choix et on vote pour démasquer l'intrus.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "roles_caches",
+   "vote"
+  ],
+  "univers": [
+   "art"
+  ]
  },
  {
   "id": "dice-theme-park",
   "titre": "Dice Theme Park",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Tu diriges un parc d'attractions forain, et tes visiteurs sont des dés : le but est de leur faire faire un maximum de manèges avant qu'ils rentrent chez eux.",
+  "tour": "Chaque manche, chacun choisit deux cartes de rôle numérotées de 1 à 6 : elles fixent l'ordre du tour et les actions (prendre des visiteurs, construire ou améliorer une attraction, recruter une mascotte…). À l'ouverture du parc, une attraction fonctionne si elle reçoit les bons dés : chaque passage fait baisser la valeur du dé, qui continue vers l'attraction voisine jusqu'à tomber à 1 et quitter le parc. Chaque tour de manège rapporte étoiles et argent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 2.8,
+  "mecaniques": [
+   "des",
+   "selection_roles",
+   "tuiles"
+  ],
   "univers": []
  },
  {
@@ -1040,36 +1156,58 @@
   "titre": "Dice Throne Marvel : Black Panther, Captain Marvel, Black Widow, Doctor Strange",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 8,
   "themes": [],
-  "resume": "",
-  "tour": "",
+  "resume": "Duel de super-héros à coups de dés : chaque perso a son plateau, ses dés et son paquet de cartes. Cette boîte contient Black Panther, Captain Marvel, Black Widow et Doctor Strange.",
+  "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "des",
+   "pouvoirs"
+  ],
+  "univers": [
+   "licence"
+  ]
  },
  {
   "id": "dice-throne-marvel-scarlet-witch-thor-loki-spider-man",
   "titre": "Dice Throne Marvel : Scarlet Witch, Thor, Loki, Spider-Man",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 8,
   "themes": [],
-  "resume": "",
-  "tour": "",
+  "resume": "Duel de super-héros à coups de dés : chaque perso a son plateau, ses dés et son paquet de cartes. Cette boîte contient Scarlet Witch, Thor, Loki et Spider-Man.",
+  "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "des",
+   "pouvoirs"
+  ],
+  "univers": [
+   "licence"
+  ]
  },
  {
   "id": "dice-throne-saison-1-moine-vs-paladin",
@@ -1079,90 +1217,156 @@
    "monk"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 8,
   "themes": [],
-  "resume": "",
-  "tour": "",
+  "resume": "Duel à coups de dés entre le Moine et le Paladin, chacun avec son plateau, ses dés et son paquet de cartes. Compatible avec les boîtes Marvel pour varier les affrontements.",
+  "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "des",
+   "pouvoirs"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "dig-your-way-out",
   "titre": "Dig Your Way Out",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   40,
+   60
+  ],
+  "age": 16,
+  "themes": [
+   "bluff"
+  ],
+  "resume": "Des détenus de la prison de Blackgate creusent chacun leur tunnel : le premier dehors gagne. Racket, coups bas et bagarres au programme.",
+  "tour": "Chaque tour, tu envoies ton détenu dans un lieu de la prison et chaque lieu a son action : récupérer des objets, fabriquer un outil, acheter avec des cigarettes, se faire soigner à l'infirmerie. On peut aussi racketter les autres, et les coups reçus t'empêchent de fabriquer ou de creuser tant que tu n'es pas soigné. Il faut surveiller la main des autres pour savoir qui menace qui. Avec tes outils, tu creuses ton trou.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "programmation",
+   "gestion_main",
+   "des"
+  ],
+  "univers": [
+   "polar",
+   "humour"
+  ]
  },
  {
   "id": "dix",
   "titre": "Dix",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "themes": [
+   "famille",
+   "ambiance"
+  ],
+  "resume": "Un stop ou encore avec des enchères : tire des cartes sans jamais dépasser dix.",
+  "tour": "Les joueurs tirent des cartes une par une en essayant d'en aligner le plus possible sans dépasser un total de 10, sinon ils sont grillés. Des jetons, à utiliser au bon moment, ajoutent une part d'enchères.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "stop_encore",
+   "encheres"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "dj-set",
   "titre": "DJ Set",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   16
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 12,
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Un blind test où il ne faut trouver ni le titre ni l'artiste, mais le lien avec un thème.",
+  "tour": "Le DJ choisit une carte Set parmi cinq, scanne son QR code et lance la playlist. Le thème est annoncé (couleurs, prénoms, villes…) : pour chaque extrait, les équipes cherchent le mot qui relie la chanson au thème, qu'il soit dans les paroles, le titre ou le nom du groupe. Un Set compte 7 chansons, l'équipe qui en trouve le plus gagne la carte. Deux Sets gagnés et c'est fini.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "quiz",
+   "appli"
+  ],
+  "univers": [
+   "musique"
+  ]
  },
  {
   "id": "dominion",
   "titre": "Dominion",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 13,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Le jeu qui a lancé le deckbuilding : tout le monde part du même petit paquet de cartes et l'améliore pour bâtir le royaume le plus riche.",
+  "tour": "Ton tour suit toujours le même ordre : Action (tu joues une carte Action), Achat (tu dépenses l'or de tes Trésors pour acheter une carte, qui part dans ta défausse), puis Ajustement (tu défausses tout et tu repioches 5 cartes). Les cartes Action donnent des actions, des achats ou des cartes en plus. Le piège : les cartes Victoire rapportent des points mais encombrent ton paquet. Les 10 piles de cartes Royaume changent à chaque partie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "deckbuilding",
+   "moteur"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "duck-cover",
@@ -1171,342 +1375,603 @@
    "duck duck go"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   7
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 6,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Une baignoire pleine de canards en plastique : il faut les empiler pour finir avec le score le plus bas, un peu dans l'esprit de Skyjo.",
+  "tour": "Chacun a 12 canards en grille de 4 sur 3. Le Captain révèle une carte et annonce un numéro : tout le monde en même temps déplace ce canard, soit vers une case vide, soit pour recouvrir un canard voisin. S'il est déjà recouvert, on fait « Coin ! ». La manche s'arrête quand quelqu'un a tout empilé ou quand assez de cartes sont défaussées. Le plus petit score après trois manches gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "simultane"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "enigma",
   "titre": "Enigma",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "deduction"
+  ],
+  "resume": "Un jeu de mots en pièces détachées : les lettres se construisent avec des segments, et il faut deviner le mot secret de celui qui code.",
+  "tour": "Le Codeur compose en secret, derrière un paravent, un mot de 3 à 6 lettres en assemblant des segments. Les autres reçoivent ces segments petit à petit et tentent de reconstituer les lettres puis le mot, un peu comme au pendu. Plus on trouve vite, plus on marque.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "mots",
+   "deduction"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "enquetes-a-los-angeles",
   "titre": "Enquêtes à Los Angeles",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   9
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "deduction",
+   "narratif",
+   "bluff"
+  ],
+  "resume": "Polar noir dans le Los Angeles des années 40 : des inspecteurs rivaux veulent boucler l'affaire les premiers, pendant qu'un joueur, le Marionnettiste, manipule l'enquête.",
+  "tour": "Les inspecteurs parcourent la ville pour fouiller les lieux et interroger témoins et suspects, ce qui fait apparaître de nouvelles preuves. Ils peuvent aussi intimider, cacher des preuves ou recruter des indics pour garder une longueur d'avance sur leurs collègues. En face, le Marionnettiste tire les ficelles pour faire accuser le mauvais suspect. Le premier inspecteur à monter un dossier solide contre le vrai coupable gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.4,
+  "mecaniques": [
+   "deduction",
+   "pouvoirs"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "escape-tales-the-awakening",
   "titre": "Escape Tales : The Awakening",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   120,
+   180
+  ],
+  "age": 16,
+  "themes": [
+   "escape",
+   "narratif",
+   "coop",
+   "horreur"
+  ],
+  "resume": "Un escape game narratif qui se lit comme un livre dont vous êtes le héros : un père tente de sauver sa fille plongée dans un coma mystérieux, et tout bascule dans l'étrange. Se joue en plusieurs soirées.",
+  "tour": "Chaque lieu est un grand plan découpé en zones numérotées. Fouiller une zone fait lire un paragraphe du livre, qui donne des objets, des indices ou des énigmes à résoudre ensemble. Les choix faits en route changent la suite et la fin de l'histoire.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.4,
+  "mecaniques": [
+   "livre",
+   "deduction"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "esquisse-8-joueurs",
   "titre": "Esquissé ? 8 joueurs",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Le téléphone arabe en dessins : un mot devient un gribouillis, puis un autre mot, puis un autre gribouillis… Moins on sait dessiner, plus on rit.",
+  "tour": "Chacun reçoit un mot secret et le dessine dans son carnet effaçable, puis passe le carnet à son voisin, qui écrit ce qu'il croit voir. Le suivant dessine ce nouveau mot, et ainsi de suite. Quand les carnets reviennent, on découvre comment tout a dérapé. On donne un point à son dessin préféré ; trois manches en tout.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "dessin",
+   "simultane"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "exploding-kittens-party-pack",
   "titre": "Exploding Kittens : Party Pack",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   10
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 7,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "La roulette russe des chatons explosifs, en version grand groupe jusqu'à 10.",
+  "tour": "Tu joues autant de cartes que tu veux (voir le dessus de la pioche, passer ton tour, faire piocher un autre…), puis tu termines en piochant une carte. Si c'est un Chaton explosif, tu es éliminé, sauf si tu as un Désamorçage pour le remettre où tu veux dans la pioche. Le dernier survivant gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "fantasy-realms",
   "titre": "Fantasy Realms",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un petit jeu de cartes à combos : avec 7 cartes en main à la fin, il faut composer la main qui rapporte le plus, entre armées, sorciers, dragons et inondations.",
+  "tour": "À ton tour, tu pioches une carte (dans la pioche ou parmi les cartes défaussées, visibles au centre) puis tu en défausses une. Chaque carte a une force et des bonus ou malus selon les autres cartes de ta main. Quand la défausse atteint 10 cartes, la partie s'arrête et on compte les mains.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "collection",
+   "gestion_main"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "fiesta-de-los-muertos",
   "titre": "Fiesta de los Muertos",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 12,
+  "themes": [
+   "ambiance",
+   "coop"
+  ],
+  "resume": "Un jeu d'association d'idées coopératif sur le jour des morts mexicain : chaque crâne cache un personnage, et il faut le retrouver à partir de mots qui se transforment de main en main.",
+  "tour": "Chacun tire un personnage (réel ou fictif) et écrit sur son ardoise crâne un mot qui l'évoque. On passe l'ardoise au voisin, qui efface le mot et en écrit un autre inspiré du précédent, et ainsi de suite. À la fin, on mélange les personnages avec des intrus et il faut retrouver ensemble qui se cache derrière chaque crâne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "com_limitee",
+   "mots"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "five-tribes",
   "titre": "Five Tribes",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   40,
+   80
+  ],
+  "age": 13,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Au pays des Mille et une nuits, on déplace des tribus de meeples sur un plateau de tuiles pour prendre le contrôle du sultanat.",
+  "tour": "On enchérit d'abord pour l'ordre du tour. À ton tour, tu ramasses tous les meeples d'une tuile et tu les égrènes un par un sur les tuiles suivantes, comme au mancala. Le dernier meeple doit tomber sur une tuile où sa couleur est déjà présente : tu retires alors tous les meeples de cette couleur et tu déclenches leur pouvoir (assassins, marchands, bâtisseurs…), puis l'action de la tuile. Vider une tuile te la fait gagner.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.8,
+  "mecaniques": [
+   "mancala",
+   "encheres",
+   "collection"
+  ],
+  "univers": [
+   "orient"
+  ]
  },
  {
   "id": "flip-7",
   "titre": "Flip 7",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   18
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Un stop ou encore ultra simple qui marche aussi avec beaucoup de monde.",
+  "tour": "À ton tour, tu prends une carte de plus ou tu t'arrêtes pour garder tes points. Si tu reçois un nombre que tu as déjà, tu perds tout pour la manche. Aligner 7 nombres différents rapporte un bonus et arrête la manche. Des cartes Action (geler, piocher 3, seconde chance) pimentent le tout. Premier à 200 points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "stop_encore"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "flotilla",
   "titre": "Flotilla",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   90,
+   150
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Du post-apo maritime : après la catastrophe, ce qu'il reste de l'humanité vit sur une flottille. On développe sa faction à la surface et dans les profondeurs. Un gros jeu, riche et exigeant.",
+  "tour": "Le jeu se joue sur deux zones, la surface et le fond, avec des mécaniques proches mais quelques différences. On y envoie ses équipages et ses plongeurs pour récolter des ressources, faire des recherches avec des dés spéciaux et améliorer sa flotte. Les personnages et cartes obtenus se retournent plus tard sur leur autre face, ce qui fait évoluer ta faction. La partie s'arrête quand tous les points de victoire préparés au départ ont été raflés.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.3,
+  "mecaniques": [
+   "deckbuilding",
+   "des"
+  ],
+  "univers": [
+   "postapo"
+  ]
  },
  {
   "id": "fog-of-love",
   "titre": "Fog of Love",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   60,
+   100
+  ],
+  "age": 17,
+  "themes": [
+   "narratif"
+  ],
+  "resume": "Une comédie romantique en jeu : deux personnages se rencontrent, et la partie raconte leur histoire, avec ses hauts et ses bas.",
+  "tour": "Chacun crée son personnage (traits, métier, petits travers) et reçoit une destinée secrète. À ton tour, tu joues une carte Scène qui pose une situation de couple ; souvent, chacun choisit sa réponse en secret et on révèle ensemble. Selon les choix, les personnalités évoluent et la satisfaction monte ou baisse. À la fin, chacun regarde si l'histoire l'a mené à sa destinée : rester ensemble, partir, ou se perdre dans l'autre.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.2,
+  "mecaniques": [
+   "jeu_de_role",
+   "simultane"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "fort",
   "titre": "Fort",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Des gamins construisent la cabane de leurs rêves avec leurs copains… qui changent de camp si on les néglige.",
+  "tour": "Ton paquet, ce sont tes copains. À ton tour, tu en joues un pour faire son action principale, que les autres peuvent copier en jouant une carte du même type. Les copains que tu n'as pas joués finissent dans ta cour, où les autres peuvent venir les recruter. Avec les jouets et les parts de pizza ramassés, tu agrandis ton fort et tu marques des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.1,
+  "mecaniques": [
+   "deckbuilding"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "full-metal-planete",
   "titre": "Full Metal Planète",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un classique français de 1988 : des compagnies minières débarquent sur une planète hostile pour rafler le plus de minerai possible avant de redécoller.",
+  "tour": "Chaque tour, tu dépenses des points d'action pour déplacer tes engins (crabes, barges, chars…), ramasser du minerai et tirer sur les unités adverses ou les capturer. Les marées changent le terrain et ouvrent ou ferment des passages. Les tours sont chronométrés, et à la fin il faut avoir ramené son butin dans son astronef et redécoller.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.1,
+  "mecaniques": [
+   "points_action",
+   "temps_reel"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "galaxy-trucker",
   "titre": "Galaxy Trucker",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "famille"
+  ],
+  "resume": "On construit en vitesse un vaisseau en bric et en broc, puis on le regarde partir en morceaux dans l'espace.",
+  "tour": "Chaque manche se joue en deux temps. D'abord tout le monde construit en même temps, en piochant des tuiles face cachée au centre (tuyaux, moteurs, canons, cabines, soutes) et en les fixant sur son plan, sablier en marche. Ensuite on vole : on révèle des cartes Aventure (météores, pirates, planètes à piller, épidémies) qui abîment ou récompensent les vaisseaux selon leur construction. Trois manches, avec des vaisseaux de plus en plus gros.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "temps_reel",
+   "tuiles"
+  ],
+  "univers": [
+   "sf",
+   "humour"
+  ]
  },
  {
   "id": "galerapagos",
   "titre": "Galèrapagos",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   12
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "semicoop",
+   "bluff",
+   "ambiance"
+  ],
+  "resume": "Naufragés sur une île, il faut construire un radeau ensemble avant l'ouragan. Mais quand l'eau et la nourriture manquent, on vote pour savoir qui ne mangera pas.",
+  "tour": "À ton tour, tu choisis une action : pêcher, ramasser de l'eau, couper du bois pour le radeau (au risque de te faire mordre par un serpent) ou fouiller l'épave pour trouver des objets. En fin de tour, il faut une ration d'eau et de nourriture par survivant ; s'il en manque, on vote pour éliminer quelqu'un. Seuls ceux qui embarquent sur le radeau gagnent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "vote",
+   "gestion_main"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "glasgow",
   "titre": "Glasgow",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un petit jeu à deux où deux marchands bâtissent la ville de Glasgow : contrats sur les docks, achat de bâtiments et gestion de ressources.",
+  "tour": "Les tuiles Contrat et Bâtiment forment un circuit au centre de la table. C'est toujours le joueur le plus en retard qui joue : aller loin pour prendre la tuile qu'on veut, c'est laisser à l'autre plusieurs coups gratuits. Les contrats rapportent des ressources, qui servent à construire des bâtiments dans la ville commune ; les points dépendent des combinaisons et de l'emplacement. La partie s'arrête au 20e bâtiment.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "tuiles",
+   "moteur"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "gloomhaven",
   "titre": "Gloomhaven",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "coop",
+   "aventure",
+   "narratif",
+   "strategie"
+  ],
+  "resume": "La grosse campagne de donjons : une bande de mercenaires enchaîne des scénarios tactiques, et l'histoire évolue selon leurs choix sur des dizaines de parties.",
+  "tour": "Pas de dés : chaque round, tu choisis secrètement 2 cartes de ta main. Chaque carte a une action en haut et une en bas, tu prends le haut de l'une et le bas de l'autre. L'initiative de la carte fixe ton ordre de jeu face aux monstres, qui suivent leur propre IA. Ta main sert aussi de chrono : quand tu n'as plus de cartes, ton personnage est épuisé. Entre les scénarios, la ville, les quêtes perso et les choix narratifs font avancer la campagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.9,
+  "mecaniques": [
+   "campagne",
+   "gestion_main",
+   "pouvoirs",
+   "livre"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "gods-love-dinosaurs",
   "titre": "Gods Love Dinosaurs",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   40,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "famille",
+   "strategie"
+  ],
+  "resume": "Tu joues un dieu qui façonne un écosystème : proies, prédateurs et dinosaures doivent trouver de quoi manger pour prospérer.",
+  "tour": "Chaque tour, tout le monde ajoute une tuile à son monde, ce qui fait naître des animaux (rats, grenouilles, lapins…). Vient ensuite la chaîne alimentaire : les prédateurs mangent les proies, puis les dinosaures mangent les prédateurs. Ceux qui n'ont rien à manger disparaissent, les dinosaures bien nourris pondent des œufs. Les dinosaures servent ensuite à dominer les territoires et à marquer des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "tuiles"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "greenville-1989",
@@ -1515,144 +1980,256 @@
    "greenville"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   20,
+   45
+  ],
+  "age": 16,
+  "themes": [
+   "coop",
+   "narratif",
+   "horreur",
+   "deduction"
+  ],
+  "resume": "Été 1989, une bande d'ados américains bascule dans un cauchemar. Un jeu coopératif de narration et d'interprétation d'images, déconseillé aux moins de 16 ans.",
+  "tour": "Chacun observe la carte illustrée devant son personnage et raconte ce qu'il y vit et ce qu'il compte faire. Le Guide tire de nouvelles cartes (une de plus que de joueurs), les dispose autour du plateau et place secrètement le jeton de chaque personnage sur la carte qui correspond, selon lui, à son récit. Chacun pose ensuite son propre jeton sur la carte qu'il pense être la bonne. Si ça colle, il garde la carte ; sinon son personnage s'enfonce dans l'horreur. On gagne si chacun réunit 4 cartes. Le rôle de Guide tourne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.7,
+  "mecaniques": [
+   "narration",
+   "deduction"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "gutenberg",
   "titre": "Gutenberg",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Au XVe siècle, chacun dirige un atelier d'imprimerie : honorer des commandes, améliorer ses presses et gagner l'appui de mécènes.",
+  "tour": "Le jeu mélange placement d'ouvriers et enchères : à chaque manche, on se dispute l'ordre dans lequel on accédera aux différentes actions. Ces actions permettent de récupérer des caractères, d'améliorer ses ateliers, de recruter des mécènes et surtout d'imprimer pour honorer des commandes. Au bout de six manches, l'imprimeur le plus riche et le plus renommé gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.7,
+  "mecaniques": [
+   "placement",
+   "encheres"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "happy-city",
   "titre": "Happy City",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un petit jeu de cartes où l'on construit sa ville : il faut des habitants, mais surtout des habitants heureux.",
+  "tour": "À ton tour, tu touches l'argent que rapporte ta ville, puis tu peux acheter un bâtiment parmi ceux proposés au centre. Certains rapportent de l'argent, d'autres des habitants ou du bonheur. À la fin, ton score, c'est ton nombre d'habitants multiplié par ton bonheur. La partie s'arrête quand quelqu'un a 10 bâtiments.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "moteur",
+   "collection"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "harry-potter-bataille-a-poudlard",
   "titre": "Harry Potter : Bataille à Poudlard",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 11,
+  "themes": [
+   "coop",
+   "aventure"
+  ],
+  "resume": "Un deckbuilding coopératif dans l'univers de Harry Potter : on joue Harry, Ron, Hermione ou Neville et on repousse les méchants à travers 7 années de plus en plus dures.",
+  "tour": "Ton tour commence par un événement des Forces du Mal et les effets des méchants en jeu. Ensuite tu joues tes cartes : l'influence sert à acheter de nouvelles cartes (sorts, objets, alliés), les attaques à combattre les méchants. Si les méchants prennent trop de lieux, tout le monde perd. Chaque année ouvre une nouvelle boîte avec de nouvelles cartes et règles.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "deckbuilding",
+   "campagne"
+  ],
+  "univers": [
+   "licence",
+   "fantasy"
+  ]
  },
  {
   "id": "hidden-leaders",
   "titre": "Hidden Leaders",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   20,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Chacun incarne en secret un des six héritiers de l'Empereur, allié à deux des quatre factions de l'île d'Oshra, et pousse le conflit dans le sens qui l'arrange, sans se dévoiler.",
+  "tour": "À ton tour, tu joues une carte Héros dans ton équipe (parfois face cachée) ou tu défausses. La plupart des héros font avancer ou reculer les deux jetons de puissance (Tribus des Collines et Armée Impériale), d'autres ont des effets spéciaux. À la fin, la position des deux jetons désigne la faction gagnante parmi les quatre. Les leaders alliés à cette faction sont prétendants, et celui qui a le plus de héros de cette faction l'emporte.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "roles_caches",
+   "gestion_main"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "hit",
   "titre": "Hit !",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Un stop ou encore de Reiner Knizia au Far West : on pioche pour accumuler du butin et on vole celui des autres.",
+  "tour": "À ton tour, tu mets d'abord à l'abri les cartes encore devant toi : elles sont gagnées. Puis tu révèles des cartes une par une, et chaque carte te permet de voler chez les autres toutes les cartes visibles de même valeur. Mais si tu tires une valeur que tu as déjà devant toi, tu perds tout ce que tu viens de révéler. Quand la pioche est vide, on compte les points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "stop_encore"
+  ],
+  "univers": [
+   "western",
+   "humour"
+  ]
  },
  {
   "id": "hit-extreme",
   "titre": "Hit ! Extrême",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "La version augmentée de Hit ! : mêmes règles, plus des cartes spéciales pour encore plus de crasses.",
+  "tour": "Comme dans Hit ! : à ton tour, tu mets à l'abri les cartes encore devant toi, puis tu révèles des cartes une par une en volant chez les autres celles de même valeur. Une valeur déjà présente devant toi et tu perds ce que tu viens de révéler. Les nouvelles cartes spéciales ajoutent des effets et des dilemmes.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "stop_encore"
+  ],
+  "univers": [
+   "western",
+   "humour"
+  ]
  },
  {
   "id": "hula-hoo",
   "titre": "Hula-Hoo !",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un petit jeu de défausse un peu vache, signé Jacques Zeimet : chaque animal doit garder son cerceau en l'air.",
+  "tour": "Chacun a 5 cartes en main et 5 cartes face visible devant lui. À ton tour, tu joues une carte de ta main ou de devant toi en respectant la condition posée par la carte précédente ; ta carte impose à son tour une condition au joueur suivant. Si tu ne peux pas, ton cerceau tombe et tu es éliminé de la manche, sauf avec un Joker. On gagne en se débarrassant de toutes ses cartes ou en restant le dernier en jeu.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "nature",
+   "humour"
+  ]
  },
  {
   "id": "humanity",
