@@ -266,8 +266,8 @@ function score(g,q){
   return best>=0.45 ? best : 0;
 }
 const hasTheme = (g,id) => { const t=THEMES.find(x=>x.id===id); return t.test ? !!t.test(g) : (g.themes||[]).includes(id); };
-const fmtP = g => { if(!g.joueurs) return null; const [a,b]=g.joueurs; return a===b?`${a} joueur${a>1?"s":""}`:`${a} à ${b} joueurs`; };
-const fmtD = g => { if(!g.duree) return null; const [a,b]=g.duree; return a===b?`${a} min`:`${a} à ${b} min`; };
+const fmtP = g => { if(!g.joueurs) return null; const [a,b]=g.joueurs; if(b>=30) return `${a} joueur${a>1?"s":""} et +`; return a===b?`${a} joueur${a>1?"s":""}`:`${a} à ${b} joueurs`; };
+const fmtD = g => { if(!g.duree) return null; const [a,b]=g.duree; if(a>=120&&a%60===0&&b%60===0) return a===b?`${a/60} h`:`${a/60} à ${b/60} h`; return a===b?`${a} min`:`${a} à ${b} min`; };
 const color = id => { let h=0; for(const c of id) h=(h*31+c.charCodeAt(0))>>>0; return COLORS[h%COLORS.length]; };
 const ph = g => `<div class="ph" style="background:${color(g.id)}">${esc(g.titre.replace(/^(le|la|les|l'|the)\s*/i,"").charAt(0).toUpperCase())}</div>`;
 const thumb = g => g.img_boite ? `<img src="${esc(g.img_boite)}" alt="" loading="lazy">` : ph(g);

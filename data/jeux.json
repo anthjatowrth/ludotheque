@@ -1042,18 +1042,31 @@
   "titre": "Délit de Faciès",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
+  "joueurs": [
+   2,
+   100
+  ],
+  "duree": [
+   10,
+   20
+  ],
   "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "themes": [
+   "ambiance",
+   "deduction"
+  ],
+  "resume": "Un Qui est-ce ? politiquement incorrect, pour adultes : il faut retrouver le personnage mystère en ne posant que des questions subjectives. Bref, on juge à la tête du client.",
+  "tour": "On étale 25 cartes visages et le maître du jeu en choisit un en secret. Chacun son tour, on lui pose une question sur la personnalité, les habitudes ou les goûts du personnage tel qu'on l'imagine (« Est-il abonné à Auto Moto ? »), jamais sur son physique, son âge ou son genre. Selon la réponse, on élimine des visages ; chaque personnage éliminé rapporte 1 point.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "deduction"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "detective-a-modern-crime-board-game",
@@ -1474,17 +1487,17 @@
    4
   ],
   "duree": [
-   120,
-   180
+   180,
+   360
   ],
-  "age": 16,
+  "age": 12,
   "themes": [
    "escape",
    "narratif",
    "coop",
    "horreur"
   ],
-  "resume": "Un escape game narratif qui se lit comme un livre dont vous êtes le héros : un père tente de sauver sa fille plongée dans un coma mystérieux, et tout bascule dans l'étrange. Se joue en plusieurs soirées.",
+  "resume": "Un escape game narratif qui se lit comme un livre dont vous êtes le héros : un père tente de sauver sa fille plongée dans un coma mystérieux, et tout bascule dans l'étrange. Compter 3 à 6 heures pour l'histoire complète, d'une traite ou en reprenant plus tard.",
   "tour": "Chaque lieu est un grand plan découpé en zones numérotées. Fouiller une zone fait lire un paragraphe du livre, qui donne des objets, des indices ou des énigmes à résoudre ensemble. Les choix faits en route changent la suite et la fin de l'histoire.",
   "img_boite": "",
   "img_jeu": "",
@@ -2236,54 +2249,95 @@
   "titre": "Humanity",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chaque équipe d'astronautes construit sa base scientifique sur Titan, la lune de Saturne. Un jeu de gestion au thème spatial réaliste, sans extraterrestres.",
+  "tour": "Tu diriges 3 astronautes. À ton tour, tu en envoies un produire des ressources sur ta base, ou à la station automatisée pour récupérer de nouveaux modules ou mener des expériences qui font avancer la recherche. Tu places ensuite les modules dans ta base : leur disposition (carrés, adjacences, objectifs) rapporte des points et permet d'améliorer tes astronautes. L'interaction se joue surtout sur les modules qu'on prend avant les autres.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.0,
+  "mecaniques": [
+   "placement",
+   "tuiles"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "iki",
   "titre": "Iki",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Dans le Japon d'Edo, on parcourt la grande rue commerçante pour engager des artisans, acheter des bâtiments et gagner en prestige, l'« iki ».",
+  "tour": "Ton personnage avance sur la rue commerçante, faite d'échoppes disposées en boucle. Chaque arrêt permet d'engager un artisan, d'acheter un bâtiment ou des marchandises, ou de faire travailler les artisans présents. Au fil des saisons, il faut payer le riz et le charbon, faire face aux incendies et faire progresser ses artisans pour gagner des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.7,
+  "mecaniques": [
+   "placement",
+   "collection"
+  ],
+  "univers": [
+   "asie",
+   "historique"
+  ]
  },
  {
   "id": "isle-of-skye",
   "titre": "Isle of Skye",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   50
+  ],
+  "age": 8,
+  "themes": [
+   "strategie",
+   "famille"
+  ],
+  "resume": "Chaque chef de clan agrandit son royaume écossais tuile après tuile. Le sel du jeu : c'est toi qui fixes le prix des tuiles que les autres peuvent t'acheter.",
+  "tour": "Chaque manche, tu pioches 3 tuiles, tu en défausses une en secret et tu fixes un prix pour les deux autres. Ensuite, chacun peut acheter une tuile chez un adversaire ; celles qui restent, tu les gardes en payant ton propre prix. Puis on pose ses tuiles dans son royaume. Quatre objectifs tirés au hasard, actifs à des manches différentes, changent la façon de marquer à chaque partie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.2,
+  "mecaniques": [
+   "tuiles",
+   "encheres"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "it-s-a-wonderful-world",
@@ -2300,54 +2354,95 @@
     "titre": "Guerre ou Paix"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun bâtit son empire dans un monde rétro-futuriste, à coups de cartes qui produisent de plus en plus. Un jeu de draft et de construction de moteur fluide, où tout le monde joue en même temps.",
+  "tour": "Chaque manche, on drafte : on garde une carte et on passe le reste, jusqu'à en avoir 7. Chaque carte est ensuite soit mise en construction dans ton empire, soit recyclée pour la ressource qu'elle donne. Viennent alors cinq phases de production (matériaux, énergie, science, or, exploration) : tout le monde produit en même temps et place ses cubes pour terminer ses constructions, qui produisent à leur tour. Quatre manches, et les combos de ton empire font les points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "draft",
+   "moteur",
+   "simultane"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "jaipur",
   "titre": "Jaipur",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 12,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Duel de marchands à Jaipur : on achète et on vend épices, soieries et pierres précieuses pour devenir le marchand attitré du Maharaja.",
+  "tour": "À ton tour, soit tu prends des cartes (une marchandise au marché, tous les chameaux, ou un échange de plusieurs cartes), soit tu vends des cartes d'un même type contre des jetons dont la valeur baisse au fil des ventes. Vendre 3, 4 ou 5 cartes d'un coup rapporte un bonus. La manche s'arrête quand trois piles de jetons sont vides ; il faut gagner deux manches.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.5,
+  "mecaniques": [
+   "collection",
+   "gestion_main"
+  ],
+  "univers": [
+   "asie"
+  ]
  },
  {
   "id": "jamaica",
   "titre": "Jamaica",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Une course de pirates autour de la Jamaïque, avec de l'or à piller, de la poudre et des combats en route.",
+  "tour": "Le capitaine du tour lance deux dés et choisit lequel sert le matin et lequel le soir. Chacun choisit en secret une carte de sa main qui indique, pour chaque moment, une action (avancer, reculer, charger de l'or, de la nourriture ou de la poudre) multipliée par la valeur du dé. On révèle et on joue. Il faut payer les escales, et quand deux bateaux se croisent, on se bat à la poudre et au dé. Quand quelqu'un boucle le tour de l'île, on compte l'or et la position.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.7,
+  "mecaniques": [
+   "course",
+   "des",
+   "gestion_main"
+  ],
+  "univers": [
+   "pirates"
+  ]
  },
  {
   "id": "k3",
@@ -2358,18 +2453,30 @@
    "k cube"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un petit jeu en bois sur l'ascension du K3 : on prépare son itinéraire en construisant sa pyramide, puis on grimpe sur la montagne commune.",
+  "tour": "Chacun construit d'abord sa propre pyramide de pièces, dans l'ordre qu'il veut : c'est là que tout se joue. Ensuite, à ton tour, tu prends une pièce libre de ta pyramide et tu la poses sur la montagne commune : elle doit chevaucher deux pièces, dont au moins une de sa couleur. Si tu ne peux plus jouer, tu abandonnes. Le dernier en course ou le premier à avoir posé toutes ses pièces gagne. Il y a aussi un mode coopératif.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "programmation"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "khora-l-apogee-d-un-empire",
@@ -2378,54 +2485,94 @@
    "khora"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   45,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun développe sa cité de la Grèce antique : économie, culture, armée et politique, en neuf manches.",
+  "tour": "Chaque manche, tu lances tes dés et tu les places sur des actions différentes (philosophie, législation, culture, commerce, armée, politique, développement). Chaque action demande une valeur minimale de dé, sinon il faut compenser avec des citoyens. Tu fais ainsi progresser ta cité sur ses pistes, tu joues des cartes Politique et tu remplis des objectifs.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.7,
+  "mecaniques": [
+   "des",
+   "moteur"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "king-of-tokyo-dark-edition",
   "titre": "King of Tokyo : Dark Edition",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "themes": [
+   "famille",
+   "ambiance"
+  ],
+  "resume": "Des monstres géants se battent pour Tokyo à coups de dés. Cette édition, plus sombre visuellement, ajoute une piste de Méchanceté.",
+  "tour": "Tu lances 6 dés jusqu'à trois fois, comme au Yahtzee : les chiffres font des points, les griffes frappent, les cœurs soignent, les éclairs paient des cartes Pouvoir. Le monstre dans Tokyo frappe tous les autres, mais tous les autres le frappent et il ne peut pas se soigner. Premier à 20 points ou dernier debout. La piste de Méchanceté donne des pouvoirs bonus.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.5,
+  "mecaniques": [
+   "des",
+   "pouvoirs"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "kitara",
   "titre": "Kitara",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Les royaumes d'Afrique de l'Est se disputent les terres autour du lac Victoria. Un jeu de conquête accessible, mêlant cartes et contrôle de territoire.",
+  "tour": "À ton tour, tu acquiers une carte qui rejoint ton royaume et te donne des guerriers ou des bonus, puis tu déplaces tes troupes sur la carte pour conquérir des régions et remplir des objectifs.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "territoire",
+   "collection"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "kosmopoli-t",
@@ -2434,18 +2581,33 @@
    "cosmopolit"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   6,
+   15
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "coop"
+  ],
+  "resume": "Coup de feu dans le restaurant le plus cosmopolite du monde : les clients commandent dans plus de 60 langues, et il faut les servir en 6 minutes chrono.",
+  "tour": "Un service dure 6 minutes. La Serveuse, écouteurs sur les oreilles, entend les commandes via l'appli et les répète comme elle peut. Le Maître d'hôtel les note et les transmet, et les Cuistots cherchent les bonnes cartes plats pour servir. Le jeu est évolutif : on débloque des niveaux avec de nouvelles langues et de nouveaux plats.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "temps_reel",
+   "appli",
+   "com_limitee"
+  ],
+  "univers": [
+   "cuisine"
+  ]
  },
  {
   "id": "kronologic-paris-1920",
@@ -2454,89 +2616,156 @@
    "chronologic"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "deduction"
+  ],
+  "resume": "Un Cluedo nouvelle génération à l'Opéra de Paris en 1920 : il faut reconstituer les déplacements des suspects dans le temps.",
+  "tour": "Chacun enquête derrière son paravent. À ton tour, tu choisis une plaquette heure ou personnage et tu la superposes à une carte lieu : les trous révèlent deux informations, une que tu annonces à tous et une que tu gardes pour toi. On note tout pour retracer qui était où sur six moments. Le premier à annoncer la bonne combinaison gagne. 3 scénarios de 5 enquêtes.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.1,
+  "mecaniques": [
+   "deduction"
+  ],
+  "univers": [
+   "polar",
+   "historique"
+  ]
  },
  {
   "id": "l-auberge-sanglante",
   "titre": "L'Auberge Sanglante",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Aubergistes sans scrupules dans la campagne du XIXe siècle : on détrousse les voyageurs… et il faut ensuite cacher les corps.",
+  "tour": "À ton tour, tu fais deux actions parmi : soudoyer un voyageur pour en faire un complice, construire une annexe, tuer un client, enterrer un cadavre ou blanchir l'argent. La plupart des actions demandent de défausser des complices de ta main. Et gare à la police qui passe : un cadavre mal caché coûte cher.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "humour",
+   "historique"
+  ]
  },
  {
   "id": "l-insondable",
   "titre": "L'Insondable",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   120,
+   240
+  ],
+  "age": 14,
+  "themes": [
+   "semicoop",
+   "horreur",
+   "bluff"
+  ],
+  "resume": "1913, un paquebot traverse l'Atlantique et des créatures des profondeurs l'attaquent. Les passagers doivent atteindre le port… mais des hybrides se cachent parmi eux.",
+  "tour": "À ton tour, tu fais deux actions (bouger, combattre, réparer, fouiller), puis vient une crise : tout le monde y contribue en secret avec des cartes de compétences, et les mauvaises cartes glissées par les traîtres la font échouer. Les humains doivent mener le navire à bon port ; les hybrides, et peut-être un cultiste, veulent le couler sans se faire démasquer. On peut voter pour enfermer un suspect au cachot.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.9,
+  "mecaniques": [
+   "roles_caches",
+   "vote",
+   "gestion_main"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "la-baie-des-marchands",
   "titre": "La Baie des Marchands",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun tient une boutique très différente sur le marché le plus célèbre des Cinq Royaumes. Un jeu de gestion très asymétrique, gros et riche.",
+  "tour": "Chaque journée, des aventuriers arrivent par bateau au port. Chacun utilise ensuite son temps pour agir dans sa boutique : produire des marchandises, améliorer son efficacité, recruter des habitants. Chaque marchand a ses propres règles de production. Les clients achètent ensuite selon ce qui leur est proposé, et le plus riche à la fin devient Roi des marchands.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.0,
+  "mecaniques": [
+   "pouvoirs",
+   "moteur"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "las-vegas",
   "titre": "Las Vegas",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "themes": [
+   "famille",
+   "ambiance"
+  ],
+  "resume": "Six casinos, des billets en jeu et une poignée de dés : un jeu de majorités très simple et plein de rebondissements.",
+  "tour": "À ton tour, tu lances tous tes dés restants et tu dois placer tous ceux d'une même valeur sur le casino portant ce numéro. Quand tout le monde a joué tous ses dés, chaque casino paie dans l'ordre ceux qui y ont le plus de dés. Piège : en cas d'égalité, les joueurs à égalité ne touchent rien.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.1,
+  "mecaniques": [
+   "des",
+   "majorite"
+  ],
   "univers": []
  },
  {
@@ -2546,72 +2775,129 @@
    "dillemme"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "narratif"
+  ],
+  "resume": "Un jeu legacy où chacun dirige une maison noble du conseil royal : on vote les décisions du royaume au fil d'une longue campagne, et l'histoire se souvient de tout.",
+  "tour": "Chaque partie, le roi soumet des dilemmes au conseil. On débat, puis chacun vote pour ou contre en misant du pouvoir. La décision fait bouger les jauges du royaume (richesse, moral, influence…) et débloque cartes, autocollants et événements qui modifient le jeu pour la suite. Chaque maison poursuit aussi ses objectifs secrets.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.4,
+  "mecaniques": [
+   "vote",
+   "negociation",
+   "campagne"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "le-roi-des-12",
   "titre": "Le Roi des 12",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "themes": [
+   "bluff",
+   "famille"
+  ],
+  "resume": "Les prétendants au trône des Douze Royaumes s'affrontent avec un dé à 12 faces et une poignée de personnages aux pouvoirs variés.",
+  "tour": "Chacun lance son dé à 12 faces. Puis tout le monde choisit en secret une carte personnage et on les révèle en même temps : les effets modifient son propre dé ou celui des autres, et les cartes identiques s'annulent. Les meilleurs totaux marquent des points, le meilleur score gagne la manche, et le premier à deux manches gagnées devient Roi des 12.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.4,
+  "mecaniques": [
+   "des",
+   "simultane"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "le-trone-de-fer-b-twix",
   "titre": "Le Trône de Fer : B'Twix",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "bluff",
+   "strategie"
+  ],
+  "resume": "Intrigues politiques à Port-Réal : chacun mène une grande maison du Trône de Fer et veut le petit conseil le plus puissant.",
+  "tour": "Chaque joueur a deux petits conseils, un de chaque côté, partagés avec ses voisins. On joue des cartes Influence pour attirer des alliés dans ces conseils, ce qui aide aussi le voisin qui partage le conseil. On gagne aussi des jetons Pouvoir, dont la valeur (1 à 3) reste cachée jusqu'à la fin. À chaque saison, des événements et des trahisons rebattent les cartes. À la fin, on additionne la puissance de ses deux conseils.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.2,
+  "mecaniques": [
+   "encheres",
+   "gestion_main"
+  ],
+  "univers": [
+   "licence",
+   "fantasy"
+  ]
  },
  {
   "id": "les-chateaux-de-bourgogne",
   "titre": "Les Châteaux de Bourgogne",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un classique de Stefan Feld : chacun développe son domaine en Bourgogne à la fin du Moyen Âge, tuile après tuile, avec deux dés à chaque tour.",
+  "tour": "À ton tour, tu lances tes deux dés et tu fais deux actions, une par dé : prendre une tuile sur l'emplacement du plateau qui correspond au chiffre, poser une tuile dans ton domaine sur une case du bon numéro, vendre des marchandises, ou prendre des ouvriers qui modifient les dés. Chaque type de tuile a son effet (bâtiments, animaux, mines, bateaux, savoirs) et compléter une zone de même couleur rapporte des points. Cinq phases de cinq tours.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.0,
+  "mecaniques": [
+   "des",
+   "tuiles"
+  ],
+  "univers": [
+   "medieval",
+   "historique"
+  ]
  },
  {
   "id": "les-loups-garous-de-thiercelieux-best-of",
@@ -2622,36 +2908,65 @@
     "titre": "Le Pacte"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   8,
+   28
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Le grand classique des soirées : un village, des loups-garous cachés parmi les habitants, et des débats enflammés. Ce Best Of réunit les rôles préférés de la gamme.",
+  "tour": "Un meneur distribue les rôles en secret. La nuit, tout le monde ferme les yeux et seuls certains personnages se réveillent à son appel : les loups choisissent une victime, la voyante espionne un joueur, la sorcière peut sauver ou tuer… Le jour, le village découvre la victime, débat et vote pour éliminer un suspect. Les villageois gagnent s'ils éliminent tous les loups, les loups s'ils dévorent le village.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "roles_caches",
+   "vote"
+  ],
+  "univers": [
+   "medieval",
+   "fantastique"
+  ]
  },
  {
   "id": "les-petites-bourgades",
   "titre": "Les Petites Bourgades",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   6
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 14,
+  "themes": [
+   "strategie",
+   "famille"
+  ],
+  "resume": "Les animaux de la forêt fondent leur petit village : il faut caser les ressources au bon endroit pour bâtir la plus belle bourgade sur une grille de 4 sur 4.",
+  "tour": "À tour de rôle, un joueur annonce une ressource (bois, brique, verre, blé ou pierre) et tout le monde doit la placer sur une case de sa grille. Quand des ressources forment le motif d'un bâtiment, on peut les retirer pour construire ce bâtiment sur l'une de ces cases. La partie s'arrête quand personne ne peut plus rien placer ; les cases vides font perdre des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.1,
+  "mecaniques": [
+   "simultane"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "les-ruines-perdues-de-narak",
@@ -2661,54 +2976,94 @@
    "lost ruins of arnak"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   120
+  ],
+  "age": 12,
+  "themes": [
+   "strategie",
+   "aventure"
+  ],
+  "resume": "Une expédition sur une île inexplorée à la recherche d'une civilisation disparue : on combine deckbuilding et placement d'ouvriers pour explorer, combattre des gardiens et faire des découvertes.",
+  "tour": "À ton tour, tu fais une seule action, puis c'est au suivant : jouer une carte pour son effet, envoyer un archéologue sur un site (en payant le transport indiqué par tes cartes) pour gagner des ressources ou découvrir un nouveau lieu, combattre un gardien, ou faire de la recherche pour avancer sur la piste. Ton paquet s'enrichit des objets et artefacts achetés. Cinq manches.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.9,
+  "mecaniques": [
+   "deckbuilding",
+   "placement"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "ligretto",
   "titre": "Ligretto",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   10,
+   15
+  ],
+  "age": 8,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Un jeu de cartes de rapidité pure, sans tour de jeu : tout le monde pose en même temps.",
+  "tour": "Chacun a son paquet et une pile Ligretto de 10 cartes. Tout le monde pose en même temps ses cartes au centre, sur des séries d'une même couleur, dans l'ordre de 1 à 10. Dès qu'un joueur vide sa pile Ligretto, il crie « Ligretto stop ! » : chaque carte posée au centre rapporte 1 point, chaque carte restante dans la pile en coûte 2.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "temps_reel"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "little-town",
   "titre": "Little Town",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "famille",
+   "strategie"
+  ],
+  "resume": "Un placement d'ouvriers accessible : on bâtit un petit village en récoltant bois, pierre, poisson et blé.",
+  "tour": "À ton tour, tu places un ouvrier sur une case du plateau pour récolter les ressources autour de lui, ou tu construis un bâtiment. Les bâtiments servent à tout le monde, mais celui qui en visite un paie son propriétaire. En fin de manche, il faut nourrir ses ouvriers. Des objectifs secrets ajoutent des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "placement"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "llama-land",
@@ -2717,18 +3072,31 @@
    "lama land"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 10,
+  "themes": [
+   "famille",
+   "strategie"
+  ],
+  "resume": "Chacun construit son paysage andin en relief pour y élever des lamas.",
+  "tour": "À ton tour, tu prends une tuile et tu la poses dans ton paysage, à plat ou par-dessus d'autres tuiles. Selon l'endroit, tu fais apparaître des lamas, des ressources ou des récompenses, et des objectifs communs rapportent des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "tuiles"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "loading",
@@ -2738,14 +3106,19 @@
   "joueurs": null,
   "duree": null,
   "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Un jeu de cartes nerveux, sans tours : tout le monde joue en même temps pour charger un maximum d'énergie.",
+  "tour": "Au signal « 3-2-1 Chargez ! », tout le monde joue en même temps et fait circuler des cartes en draft express pour accumuler un maximum de points d'énergie. Quand on est satisfait, on prend une carte Stop… mais il n'y en a pas pour tout le monde. Il existe aussi un mode expert et un mode à 2.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.2,
+  "mecaniques": [
+   "temps_reel",
+   "draft"
+  ],
   "univers": []
  },
  {
@@ -2753,17 +3126,27 @@
   "titre": "Longueur d'onde",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   12
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 14,
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Un jeu d'équipe où il faut se mettre dans la tête du médium : où place-t-il « une pizza ananas » entre « bon » et « mauvais » ?",
+  "tour": "Une équipe joue à la fois. Le médium voit en secret où se cache la cible sur la roue, puis tire une carte avec deux extrêmes (chaud/froid, sous-coté/surcoté…) et donne un indice qui doit tomber au bon endroit entre les deux. Son équipe discute et tourne l'aiguille, puis l'autre équipe parie si la cible est plus à gauche ou plus à droite. Plus on est près, plus on marque.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.1,
+  "mecaniques": [
+   "mots"
+  ],
   "univers": []
  },
  {
@@ -2771,17 +3154,28 @@
   "titre": "Lost Cities : Le Duel",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Le classique de Reiner Knizia : deux explorateurs lancent des expéditions vers des cités perdues, mais une expédition mal préparée fait perdre des points.",
+  "tour": "À ton tour, tu poses une carte (devant toi dans l'expédition de sa couleur, en ordre croissant, ou sur la défausse de cette couleur), puis tu pioches dans la pioche ou sur une défausse. Lancer une expédition coûte 20 points : il faut assez de cartes pour la rentabiliser. Les cartes Pari, posées avant les chiffres, multiplient le résultat, en bien comme en mal. Trois manches.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.5,
+  "mecaniques": [
+   "collection",
+   "gestion_main"
+  ],
   "univers": []
  },
  {
@@ -2789,18 +3183,34 @@
   "titre": "Loups-Garous pour une nuit",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   10
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 9,
+  "themes": [
+   "ambiance",
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Les Loups-Garous en une seule nuit et dix minutes, sans meneur et sans élimination.",
+  "tour": "Chacun reçoit un rôle secret et trois cartes restent au centre. Pendant une seule nuit, guidée par l'appli, les rôles se réveillent un par un : les loups se reconnaissent, la voyante regarde une carte, le voleur échange son rôle, la noiseuse échange ceux des autres… Au matin, personne n'est sûr de son rôle. Quelques minutes de débat, puis vote simultané : si un loup est éliminé, le village gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "roles_caches",
+   "vote",
+   "appli"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "love-letter",
