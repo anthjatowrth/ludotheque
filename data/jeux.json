@@ -24,7 +24,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.3
+  "poids": 1.3,
+  "mecaniques": [
+   "com_limitee"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "6-qui-surprend",
@@ -52,7 +58,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.2
+  "poids": 1.2,
+  "mecaniques": [
+   "simultane"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "7-wonders-duel",
@@ -81,11 +93,18 @@
    "strategie"
   ],
   "resume": "La version à deux de 7 Wonders : on développe sa civilisation sur trois âges, avec trois façons de gagner (militaire, science ou points). Un des meilleurs jeux en duel.",
-  "tour": "Tu prends une carte accessible dans la pyramide du centre, puis tu la construis, tu la défausses contre de l'argent, ou tu t'en sers pour bâtir une merveille. Attention : chaque carte prise peut en dévoiler une meilleure pour l'adversaire.",
+  "tour": "La partie dure trois âges. À chaque âge, les cartes sont disposées en pyramide, certaines face cachée. À ton tour, tu prends une carte accessible et tu la construis (en payant les ressources qui te manquent, plus cher si l'adversaire les produit), tu la défausses contre des pièces, ou tu t'en sers pour bâtir une de tes merveilles. Trois façons de gagner : repousser l'adversaire jusqu'au bout de la piste militaire, réunir six symboles scientifiques différents, ou avoir le plus de points à la fin du troisième âge.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.2
+  "poids": 2.2,
+  "mecaniques": [
+   "draft",
+   "collection"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "a-fake-artist-goes-to-new-york",
@@ -110,7 +129,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.1
+  "poids": 1.1,
+  "mecaniques": [
+   "roles_caches",
+   "dessin"
+  ],
+  "univers": [
+   "art"
+  ]
  },
  {
   "id": "abyss",
@@ -130,11 +156,18 @@
    "strategie"
   ],
   "resume": "Intrigues dans un royaume sous-marin : on rassemble des alliés pour recruter des seigneurs puissants et prendre le contrôle de territoires. Le matériel est superbe.",
-  "tour": "À ton tour, tu explores les profondeurs (tu révèles des alliés, que les autres peuvent t'acheter au passage), tu demandes le soutien du Conseil pour récupérer une pile de cartes, ou tu recrutes un seigneur en payant avec tes alliés.",
+  "tour": "À ton tour, trois choix. Explorer : tu retournes les cartes Allié une à une, et chaque adversaire peut acheter celle qui vient d'apparaître ; si personne ne l'achète, tu peux la garder ou continuer. Demander le soutien du Conseil : tu récupères une pile d'alliés d'une même race. Ou recruter un seigneur en payant avec des alliés de races différentes. Les seigneurs donnent des pouvoirs permanents et permettent de contrôler des territoires. La partie se termine quand quelqu'un recrute son septième seigneur.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.3
+  "poids": 2.3,
+  "mecaniques": [
+   "collection",
+   "pouvoirs"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "aftermath",
@@ -151,14 +184,26 @@
   ],
   "age": 14,
   "themes": [
-   "coop"
+   "coop",
+   "narratif",
+   "aventure"
   ],
   "resume": "Une aventure coopérative et narrative : l'humanité a disparu et de petits animaux tentent de faire vivre leur colonie dans les ruines. Le plateau est un grand livre dont les pages forment les lieux visités.",
-  "tour": "On part en mission sur une page du livre. Chacun déplace son personnage, fouille, combat ou interagit avec le décor, puis l'histoire avance selon ce qu'on découvre. Entre deux missions, on revient développer la colonie.",
+  "tour": "Une partie, c'est une mission tirée du Livre d'aventure, qui sert aussi de plateau. À ton tour, tu pioches 5 cartes Action : ce sont elles qui te font bouger, fouiller ou combattre. Pour réussir un test, tu poses une carte avec le bon symbole et tu peux en ajouter d'autres pour atteindre la difficulté. Pendant ce temps, une carte Calamité est révélée et des cartes Menace remplissent une piste : quand elle déborde, les ennemis passent à l'attaque. Entre deux missions, on rentre gérer la colonie, et c'est elle qu'il faut garder à flot pour gagner la campagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.4
+  "poids": 2.7,
+  "mecaniques": [
+   "deck_actions",
+   "tests",
+   "livre",
+   "campagne"
+  ],
+  "univers": [
+   "postapo",
+   "nature"
+  ]
  },
  {
   "id": "agricola",
@@ -178,11 +223,17 @@
    "strategie"
   ],
   "resume": "Le grand classique du placement d'ouvriers : on développe sa ferme au XVIIe siècle en labourant, semant, élevant des animaux et agrandissant sa maison, tout en nourrissant sa famille.",
-  "tour": "Chacun à son tour, on place un membre de sa famille sur une case d'action encore libre : prendre du bois, labourer, semer, construire… Lors des moissons, il faut nourrir toute la famille, sinon on prend des pénalités.",
+  "tour": "La partie dure 14 manches, et chaque manche ajoute une nouvelle action au plateau. Chacun à son tour, on place un membre de sa famille sur une case libre : prendre du bois, de l'argile ou de la nourriture, labourer, semer, poser des clôtures, agrandir la maison, ou faire un enfant, qui deviendra un ouvrier de plus. Une case prise est bloquée pour les autres. À certaines manches, c'est la moisson : il faut nourrir toute la famille, sinon on prend des cartes Mendicité. À la fin, on marque des points pour une ferme variée et bien remplie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 3.6
+  "poids": 3.6,
+  "mecaniques": [
+   "placement"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "alice-is-missing",
@@ -199,14 +250,22 @@
   ],
   "age": 15,
   "themes": [
-   "enquete"
+   "narratif",
+   "deduction"
   ],
   "resume": "Un jeu de rôle silencieux : Alice a disparu, et ses proches enquêtent pendant 90 minutes en ne communiquant que par SMS sur leurs téléphones, avec une bande-son en fond.",
   "tour": "Pas de vrais tours : pendant que le chrono tourne, chacun écrit en personnage dans la conversation de groupe ou en privé. À certains moments, on révèle des cartes indices qu'il faut intégrer à l'histoire. À la fin, on découvre ce qui est arrivé à Alice.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.6
+  "poids": 1.6,
+  "mecaniques": [
+   "temps_reel",
+   "jeu_de_role"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "alma-mater",
@@ -226,11 +285,17 @@
    "strategie"
   ],
   "resume": "On dirige une université à la Renaissance : attirer étudiants et professeurs, acheter des livres et faire rayonner son établissement. Un jeu de placement exigeant.",
-  "tour": "À ton tour, tu envoies tes étudiants et tes professeurs sur les emplacements d'action pour récupérer des livres, de l'argent ou de nouvelles recrues. Les combinaisons entre professeurs et étudiants font la différence.",
+  "tour": "La partie dure six manches. À chaque manche, tu envoies tes maîtres (4 à 6) sur le plateau pour recruter des étudiants, embaucher des professeurs, faire de la recherche ou acheter des livres. Les livres sont la monnaie du savoir : un étudiant en coûte, un professeur encore plus, et il faut des ducats pour en acheter, ce qui pousse à commercer avec les autres joueurs. Le but est d'accumuler le plus de prestige en fin de partie.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 3.4
+  "poids": 3.4,
+  "mecaniques": [
+   "placement"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "ark-nova",
@@ -250,11 +315,18 @@
    "strategie"
   ],
   "resume": "On conçoit un zoo moderne : enclos, animaux, mécènes et programmes de conservation. Un des jeux experts les mieux notés de ces dernières années.",
-  "tour": "Tu as cinq cartes Action en ligne (cartes, construction, animaux, association, sponsors). Plus une action est à droite, plus elle est puissante. Une fois jouée, elle revient tout à gauche, donc il faut bien choisir l'ordre.",
+  "tour": "Tu as cinq cartes Action en ligne : Cartes (piocher), Construction (enclos et bâtiments sur ton plateau), Animaux (installer des animaux dans les enclos), Association (projets de conservation, partenariats avec d'autres zoos) et Sponsors. Plus une carte est loin dans la ligne, plus son action est forte. Une fois jouée, elle revient en première position et les autres glissent. Deux pistes, l'attrait et la conservation, avancent l'une vers l'autre : la partie se termine quand elles se croisent chez un joueur.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 3.8
+  "poids": 3.8,
+  "mecaniques": [
+   "moteur",
+   "gestion_main"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "azul",
@@ -271,15 +343,20 @@
   ],
   "age": 8,
   "themes": [
-   "famille",
-   "strategie"
+   "famille"
   ],
   "resume": "On décore les murs d'un palais portugais avec des carreaux de faïence. Très joli sur la table, règles en cinq minutes, mais on se fait vite piquer les tuiles qu'on visait.",
   "tour": "À ton tour, tu prends toutes les tuiles d'une même couleur sur un présentoir (le reste part au centre) ou au centre de la table, puis tu les ranges sur une ligne de ton plateau. En fin de manche, chaque ligne complète envoie une tuile sur ton mur et rapporte des points selon ses voisines.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.8
+  "poids": 1.8,
+  "mecaniques": [
+   "draft"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "betrayal-at-house-on-the-hill",
@@ -297,14 +374,24 @@
   "age": 12,
   "themes": [
    "horreur",
+   "semicoop",
+   "narratif",
    "ambiance"
   ],
   "resume": "Une équipe explore une maison hantée qui se construit pièce par pièce. À un moment, la Hantise se déclenche : un des joueurs devient le traître et tout bascule dans l'un des 50 scénarios.",
-  "tour": "Tu te déplaces, tu découvres une nouvelle pièce et tu appliques ce qu'elle déclenche (événement, objet ou présage). Chaque présage peut lancer la Hantise : on consulte alors le livret, le traître lit le sien en secret, et la partie devient une confrontation.",
+  "tour": "Dans la première partie, on explore la maison ensemble : on se déplace, on découvre de nouvelles pièces en posant des tuiles, et on pioche des cartes Événement, Objet ou Présage. Les Présages obligent à lancer des dés, et à un moment la Hantise se déclenche. On consulte alors les livrets : en général, un joueur devient le traître et lit son objectif en secret, pendant que les autres lisent le leur. La suite est un affrontement propre au scénario, réglé par des jets de dés sur les caractéristiques des personnages.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.4
+  "poids": 2.4,
+  "mecaniques": [
+   "tuiles",
+   "des",
+   "roles_caches"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "blanc-manger-coco",
@@ -328,7 +415,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.0
+  "poids": 1.0,
+  "mecaniques": [
+   "mots"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "bomb-busters",
@@ -345,14 +438,20 @@
   ],
   "age": 12,
   "themes": [
-   "coop"
+   "coop",
+   "deduction"
   ],
   "resume": "Une équipe de démineurs doit désamorcer une bombe, mais les fils sont répartis entre les joueurs et chacun ne voit que les siens. Coopératif, avec 66 missions de plus en plus corsées. Spiel des Jahres 2025.",
   "tour": "Tu désignes un fil caché chez un coéquipier en annonçant sa valeur, qui doit être celle d'un de tes fils. Si c'est bon, les deux sont coupés. Sinon, le détonateur avance, et si c'était un fil rouge, tout explose.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.8
+  "poids": 1.8,
+  "mecaniques": [
+   "com_limitee",
+   "campagne"
+  ],
+  "univers": []
  },
  {
   "id": "brazil-imperial",
@@ -372,11 +471,18 @@
    "strategie"
   ],
   "resume": "Chacun développe son empire dans le Brésil du XIXe siècle : explorer, fonder des villes, construire, et affronter les voisins quand il le faut.",
-  "tour": "À ton tour, tu joues une action pour étendre ton empire : explorer de nouvelles régions, bâtir, recruter ou combattre. On marque des points en développant son territoire et ses bâtiments.",
+  "tour": "Chacun incarne un monarque avec ses propres pouvoirs. À ton tour, tu choisis d'abord une action sur ton plateau personnel parmi sept : déployer une unité militaire, acquérir des personnages historiques (pouvoirs et points), construire des fermes, des mines ou des villes, rénover un bâtiment, produire des ressources (bois, canne à sucre, coton, café), aller au port ou commercer. Puis vient le mouvement : explorer des lieux cachés ou attaquer un voisin, le combat se réglant en comparant la force des troupes, modifiée par des cartes. Remplir ses missions fait passer à l'ère suivante, et la partie s'arrête quand un joueur boucle la troisième.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 3.0
+  "poids": 3.0,
+  "mecaniques": [
+   "territoire",
+   "pouvoirs"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "canvas",
@@ -400,7 +506,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.6
+  "poids": 1.6,
+  "mecaniques": [
+   "draft",
+   "collection"
+  ],
+  "univers": [
+   "art"
+  ]
  },
  {
   "id": "carcassonne",
@@ -435,7 +548,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.9
+  "poids": 1.9,
+  "mecaniques": [
+   "tuiles",
+   "territoire"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "carro-combo",
@@ -459,7 +579,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.4
+  "poids": 1.4,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "cartographers",
@@ -483,7 +609,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.9
+  "poids": 1.9,
+  "mecaniques": [
+   "rollwrite"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "cerbere",
@@ -502,6 +634,7 @@
   ],
   "age": 10,
   "themes": [
+   "semicoop",
    "ambiance",
    "bluff"
   ],
@@ -510,7 +643,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.7
+  "poids": 1.7,
+  "mecaniques": [
+   "course",
+   "gestion_main"
+  ],
+  "univers": [
+   "mythologie"
+  ]
  },
  {
   "id": "chateau-combo",
@@ -534,7 +674,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.6
+  "poids": 1.6,
+  "mecaniques": [
+   "moteur"
+  ],
+  "univers": [
+   "medieval",
+   "humour"
+  ]
  },
  {
   "id": "citadelles",
@@ -559,7 +706,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.1
+  "poids": 2.1,
+  "mecaniques": [
+   "selection_roles",
+   "draft"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "codex-naturalis",
@@ -585,7 +739,15 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.6
+  "poids": 1.6,
+  "mecaniques": [
+   "tuiles",
+   "collection"
+  ],
+  "univers": [
+   "nature",
+   "medieval"
+  ]
  },
  {
   "id": "comanautes",
@@ -602,14 +764,24 @@
   ],
   "age": 14,
   "themes": [
-   "coop"
+   "coop",
+   "narratif",
+   "aventure"
   ],
   "resume": "Une aventure coopérative dans l'esprit d'un savant plongé dans le coma. Comme Aftermath, le plateau est un grand livre dont les pages sont les lieux de l'histoire.",
-  "tour": "On explore les pages du livre : chacun lance des dés et les utilise pour se déplacer, combattre ou fouiller. L'histoire avance selon les choix et les découvertes. On gagne ensemble en réveillant le patient.",
+  "tour": "On plonge dans le subconscient du patient, page après page d'un Livre d'aventure qui sert de plateau. À ton tour, tu tires 5 dés d'un sac : chaque couleur correspond à un type d'action (jaune pour fouiller, rouge pour attaquer au corps à corps…). Les dés noirs vont sur une piste de menace et finissent par réveiller les ennemis. Tu peux garder des dés pour plus tard ou en donner à un coéquipier. En campagne, il faut vaincre plusieurs démons intérieurs pour réveiller le docteur.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.4
+  "poids": 2.4,
+  "mecaniques": [
+   "des",
+   "livre",
+   "campagne"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "concept",
@@ -633,7 +805,11 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.3
+  "poids": 1.3,
+  "mecaniques": [
+   "mots"
+  ],
+  "univers": []
  },
  {
   "id": "convoi-express",
@@ -653,11 +829,19 @@
    "coop"
   ],
   "resume": "Un jeu coopératif ferroviaire : ensemble, on gère un réseau de trains pour livrer toutes les marchandises à temps.",
-  "tour": "Chacun utilise ses actions pour faire avancer les trains, régler les aiguillages et charger ou livrer les marchandises. Il faut se coordonner : si le temps est écoulé avant la dernière livraison, toute l'équipe perd.",
+  "tour": "À ton tour, tu révèles d'abord une carte Départ : elle fait entrer de nouveaux trains ou en fait avancer certains, de la valeur du dé de leur couleur (lents, moyens ou express). Ensuite, tu joues autant de cartes Action que tu veux pour passer des signaux au vert, changer des aiguillages ou déplacer un train, et tu recomplètes ta main à 5 cartes. Il faut livrer toutes les marchandises au port avant d'avoir épuisé les cartes Départ.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.2
+  "poids": 2.2,
+  "mecaniques": [
+   "gestion_main",
+   "des",
+   "pickdeliver"
+  ],
+  "univers": [
+   "trains"
+  ]
  },
  {
   "id": "cryptide",
@@ -674,14 +858,20 @@
   ],
   "age": 10,
   "themes": [
-   "enquete"
+   "deduction"
   ],
   "resume": "Chaque joueur détient un indice sur le repaire d'une créature mystérieuse. En combinant les indices des autres sans qu'ils les révèlent, il faut trouver la seule case qui les respecte tous.",
   "tour": "Tu interroges un joueur sur une case : il pose un disque si son indice l'autorise, un cube sinon. Ou tu tentes de trouver la créature. Si tu poses un cube, tu dois aussi révéler une case où elle ne peut pas être.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.2
+  "poids": 2.2,
+  "mecaniques": [
+   "deduction"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "daimyo-la-renaissance-de-l-empire",
@@ -697,7 +887,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dany",
@@ -713,7 +905,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "daydream",
@@ -729,7 +923,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dead-of-winter-a-la-croisee-des-chemins",
@@ -745,7 +941,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "deep-blue",
@@ -761,7 +959,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "delit-de-facies",
@@ -777,7 +977,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "detective-a-modern-crime-board-game",
@@ -793,7 +995,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "detective-club",
@@ -809,7 +1013,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dice-theme-park",
@@ -825,7 +1031,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange",
@@ -841,7 +1049,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dice-throne-marvel-scarlet-witch-thor-loki-spider-man",
@@ -857,7 +1067,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dice-throne-saison-1-moine-vs-paladin",
@@ -876,7 +1088,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dig-your-way-out",
@@ -892,7 +1106,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dix",
@@ -908,7 +1124,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dj-set",
@@ -924,7 +1142,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "dominion",
@@ -940,7 +1160,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "duck-cover",
@@ -958,7 +1180,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "enigma",
@@ -974,7 +1198,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "enquetes-a-los-angeles",
@@ -990,7 +1216,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "escape-tales-the-awakening",
@@ -1006,7 +1234,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "esquisse-8-joueurs",
@@ -1022,7 +1252,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "exploding-kittens-party-pack",
@@ -1038,7 +1270,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "fantasy-realms",
@@ -1054,7 +1288,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "fiesta-de-los-muertos",
@@ -1070,7 +1306,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "five-tribes",
@@ -1086,7 +1324,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "flip-7",
@@ -1102,7 +1342,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "flotilla",
@@ -1118,7 +1360,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "fog-of-love",
@@ -1134,7 +1378,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "fort",
@@ -1150,7 +1396,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "full-metal-planete",
@@ -1166,7 +1414,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "galaxy-trucker",
@@ -1182,7 +1432,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "galerapagos",
@@ -1198,7 +1450,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "glasgow",
@@ -1214,7 +1468,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "gloomhaven",
@@ -1230,7 +1486,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "gods-love-dinosaurs",
@@ -1246,7 +1504,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "greenville-1989",
@@ -1264,7 +1524,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "gutenberg",
@@ -1280,7 +1542,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "happy-city",
@@ -1296,7 +1560,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "harry-potter-bataille-a-poudlard",
@@ -1312,7 +1578,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "hidden-leaders",
@@ -1328,7 +1596,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "hit",
@@ -1344,7 +1614,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "hit-extreme",
@@ -1360,7 +1632,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "hula-hoo",
@@ -1376,7 +1650,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "humanity",
@@ -1392,7 +1668,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "iki",
@@ -1408,7 +1686,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "isle-of-skye",
@@ -1424,7 +1704,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "it-s-a-wonderful-world",
@@ -1450,7 +1732,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "jaipur",
@@ -1466,7 +1750,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "jamaica",
@@ -1482,7 +1768,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "k3",
@@ -1502,7 +1790,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "khora-l-apogee-d-un-empire",
@@ -1520,7 +1810,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "king-of-tokyo-dark-edition",
@@ -1536,7 +1828,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "kitara",
@@ -1552,7 +1846,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "kosmopoli-t",
@@ -1570,7 +1866,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "kronologic-paris-1920",
@@ -1588,7 +1886,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "l-auberge-sanglante",
@@ -1604,7 +1904,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "l-insondable",
@@ -1620,7 +1922,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "la-baie-des-marchands",
@@ -1636,7 +1940,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "las-vegas",
@@ -1652,7 +1958,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "le-dilemme-du-roi",
@@ -1670,7 +1978,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "le-roi-des-12",
@@ -1686,7 +1996,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "le-trone-de-fer-b-twix",
@@ -1702,7 +2014,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "les-chateaux-de-bourgogne",
@@ -1718,7 +2032,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "les-loups-garous-de-thiercelieux-best-of",
@@ -1738,7 +2054,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "les-petites-bourgades",
@@ -1754,7 +2072,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "les-ruines-perdues-de-narak",
@@ -1773,7 +2093,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "ligretto",
@@ -1789,7 +2111,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "little-town",
@@ -1805,7 +2129,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "llama-land",
@@ -1823,7 +2149,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "loading",
@@ -1839,7 +2167,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "longueur-d-onde",
@@ -1855,7 +2185,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "lost-cities-le-duel",
@@ -1871,7 +2203,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "loups-garous-pour-une-nuit",
@@ -1887,7 +2221,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "love-letter",
@@ -1912,7 +2248,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.2
+  "poids": 1.2,
+  "mecaniques": [
+   "gestion_main",
+   "deduction"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "mafia-de-cuba",
@@ -1928,7 +2271,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "maracaibo",
@@ -1944,7 +2289,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "mes-amis-sont",
@@ -1960,7 +2307,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "micromacro-crime-city-2-full-house",
@@ -1978,7 +2327,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "minuit-meurtre-en-mer",
@@ -1994,7 +2345,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "mission-pas-possible",
@@ -2012,7 +2365,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "moon-colony-bloodbath",
@@ -2028,7 +2383,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "mot-malin",
@@ -2046,7 +2403,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "mysterium",
@@ -2064,7 +2423,7 @@
   "age": 10,
   "themes": [
    "coop",
-   "enquete",
+   "deduction",
    "ambiance"
   ],
   "resume": "Un fantôme muet aide des médiums à résoudre son meurtre en leur envoyant des visions : des cartes illustrées très oniriques à interpréter.",
@@ -2072,7 +2431,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.9
+  "poids": 1.9,
+  "mecaniques": [
+   "com_limitee"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "near-and-far",
@@ -2088,7 +2453,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "nouvelles-contrees",
@@ -2104,7 +2471,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "ole-guacamole",
@@ -2120,7 +2489,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "oltree",
@@ -2136,7 +2507,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "operation-zebre",
@@ -2152,7 +2525,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "oriflamme",
@@ -2168,7 +2543,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "orleans",
@@ -2188,7 +2565,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "paleo",
@@ -2208,7 +2587,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "palm-island",
@@ -2224,7 +2605,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "paris-new-eden",
@@ -2240,7 +2623,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "parks",
@@ -2256,7 +2641,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "perspectives",
@@ -2272,7 +2659,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "pessoa",
@@ -2288,7 +2677,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "petits-meurtres-faits-divers",
@@ -2304,7 +2695,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "pili-pili",
@@ -2320,7 +2713,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "port-royal",
@@ -2336,7 +2731,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "port-royal-big-box",
@@ -2352,7 +2749,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "presages",
@@ -2368,7 +2767,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "q-e-quantitative-easing",
@@ -2387,7 +2788,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "res-arcana",
@@ -2403,7 +2806,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "revelations",
@@ -2419,7 +2824,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "ricochet-a-la-poursuite-du-comte-courant",
@@ -2435,7 +2842,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "riftforce",
@@ -2451,7 +2860,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "romeo-et-juliette",
@@ -2467,7 +2878,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "root",
@@ -2483,7 +2896,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "schotten-totten",
@@ -2501,7 +2916,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "scythe",
@@ -2521,7 +2938,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "sea-salt-paper",
@@ -2537,7 +2956,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "seasons",
@@ -2560,7 +2981,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "secret-hitler",
@@ -2576,7 +2999,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "shadow-house-mascarade",
@@ -2595,7 +3020,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "shadows-amsterdam",
@@ -2611,7 +3038,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "similo-contes",
@@ -2627,7 +3056,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "skull-king",
@@ -2652,7 +3083,13 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.7
+  "poids": 1.7,
+  "mecaniques": [
+   "paris"
+  ],
+  "univers": [
+   "pirates"
+  ]
  },
  {
   "id": "sky-team",
@@ -2668,7 +3105,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "skyjo",
@@ -2692,7 +3131,11 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 1.1
+  "poids": 1.1,
+  "mecaniques": [],
+  "univers": [
+   "abstrait"
+  ]
  },
  {
   "id": "small-world-of-warcraft",
@@ -2710,7 +3153,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "space-gate-odyssey",
@@ -2726,7 +3171,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "spicy",
@@ -2742,7 +3189,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "splendor-marvel",
@@ -2758,7 +3207,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "spy-club",
@@ -2774,7 +3225,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "star-realms",
@@ -2790,7 +3243,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "stranger-things-attack-of-the-mind-flayer",
@@ -2806,7 +3261,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "sucre-ou-sale",
@@ -2824,7 +3281,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "sur-une-echelle-de-1-a-t-rex",
@@ -2840,7 +3299,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "sushi-go",
@@ -2856,7 +3317,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "symbiose",
@@ -2872,7 +3335,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "t-i-m-e-stories",
@@ -2907,7 +3372,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "tag-team",
@@ -2923,7 +3390,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "terraforming-mars",
@@ -2943,7 +3412,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "the-crew-la-quete-de-la-planete-nine",
@@ -2968,7 +3439,14 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.0
+  "poids": 2.0,
+  "mecaniques": [
+   "com_limitee",
+   "campagne"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "the-gang",
@@ -2984,7 +3462,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "the-mind",
@@ -3000,7 +3480,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "tichu",
@@ -3016,7 +3498,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "tiny-epic-dinosaurs",
@@ -3034,7 +3518,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "top-ten",
@@ -3050,7 +3536,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "toy-battle",
@@ -3066,7 +3554,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "trek-12",
@@ -3082,7 +3572,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "tres-fute",
@@ -3098,7 +3590,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "trio",
@@ -3114,7 +3608,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "ttmc-tu-te-mets-combien",
@@ -3132,7 +3628,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "two-rooms-and-a-boom",
@@ -3150,7 +3648,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "under-falling-skies",
@@ -3166,7 +3666,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "unlock",
@@ -3198,14 +3700,19 @@
   "age": 10,
   "themes": [
    "coop",
-   "enquete"
+   "escape"
   ],
   "resume": "Des escape games en boîte : 60 minutes pour sortir, avec des cartes numérotées à combiner et une appli gratuite pour le chrono et les indices. Chaque boîte contient trois aventures.",
   "tour": "On fouille les cartes révélées : chaque numéro visible permet de piocher la carte correspondante. On additionne un objet rouge et un objet bleu pour les combiner, et on tape les codes trouvés dans l'appli. Les erreurs coûtent des minutes.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": 2.0
+  "poids": 2.0,
+  "mecaniques": [
+   "appli",
+   "temps_reel"
+  ],
+  "univers": []
  },
  {
   "id": "varuna-demeter-2",
@@ -3223,7 +3730,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "velonimo",
@@ -3239,7 +3748,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "villainous",
@@ -3265,7 +3776,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "visite-royale",
@@ -3281,7 +3794,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "viticulture",
@@ -3297,7 +3812,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "welcome-to-the-moon",
@@ -3313,7 +3830,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "welcome-to-your-perfect-home",
@@ -3329,7 +3848,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "wonder-book",
@@ -3345,7 +3866,9 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  },
  {
   "id": "zenith",
@@ -3361,6 +3884,8 @@
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null
+  "poids": null,
+  "mecaniques": [],
+  "univers": []
  }
 ]

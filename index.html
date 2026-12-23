@@ -59,7 +59,7 @@ h1,h2,h3{font-family:var(--font-display);margin:0}
 /* Thématiques en tuiles illustrées */
 .section-title{font-family:var(--font-display);font-size:1.15rem;font-weight:600;margin:6px 2px 10px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
-@media(min-width:980px){.tiles{grid-template-columns:repeat(11,1fr)}}
+@media(min-width:980px){.tiles{grid-template-columns:repeat(8,1fr)}}
 .tile{background:var(--bg-card);border:1.5px solid var(--border-subtle);border-radius:16px;padding:10px 6px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:var(--shadow-soft);transition:transform .2s ease,border-color .2s ease}
 .tile:hover{transform:translateY(-2px)}
 .tile svg{width:40px;height:40px}
@@ -68,6 +68,15 @@ h1,h2,h3{font-family:var(--font-display);margin:0}
 .players{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 2px 0;font-size:14px;color:var(--text-muted)}
 .pill{border:1px solid var(--border-subtle);background:var(--bg-card);border-radius:var(--radius-pill);min-width:38px;padding:6px 11px;cursor:pointer;font-size:14px;font-weight:600}
 .pill[aria-pressed="true"]{background:var(--text-main);color:#fff;border-color:var(--text-main)}
+
+.more-btn{margin:14px 2px 0;border:0;background:none;color:var(--accent-terracotta);font-weight:700;cursor:pointer;padding:4px 0}
+#more{background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:18px;padding:6px 14px 14px;margin-top:8px;box-shadow:var(--shadow-soft)}
+#more h3{font-family:var(--font-sans);font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin:12px 0 8px}
+#more .row{display:flex;gap:6px;flex-wrap:wrap}
+#more .pill{font-size:13px;font-weight:600;padding:5px 11px}
+.kw{display:flex;gap:6px;flex-wrap:wrap}
+.kw button{border:1px solid var(--border-subtle);background:var(--bg-card);border-radius:var(--radius-pill);padding:3px 10px;font-size:13px;cursor:pointer}
+.kw button.u{background:#EEF3F1;border-color:transparent}
 
 /* Grille de jeux */
 .count{color:var(--text-muted);font-size:14px;margin:22px 2px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -156,7 +165,7 @@ footer a{color:inherit}
     <symbol id="i-ambiance" viewBox="0 0 48 48"><path d="M8 42l8-24 16 16z" fill="#D49A3A"/><path d="M12 30l6 6M14 24l10 10" stroke="#fff" stroke-width="2.5" opacity=".7"/><circle cx="34" cy="10" r="3" fill="#C8553D"/><circle cx="40" cy="22" r="2.5" fill="#32628D"/><circle cx="26" cy="8" r="2" fill="#2D6A5F"/><rect x="36" y="30" width="5" height="5" rx="1" transform="rotate(25 38 32)" fill="#6B4572"/><path d="M28 18c3-5 7-6 10-4" stroke="#C8553D" stroke-width="2.5" fill="none" stroke-linecap="round"/></symbol>
     <symbol id="i-coop" viewBox="0 0 48 48"><path d="M24 15c-2-4-9-4-9 1 0 4 9 9 9 9s9-5 9-9c0-5-7-5-9-1z" fill="#C8553D" transform="translate(0 -9)"/><use href="#meeple" x="3" y="16" width="24" height="24" fill="#32628D"/><use href="#meeple" x="21" y="16" width="24" height="24" fill="#D49A3A"/></symbol>
     <symbol id="i-plis" viewBox="0 0 48 48"><rect x="9" y="12" width="17" height="25" rx="3" transform="rotate(-18 17 25)" fill="#32628D" stroke="#fff" stroke-width="1.5"/><rect x="16" y="9" width="17" height="25" rx="3" fill="#D49A3A" stroke="#fff" stroke-width="1.5"/><rect x="23" y="12" width="17" height="25" rx="3" transform="rotate(18 31 25)" fill="#C8553D" stroke="#fff" stroke-width="1.5"/><path d="M31 21l2 3.5 4 .5-3 2.5 1 4-4-2-4 2 1-4-3-2.5 4-.5z" fill="#fff" transform="rotate(18 31 25)"/></symbol>
-    <symbol id="i-enquete" viewBox="0 0 48 48"><circle cx="20" cy="20" r="12" fill="#F4E9D2" stroke="#32628D" stroke-width="5"/><path d="M29 29l11 11" stroke="#6B4572" stroke-width="6" stroke-linecap="round"/><path d="M14 18a7 7 0 0 1 6-5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-deduction" viewBox="0 0 48 48"><circle cx="20" cy="20" r="12" fill="#F4E9D2" stroke="#32628D" stroke-width="5"/><path d="M29 29l11 11" stroke="#6B4572" stroke-width="6" stroke-linecap="round"/><path d="M14 18a7 7 0 0 1 6-5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
     <symbol id="i-horreur" viewBox="0 0 48 48"><path d="M10 40V21C10 12 16 6 24 6s14 6 14 15v19l-4.5-4-4.5 4-5-4-5 4-4.5-4z" fill="#6B4572"/><ellipse cx="19" cy="21" rx="3" ry="4" fill="#F9F5EB"/><ellipse cx="29" cy="21" rx="3" ry="4" fill="#F9F5EB"/><ellipse cx="24" cy="30" rx="3" ry="2.5" fill="#241E1C"/></symbol>
     <symbol id="i-bluff" viewBox="0 0 48 48"><path d="M6 14c6-3 12-4 18-4s12 1 18 4c0 14-7 24-18 24S6 28 6 14z" fill="#D49A3A"/><path d="M12 19c2-2 6-2 8 0-2 2-6 2-8 0zM28 19c2-2 6-2 8 0-2 2-6 2-8 0z" fill="#241E1C"/><path d="M16 28c4 3 12 3 16 0" stroke="#241E1C" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M42 14c2 4 1 8-2 10" stroke="#C8553D" stroke-width="2.5" fill="none" stroke-linecap="round"/></symbol>
     <symbol id="i-famille" viewBox="0 0 48 48"><path d="M8 22L24 8l16 14v18a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" fill="#C8553D"/><path d="M5 23L24 6l19 17" stroke="#6B4572" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="28" width="8" height="14" rx="1.5" fill="#F9F5EB"/><rect x="12" y="24" width="6" height="6" rx="1" fill="#D49A3A"/><rect x="30" y="24" width="6" height="6" rx="1" fill="#D49A3A"/></symbol>
@@ -167,6 +176,10 @@ footer a{color:inherit}
     <symbol id="i-costaud" viewBox="0 0 48 48"><circle cx="24" cy="24" r="8" fill="#F9F5EB" stroke="#32628D" stroke-width="5"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.6 10.6l4.2 4.2M33.2 33.2l4.2 4.2M10.6 37.4l4.2-4.2M33.2 14.8l4.2-4.2" stroke="#32628D" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="24" r="3" fill="#C8553D"/></symbol>
     <symbol id="i-any" viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="8" fill="#F4E9D2" stroke="#D49A3A" stroke-width="2.5"/><circle cx="17" cy="17" r="3" fill="#6B4572"/><circle cx="31" cy="31" r="3" fill="#6B4572"/><circle cx="24" cy="24" r="3" fill="#6B4572"/><circle cx="31" cy="17" r="3" fill="#6B4572"/><circle cx="17" cy="31" r="3" fill="#6B4572"/></symbol>
     <symbol id="i-versus" viewBox="0 0 48 48"><path d="M8 8l18 18M12 4l-8 8M40 8L22 26M36 4l8 8" stroke="#6E655E" stroke-width="3.5" stroke-linecap="round"/><path d="M6 40l12-12 4 4-12 12z" fill="#C8553D"/><path d="M42 40L30 28l-4 4 12 12z" fill="#32628D"/></symbol>
+    <symbol id="i-escape" viewBox="0 0 48 48"><rect x="10" y="20" width="28" height="22" rx="4" fill="#D49A3A"/><path d="M16 20v-5a8 8 0 0 1 16 0" stroke="#6E655E" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="24" cy="29" r="3.5" fill="#241E1C"/><rect x="22.5" y="30" width="3" height="7" rx="1.5" fill="#241E1C"/><circle cx="40" cy="10" r="5" fill="#F9F5EB" stroke="#C8553D" stroke-width="2.5"/><path d="M40 7v3l2 1.5" stroke="#C8553D" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-narratif" viewBox="0 0 48 48"><path d="M24 12c-5-4-12-4-18-2v28c6-2 13-2 18 2z" fill="#32628D"/><path d="M24 12c5-4 12-4 18-2v28c-6-2-13-2-18 2z" fill="#2D6A5F"/><path d="M10 16c3-1 7-1 10 1M10 21c3-1 7-1 10 1M10 26c3-1 7-1 10 1M28 17c3-2 7-2 10-1M28 22c3-2 7-2 10-1" stroke="#F9F5EB" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M33 26l3 6 3-6z" fill="#C8553D"/></symbol>
+    <symbol id="i-aventure" viewBox="0 0 48 48"><path d="M6 12l11-4 14 4 11-4v28l-11 4-14-4-11 4z" fill="#F4E9D2" stroke="#D49A3A" stroke-width="2.5" stroke-linejoin="round"/><path d="M17 8v28M31 12v28" stroke="#D49A3A" stroke-width="2"/><path d="M11 30c4-2 6-8 11-8s6 4 10 2" stroke="#C8553D" stroke-width="2.5" stroke-dasharray="3 3" fill="none"/><path d="M33 19l4 4M37 19l-4 4" stroke="#6B4572" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-semicoop" viewBox="0 0 48 48"><use href="#meeple" x="2" y="14" width="24" height="24" fill="#2D6A5F"/><use href="#meeple" x="22" y="14" width="24" height="24" fill="#C8553D"/><path d="M30 4l-4 12 3 1-2 6 7-10-3-1 3-8z" fill="#D49A3A"/></symbol>
     <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   </defs>
 </svg>
@@ -194,6 +207,8 @@ footer a{color:inherit}
     <h2 class="section-title">Envie de…</h2>
     <div class="tiles" id="themes"></div>
     <div class="players" id="players"><span>Nous sommes</span></div>
+    <button class="more-btn" id="moreBtn" type="button" aria-expanded="false">Plus de filtres ▾</button>
+    <div id="more" hidden></div>
   </section>
 
   <main>
@@ -215,17 +230,27 @@ const THEMES = [
   {id:"ambiance", label:"Ambiance"},
   {id:"coop",     label:"Coopératif"},
   {id:"plis",     label:"Jeu de plis"},
-  {id:"enquete",  label:"Enquête & escape"},
+  {id:"semicoop", label:"Semi-coop & trahison"},
+  {id:"narratif", label:"Histoire & narratif"},
+  {id:"aventure", label:"Aventure & campagne"},
+  {id:"deduction",label:"Déduction & enquête"},
+  {id:"escape",   label:"Escape game"},
   {id:"horreur",  label:"Horreur"},
   {id:"bluff",    label:"Bluff"},
   {id:"famille",  label:"Famille"},
   {id:"strategie",label:"Stratégie"},
   {id:"groupe",   label:"Grand groupe",      test:g=>g.joueurs&&g.joueurs[1]>=7},
 ];
+const MECA = {deck_actions:"Deck d'actions",deckbuilding:"Deckbuilding",placement:"Placement d'ouvriers",draft:"Draft",moteur:"Construction de moteur",tuiles:"Pose de tuiles",des:"Dés",rollwrite:"Roll / flip & write",encheres:"Enchères",programmation:"Programmation",com_limitee:"Communication limitée",roles_caches:"Rôles cachés",selection_roles:"Sélection de rôles",gestion_main:"Gestion de main",pickdeliver:"Pick-up & deliver",territoire:"Contrôle de territoire",campagne:"Campagne",temps_reel:"Temps réel",appli:"Appli",deduction:"Déduction",collection:"Collection",course:"Course",livre:"Livre d'aventure",tests:"Tests de compétence",pouvoirs:"Pouvoirs asymétriques",mots:"Mots & devinettes",dessin:"Dessin",paris:"Paris & annonces",simultane:"Choix simultanés",jeu_de_role:"Jeu de rôle",memoire:"Mémoire",dexterite:"Adresse",vote:"Vote",negociation:"Négociation"};
+const UNIV = {fantasy:"Fantasy",sf:"Science-fiction",postapo:"Post-apo",fantastique:"Fantastique",historique:"Historique",medieval:"Médiéval",nature:"Nature & animaux",polar:"Polar & crime",mythologie:"Mythologie",pirates:"Pirates",abstrait:"Abstrait",humour:"Humour",licence:"Licence (films, BD…)",art:"Art",trains:"Trains & transports",espionnage:"Espionnage",western:"Western",asie:"Asie",cuisine:"Cuisine"};
+const DIFF = {simple:"Simple",moyen:"Moyen",costaud:"Costaud"};
+const DUREE = {rapide:"30 min max",moyenne:"30 min à 1 h",longue:"Plus d'1 h"};
 const COLORS = ["#C8553D","#2D6A5F","#6B4572","#D49A3A","#32628D"];
 const icon = (id,size) => `<svg ${size?`width="${size}" height="${size}"`:""} aria-hidden="true"><use href="#i-${id}"/></svg>`;
 
-let pushed=false, fromQuiz=false, JEUX=[], state={q:"",themes:new Set(),players:null};
+let pushed=false, fromQuiz=false, JEUX=[];
+const emptyState = () => ({q:"",themes:new Set(),players:null,meca:new Set(),univ:new Set(),diff:new Set(),duree:new Set()});
+let state=emptyState();
 const $ = s => document.querySelector(s);
 const norm = s => (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
 const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -245,12 +270,16 @@ const fmtD = g => { if(!g.duree) return null; const [a,b]=g.duree; return a===b?
 const color = id => { let h=0; for(const c of id) h=(h*31+c.charCodeAt(0))>>>0; return COLORS[h%COLORS.length]; };
 const ph = g => `<div class="ph" style="background:${color(g.id)}">${esc(g.titre.replace(/^(le|la|les|l'|the)\s*/i,"").charAt(0).toUpperCase())}</div>`;
 const thumb = g => g.img_boite ? `<img src="${esc(g.img_boite)}" alt="" loading="lazy">` : ph(g);
+const poidsCat = p => p==null ? null : p<1.7 ? "simple" : p<=2.6 ? "moyen" : "costaud";
+const dureeCat = g => !g.duree ? null : g.duree[1]<=30 ? "rapide" : g.duree[1]<=60 ? "moyenne" : "longue";
 const fits = (g,n) => g.joueurs && g.joueurs[0]<=n && (n>=8 ? g.joueurs[1]>=8 : g.joueurs[1]>=n);
 
 function filtered(){
   const q = norm(state.q);
   return JEUX.map(g=>({g,s:score(g,q)}))
-    .filter(({g,s})=> s>0 && [...state.themes].every(t=>hasTheme(g,t)) && (state.players==null || fits(g,state.players)))
+    .filter(({g,s})=> s>0 && [...state.themes].every(t=>hasTheme(g,t)) && (state.players==null || fits(g,state.players))
+      && [...state.meca].every(m=>(g.mecaniques||[]).includes(m)) && [...state.univ].every(u=>(g.univers||[]).includes(u))
+      && (!state.diff.size || state.diff.has(poidsCat(g.poids))) && (!state.duree.size || state.duree.has(dureeCat(g))))
     .sort((a,b)=> b.s-a.s || a.g._sort.localeCompare(b.g._sort,"fr",{numeric:true}))
     .map(x=>x.g);
 }
@@ -267,7 +296,10 @@ function render(){
       ${tags.length?`<div class="mini-icons" title="${tags.map(t=>t.label).join(", ")}">${tags.map(t=>icon(t.id)).join("")}</div>`:""}</div></button>`;
   }).join("");
   $("#empty").hidden = list.length>0;
-  const active = state.q || state.themes.size || state.players!=null;
+  const nAdv = state.meca.size+state.univ.size+state.diff.size+state.duree.size;
+  const active = state.q || state.themes.size || state.players!=null || nAdv;
+  $("#moreBtn").textContent = (nAdv?`Plus de filtres (${nAdv})`:"Plus de filtres") + ($("#more").hidden?" ▾":" ▴");
+  document.querySelectorAll("#more .pill").forEach(b=>b.setAttribute("aria-pressed",String(state[b.dataset.k].has(b.dataset.v))));
   $("#count").textContent = active ? `${list.length} jeu${list.length>1?"x":""} trouvé${list.length>1?"s":""}` : `Tous les jeux (${JEUX.length})`;
   $("#reset").hidden = !active;
   document.querySelectorAll("#themes .tile").forEach(b=>b.setAttribute("aria-pressed",state.themes.has(b.dataset.t)));
@@ -278,7 +310,8 @@ function render(){
 function openGame(id, push=true){
   const g = JEUX.find(x=>x.id===id); if(!g) return;
   if($("#quiz").open){ fromQuiz=true; $("#quiz").close(); }
-  const facts = [fmtP(g)&&"👥 "+fmtP(g), fmtD(g)&&"⏱ "+fmtD(g), g.age&&"🎂 dès "+g.age+" ans"].filter(Boolean);
+  const facts = [fmtP(g)&&"👥 "+fmtP(g), fmtD(g)&&"⏱ "+fmtD(g), g.age&&"🎂 dès "+g.age+" ans", poidsCat(g.poids)&&"🧠 "+DIFF[poidsCat(g.poids)]].filter(Boolean);
+  const kw = (k,list,dict,cls) => list&&list.length?`<div class="kw">${list.map(v=>`<button class="${cls}" onclick="pickKw('${k}','${v}')">${esc(dict[v]||v)}</button>`).join("")}</div>`:"";
   const tags = THEMES.filter(t=>hasTheme(g,t.id));
   const pic = (src,cap) => `<figure>${src?`<img src="${esc(src)}" alt="${esc(cap+" : "+g.titre)}" loading="lazy">`:ph(g)}<figcaption>${cap}</figcaption></figure>`;
   $("#sheet").innerHTML = `
@@ -289,7 +322,9 @@ function openGame(id, push=true){
       ${facts.length?`<div class="facts">${facts.map(f=>`<span class="fact">${f}</span>`).join("")}</div>`:""}
       ${tags.length?`<div class="tags">${tags.map(t=>`<button class="tag" onclick="pickTheme('${t.id}')">${icon(t.id)}${t.label}</button>`).join("")}</div>`:""}
       ${g.resume?`<h3>En bref</h3><p>${esc(g.resume)}</p>`:""}
-      ${g.tour?`<h3>Un tour de jeu</h3><p>${esc(g.tour)}</p>`:""}
+      ${g.tour?`<h3>Comment on joue</h3><p>${esc(g.tour)}</p>`:""}
+      ${(g.mecaniques||[]).length?`<h3>Mécaniques</h3>${kw("meca",g.mecaniques,MECA,"")}`:""}
+      ${(g.univers||[]).length?`<h3>Univers</h3>${kw("univ",g.univers,UNIV,"u")}`:""}
       ${!g.resume?`<div class="todo">La fiche détaillée de ce jeu arrive bientôt.</div>`:""}
       ${g.extensions.length?`<h3>Extensions${g.extensions.length>1?" ("+g.extensions.length+")":""}</h3>
         <ul class="ext">${g.extensions.map(e=>`<li><b>${esc(e.titre)}</b>${e.desc?`<span>${esc(e.desc)}</span>`:""}</li>`).join("")}</ul>`:""}
@@ -298,7 +333,8 @@ function openGame(id, push=true){
   if(push){ history.pushState({id},"","#"+id); pushed=true; }
 }
 function closeGame(){ if(pushed){ pushed=false; history.back(); } else $("#dlg").close(); }
-function pickTheme(t){ state.themes=new Set([t]); state.q=""; $("#q").value=""; closeGame(); render(); $("#themes").scrollIntoView({behavior:"smooth"}); }
+function pickKw(k,v){ state=emptyState(); state[k].add(v); $("#q").value=""; $("#more").hidden=false; closeGame(); render(); $("#more").scrollIntoView({behavior:"smooth"}); }
+function pickTheme(t){ state=emptyState(); state.themes.add(t); $("#q").value=""; closeGame(); render(); $("#themes").scrollIntoView({behavior:"smooth"}); }
 window.addEventListener("popstate",()=>{ const id=location.hash.slice(1); if(id && id!=="quiz") openGame(id,false); else if($("#dlg").open){ pushed=false; $("#dlg").close(); } });
 $("#dlg").addEventListener("close",()=>{ if(location.hash) history.replaceState(null,"",location.pathname+location.search); if(fromQuiz){ fromQuiz=false; $("#quiz").showModal(); } });
 $("#dlg").addEventListener("click",e=>{ if(e.target.id==="dlg") closeGame(); });
@@ -311,13 +347,14 @@ const QUESTIONS = [
    options:[{v:"rapide",label:"Rapide",sub:"30 minutes max",ic:"rapide"},{v:"moyenne",label:"Moyenne",sub:"entre 30 min et 1 h",ic:"moyen"},{v:"longue",label:"Longue",sub:"on a la soirée devant nous",ic:"strategie"},{v:"any",label:"Peu importe",ic:"any"}]},
   {key:"tete", title:"Côté prise de tête ?",
    options:[{v:"simple",label:"Simple à prendre en main",sub:"règles en 5 minutes",ic:"simple"},{v:"moyen",label:"Un peu de réflexion",sub:"sans y laisser de neurones",ic:"moyen"},{v:"costaud",label:"On veut se creuser la tête",sub:"stratégie, optimisation",ic:"costaud"},{v:"any",label:"Peu importe",ic:"any"}]},
-  {key:"ambiance", title:"Quelle ambiance ?",
-   options:[{v:"rire",label:"Rigoler ensemble",sub:"bluff, ambiance, chambrage",ic:"ambiance"},{v:"coop",label:"Jouer en équipe",sub:"on gagne ou on perd ensemble",ic:"coop"},{v:"versus",label:"S'affronter",sub:"que le meilleur gagne",ic:"versus"},{v:"any",label:"Peu importe",ic:"any"}]},
+  {key:"style", title:"Tu aimes plutôt…",
+   options:[{v:"histoire",label:"Vivre une histoire",sub:"scénario, aventure, cartes à lire",ic:"narratif"},{v:"optim",label:"Optimiser et calculer",sub:"bien jouer ses coups, construire",ic:"strategie"},{v:"deduire",label:"Déduire et résoudre",sub:"enquête, énigmes, escape game",ic:"deduction"},{v:"rire",label:"Rigoler ensemble",sub:"bluff, ambiance, chambrage",ic:"ambiance"},{v:"any",label:"Un peu de tout",ic:"any"}]},
+  {key:"ambiance", title:"En équipe ou chacun pour soi ?",
+   options:[{v:"coop",label:"Tous ensemble",sub:"on gagne ou on perd ensemble",ic:"coop"},{v:"semicoop",label:"Ensemble… jusqu'à la trahison",sub:"semi-coopératif, traître",ic:"semicoop"},{v:"versus",label:"Chacun pour soi",sub:"que le meilleur gagne",ic:"versus"},{v:"any",label:"Peu importe",ic:"any"}]},
   {key:"envie", title:"Une envie en particulier ?", multi:true,
-   options:[{v:"enquete",label:"Mener l'enquête",ic:"enquete"},{v:"horreur",label:"Se faire peur",ic:"horreur"},{v:"plis",label:"Un jeu de plis",ic:"plis"},{v:"famille",label:"Un jeu familial",ic:"famille"}]},
+   options:[{v:"aventure",label:"Une campagne à suivre",ic:"aventure"},{v:"escape",label:"Un escape game",ic:"escape"},{v:"horreur",label:"Se faire peur",ic:"horreur"},{v:"plis",label:"Un jeu de plis",ic:"plis"},{v:"famille",label:"Un jeu familial",ic:"famille"}]},
 ];
 let qStep=0, qAns={};
-const poidsCat = p => p==null ? null : p<1.7 ? "simple" : p<=2.6 ? "moyen" : "costaud";
 
 function recommend(a){
   const pool = JEUX.filter(g=>g.joueurs && fits(g,a.n));
@@ -335,10 +372,13 @@ function recommend(a){
       if(pc===a.tete){ s+=3; why.push({simple:"facile à expliquer",moyen:"un peu de réflexion",costaud:"de quoi se creuser la tête"}[pc]); }
       else if(!(pc==="moyen"||a.tete==="moyen")) s-=2;
     }
-    const coop=hasTheme(g,"coop");
-    if(a.ambiance==="rire" && (hasTheme(g,"ambiance")||hasTheme(g,"bluff"))){ s+=3; why.push("ambiance garantie"); }
-    if(a.ambiance==="coop"){ if(coop){ s+=3; why.push("coopératif"); } else s-=1; }
-    if(a.ambiance==="versus"){ if(!coop){ s+=2; why.push("chacun pour soi"); } else s-=2; }
+    const coop=hasTheme(g,"coop"), semi=hasTheme(g,"semicoop");
+    const st={histoire:["narratif","aventure"],deduire:["deduction","escape"],rire:["ambiance","bluff"]}[a.style];
+    if(st){ if(st.some(t=>hasTheme(g,t))){ s+=3; why.push({histoire:"une vraie histoire",deduire:"de quoi se creuser les méninges",rire:"ambiance garantie"}[a.style]); } else s-=1; }
+    if(a.style==="optim"){ if(hasTheme(g,"strategie")||(g.poids||0)>=2.2){ s+=3; why.push("des choix à optimiser"); } else s-=1; }
+    if(a.ambiance==="coop"){ if(coop){ s+=3; why.push("coopératif"); } else s-=2; }
+    if(a.ambiance==="semicoop"){ if(semi){ s+=3; why.push("avec un traître possible"); } else if(coop) s+=1; else s-=1; }
+    if(a.ambiance==="versus"){ if(!coop&&!semi){ s+=2; why.push("chacun pour soi"); } else s-=2; }
     for(const e of (a.envie||[])) if(hasTheme(g,e)){ s+=2; why.push(THEMES.find(t=>t.id===e).label.toLowerCase()); }
     return {g,s,why};
   }).sort((x,y)=>y.s-x.s || x.g._sort.localeCompare(y.g._sort));
@@ -389,9 +429,18 @@ $("#quizBtn").addEventListener("click",startQuiz);
 $("#quiz").addEventListener("click",e=>{ if(e.target.id==="quiz") $("#quiz").close(); });
 
 /* ---------- Filtres ---------- */
+function buildMore(){
+  const used = k => [...new Set(JEUX.flatMap(g=>g[k]||[]))];
+  const grp = (title,k,dict,vals) => vals.length?`<h3>${title}</h3><div class="row">${vals.map(v=>`<button class="pill" type="button" data-k="${k}" data-v="${v}" aria-pressed="false">${esc(dict[v]||v)}</button>`).join("")}</div>`:"";
+  const sortL = (vals,dict) => vals.sort((a,b)=>(dict[a]||a).localeCompare(dict[b]||b,"fr"));
+  $("#more").innerHTML = grp("Durée","duree",DUREE,Object.keys(DUREE)) + grp("Difficulté","diff",DIFF,Object.keys(DIFF))
+    + grp("Mécaniques","meca",MECA,sortL(used("mecaniques"),MECA)) + grp("Univers","univ",UNIV,sortL(used("univers"),UNIV));
+}
+$("#moreBtn").addEventListener("click",()=>{ const m=$("#more"); m.hidden=!m.hidden; $("#moreBtn").setAttribute("aria-expanded",String(!m.hidden)); render(); });
+$("#more").addEventListener("click",e=>{ const b=e.target.closest(".pill"); if(!b) return; const S=state[b.dataset.k], v=b.dataset.v; S.has(v)?S.delete(v):S.add(v); render(); });
 $("#q").addEventListener("input",e=>{ state.q=e.target.value; render(); });
 $("#grid").addEventListener("click",e=>{ const c=e.target.closest(".game-card"); if(c) openGame(c.dataset.id); });
-$("#reset").addEventListener("click",()=>{ state={q:"",themes:new Set(),players:null}; $("#q").value=""; render(); });
+$("#reset").addEventListener("click",()=>{ state=emptyState(); $("#q").value=""; render(); });
 $("#rand").addEventListener("click",()=>{ const l=filtered(); if(l.length) openGame(l[Math.floor(Math.random()*l.length)].id); });
 $("#themes").innerHTML = THEMES.map(t=>`<button class="tile" type="button" data-t="${t.id}" aria-pressed="false">${icon(t.id)}<span>${t.label}</span></button>`).join("");
 $("#themes").addEventListener("click",e=>{ const b=e.target.closest(".tile"); if(!b) return; const t=b.dataset.t; state.themes.has(t)?state.themes.delete(t):state.themes.add(t); render(); });
@@ -401,8 +450,10 @@ $("#players").addEventListener("click",e=>{ const b=e.target.closest(".pill"); i
 fetch("data/jeux.json",{cache:"no-cache"}).then(r=>r.json()).then(data=>{
   JEUX = data.map(g=>{
     const names=[g.titre,...(g.alias||[]),...g.extensions.map(e=>e.titre)].map(norm);
-    return {...g,_names:names,_hay:names.join(" | "),_sort:norm(g.titre)};
+    const kws=[...(g.mecaniques||[]).map(m=>MECA[m]||m),...(g.univers||[]).map(u=>UNIV[u]||u)].map(norm);
+    return {...g,_names:names,_hay:[...names,...kws].join(" | "),_sort:norm(g.titre)};
   });
+  buildMore();
   render();
   const id=location.hash.slice(1);
   if(id==="quiz") startQuiz(); else if(id) openGame(id,false);
