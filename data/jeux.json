@@ -3249,54 +3249,95 @@
   "titre": "Mafia de Cuba",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   6,
+   12
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "bluff",
+   "deduction",
+   "ambiance"
+  ],
+  "resume": "Le Parrain s'est fait dérober des diamants dans sa boîte à cigares. Autour de lui : ses fidèles… et peut-être des voleurs, un agent du FBI ou un chauffeur.",
+  "tour": "La boîte à cigares fait le tour de la table : chacun, en secret, y prend soit des diamants (il devient voleur), soit un rôle (fidèle, agent, chauffeur, enfant des rues). Le dernier la rend au Parrain, qui découvre ce qui manque. Il interroge ensuite les joueurs comme il veut et doit démasquer les voleurs pour récupérer ses diamants, sans accuser un fidèle ni tomber sur l'agent.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "roles_caches"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "maracaibo",
   "titre": "Maracaibo",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   120
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un gros jeu d'aventure et de commerce dans les Caraïbes du XVIIe siècle, où trois nations se disputent l'influence. Il peut se jouer en campagne.",
+  "tour": "Ton bateau fait le tour des Caraïbes : à ton tour, tu avances de quelques cases et tu fais l'action du lieu où tu t'arrêtes (quêtes, livraisons, combats pour une nation, exploration). Les arrêts en ville te permettent aussi de jouer des cartes de ta main pour construire ton tableau, qui te rapporte revenus et bonus. Un explorateur avance sur une piste d'histoire commune. Quatre tours de carte, et les points viennent de partout.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.5,
+  "mecaniques": [
+   "gestion_main",
+   "moteur",
+   "course"
+  ],
+  "univers": [
+   "pirates",
+   "historique"
+  ]
  },
  {
   "id": "mes-amis-sont",
   "titre": "Mes amis sont…",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   100
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 16,
+  "themes": [
+   "ambiance"
+  ],
+  "resume": "Un jeu d'ambiance en équipes où il faut retrouver les suggestions automatiques des moteurs de recherche. Pour gagner, il faut penser comme Internet.",
+  "tour": "Un arbitre lit le début d'une recherche internet, par exemple « Comment faire semblant de… », et les deux équipes ont 40 secondes pour retrouver les suggestions automatiques qu'affichent les moteurs de recherche. Chaque bonne réponse rapporte des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "quiz"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "micromacro-crime-city-2-full-house",
@@ -3305,36 +3346,64 @@
    "micro macro"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   15,
+   45
+  ],
+  "age": 12,
+  "themes": [
+   "deduction",
+   "coop"
+  ],
+  "resume": "Un immense plan de ville en noir et blanc, fourmillant de détails, sur lequel on suit à la loupe le fil de crimes. Ce deuxième volume propose de nouvelles affaires.",
+  "tour": "Pas de tours : tout le monde se penche ensemble sur le plan. On tire une carte d'affaire qui pose des questions (qui, pourquoi, où est passée l'arme ?) et on cherche les réponses en suivant les personnages, dessinés à plusieurs moments de la journée. Les réponses se vérifient au dos des cartes.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "deduction"
+  ],
+  "univers": [
+   "polar",
+   "humour"
+  ]
  },
  {
   "id": "minuit-meurtre-en-mer",
   "titre": "Minuit, Meurtre en Mer",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "deduction",
+   "narratif"
+  ],
+  "resume": "Un passager est retrouvé mort à bord du Majestic, un paquebot de croisière. Des détectives privés en congrès à bord font la course pour résoudre l'affaire.",
+  "tour": "Chaque détective a quelques actions par tour pour se déplacer sur le navire et interroger suspects et membres d'équipage, en lisant les réponses dans le livret d'enquête. Une réponse peut être lue à tout le monde ou gardée pour soi. Pendant ce temps, le navire avance vers le port : à l'arrivée, chacun répond aux questions (coupable, mobile, comment la victime est morte) et marque des points.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.0,
+  "mecaniques": [
+   "deduction",
+   "points_action"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "mission-pas-possible",
@@ -3343,36 +3412,63 @@
    "fuse"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 10,
+  "themes": [
+   "coop"
+  ],
+  "resume": "Dix minutes chrono pour désamorcer un maximum de bombes ensemble, avec une poignée de dés et beaucoup de cris.",
+  "tour": "On lance des dés de couleur, chacun en prend un à tour de rôle et le place sur une carte Bombe devant lui en respectant ses contraintes (couleur, valeur, ordre). Un dé qu'on ne peut pas placer fait des dégâts. Il faut se répartir les dés en parlant vite, avant que le temps ne soit écoulé.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "temps_reel",
+   "des"
+  ],
+  "univers": [
+   "sf"
+  ]
  },
  {
   "id": "moon-colony-bloodbath",
   "titre": "Moon Colony Bloodbath",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   45,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Par l'auteur de Dominion : chacun développe sa colonie lunaire… et regarde des catastrophes en tuer les habitants. Celui qui garde le plus de survivants gagne.",
+  "tour": "Chaque tour, on révèle une carte du paquet commun. Une carte Travail permet à chacun de choisir en même temps une action : miner de l'argent, cultiver de la nourriture, faire de la recherche pour piocher des cartes ou construire un bâtiment. Les cartes Problème tuent des colons, sauf si tes bâtiments t'en protègent. On ajoute aussi des cartes au paquet commun, qui touchent tout le monde. Quand une colonie est vide ou le paquet épuisé, le plus de survivants gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "moteur",
+   "simultane"
+  ],
+  "univers": [
+   "sf",
+   "humour"
+  ]
  },
  {
   "id": "mot-malin",
@@ -3381,17 +3477,29 @@
    "mots malins"
   ],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 8,
+  "themes": [
+   "coop",
+   "famille",
+   "ambiance"
+  ],
+  "resume": "Un petit jeu coopératif d'association d'idées : il faut faire deviner une case de la grille avec un seul mot.",
+  "tour": "Les lettres des colonnes et les chiffres des lignes sont associés chacun à un mot. Chacun reçoit en secret une coordonnée, par exemple B3, et donne un seul mot-indice qui relie le mot de la colonne et celui de la ligne (« Vétérinaire » pour Docteur et Ours). Les autres discutent et proposent une seule réponse. On compte les bonnes réponses avant la fin du sablier.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.0,
+  "mecaniques": [
+   "mots"
+  ],
   "univers": []
  },
  {
@@ -3431,35 +3539,64 @@
   "titre": "Near and Far",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   120
+  ],
+  "age": 13,
+  "themes": [
+   "aventure",
+   "narratif",
+   "strategie"
+  ],
+  "resume": "Des aventuriers partent à la recherche des Ruines perdues. Un jeu d'aventure avec un livre d'histoires et une campagne où ton personnage évolue de partie en partie.",
+  "tour": "À chaque tour, tu choisis : passer en ville pour placer ton personnage dans un bâtiment (recruter des aventuriers, acheter des trésors, gagner de l'or) ou partir explorer la carte. En route, tu tombes sur des rencontres qu'un autre joueur te lit dans le Livre des contes, avec un choix à faire. On peut jouer des parties indépendantes ou suivre la campagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.9,
+  "mecaniques": [
+   "placement",
+   "livre",
+   "campagne"
+  ],
+  "univers": [
+   "fantasy"
+  ]
  },
  {
   "id": "nouvelles-contrees",
   "titre": "Nouvelles Contrées",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "coop",
+   "narratif",
+   "aventure"
+  ],
+  "resume": "Votre bibliothèque devient terrain de jeu : on explore n'importe quel roman, page après page, comme une contrée inconnue.",
+  "tour": "On choisit un roman dans la bibliothèque. À ton tour, tu lis les premières lignes de pages et tu choisis en secret le chemin à prendre parmi les marque-pages illustrés ; les autres doivent deviner lequel tu as choisi et annoncer si l'une de leurs missions est accomplie. Tout se joue sur l'interprétation et l'imaginaire.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
+  "poids": 1.6,
+  "mecaniques": [
+   "com_limitee",
+   "narration"
+  ],
   "univers": []
  },
  {
@@ -3467,72 +3604,127 @@
   "titre": "Olé ! Guacamolé",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Un jeu d'apéro tout simple : trouver un mot lié au précédent… sans utiliser les lettres interdites posées sur la table.",
+  "tour": "On révèle des cartes lettres qui s'accumulent : ce sont les lettres interdites. À ton tour, tu dois dire un mot lié au précédent sans aucune de ces lettres et sans répéter un mot déjà dit, en 12 secondes. Si tu échoues, tout le monde crie « Guacamolé ! » et tu ramasses les cartes. À la fin, celui qui en a le moins gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.0,
+  "mecaniques": [
+   "mots"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "oltree",
   "titre": "Oltréé",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "coop",
+   "aventure",
+   "narratif"
+  ],
+  "resume": "Des patrouilleurs parcourent une région médiévale troublée pour la protéger et la reconstruire, au fil de chroniques qui racontent une histoire.",
+  "tour": "Chaque partie suit une chronique, un scénario avec son histoire et ses objectifs. Des dés d'événements font surgir des problèmes dans la région, et les patrouilleurs se déplacent pour les régler en utilisant les compétences de leur personnage. Si la région sombre dans le chaos, tout le monde perd.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.4,
+  "mecaniques": [
+   "des",
+   "campagne"
+  ],
+  "univers": [
+   "medieval",
+   "fantasy"
+  ]
  },
  {
   "id": "operation-zebre",
   "titre": "Opération Zèbre",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   12
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 14,
+  "themes": [
+   "ambiance",
+   "coop"
+  ],
+  "resume": "Des espions doivent se transmettre des documents classifiés… qu'ils censurent eux-mêmes. Un jeu de culture générale malin, en coopération ou en équipes.",
+  "tour": "Chacun reçoit un document classifié : une carte qui décrit une personne, une œuvre ou un lieu en plusieurs lignes. Avec un feutre, tu rayes un maximum de lignes, puis tu lis à voix haute ce qui reste. Les autres doivent deviner de quoi il s'agit : moins tu as laissé de lignes, mieux c'est. Mode coopératif de 2 à 8, ou par équipes de 6 à 12.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.1,
+  "mecaniques": [
+   "quiz",
+   "mots"
+  ],
+  "univers": [
+   "espionnage"
+  ]
  },
  {
   "id": "oriflamme",
   "titre": "Oriflamme",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "bluff"
+  ],
+  "resume": "Les grandes familles du royaume complotent pour la couronne : assassinats, embuscades et retournements, tout se joue face cachée.",
+  "tour": "Chaque manche, chacun pose à son tour une carte face cachée dans la file commune, au bout ou par-dessus une autre. Puis on résout la file de gauche à droite : chaque propriétaire peut révéler sa carte et appliquer son effet (assassinat, complot, embuscade…) ou la laisser cachée pour qu'elle gagne de l'influence. Six manches, l'influence fait gagner.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "medieval"
+  ]
  },
  {
   "id": "orleans",
@@ -3543,18 +3735,33 @@
     "titre": "Invasion"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Dans la France médiévale, on développe son influence en recrutant des personnages qu'on pioche dans un sac. Le jeu qui a popularisé le bag building.",
+  "tour": "Ton sac contient des pions personnages (fermiers, artisans, marchands, chevaliers, moines…). Chaque manche, tu en tires quelques-uns et tu les places sur les actions de ton plateau, qui demandent chacune la bonne combinaison : recruter de nouveaux personnages (qui rejoignent ton sac), avancer sur les pistes, voyager pour récolter des marchandises, construire des comptoirs. Tout le monde planifie en même temps, puis on active les actions à tour de rôle.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 3.0,
+  "mecaniques": [
+   "bagbuilding",
+   "placement",
+   "moteur"
+  ],
+  "univers": [
+   "medieval",
+   "historique"
+  ]
  },
  {
   "id": "paleo",
@@ -3565,198 +3772,346 @@
     "titre": "Une Nouvelle Ère"
    }
   ],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "coop",
+   "aventure"
+  ],
+  "resume": "Une tribu préhistorique doit survivre, chasser et explorer pour peindre ensemble une grande fresque. Coopératif, avec des scénarios de difficulté croissante.",
+  "tour": "Chaque joueur a son propre paquet de cartes. Au début du tour, chacun regarde ses deux cartes du dessus et en choisit une : explorer, chasser, cueillir, affronter un danger, en combinant les compétences de ses humains, et on peut aider un coéquipier. En fin de journée, il faut nourrir tout le monde. On gagne en complétant la fresque, on perd avec trop de morts.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.2,
+  "mecaniques": [
+   "gestion_main"
+  ],
+  "univers": [
+   "historique"
+  ]
  },
  {
   "id": "palm-island",
   "titre": "Palm Island",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   2
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Un petit jeu de cartes qui se joue dans la main, sans table : parfait en voyage. On développe son île tropicale en améliorant ses cartes.",
+  "tour": "Tu tiens ton paquet de 17 cartes en main. À chaque tour, tu regardes les deux premières : pour chacune, tu peux la passer derrière, ou payer en ressources pour la faire pivoter ou la retourner, ce qui l'améliore (de ressource en bâtiment, par exemple). Après huit tours de paquet, on compte la réputation.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "moteur"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "paris-new-eden",
   "titre": "Paris : New Eden",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Paris après l'apocalypse, envahi par la végétation : chacun aménage un refuge et rassemble une communauté de survivants avant l'hiver.",
+  "tour": "Chaque manche, on lance des dés et chacun en choisit un à tour de rôle : il fait venir dans son refuge un survivant du type correspondant (bagarreur, fermier, sage, bricoleur, guérisseur) et permet d'agir. On équipe son abri, on nourrit son groupe et on vise des missions secrètes, qui font souvent basculer le score à l'arrivée de l'hiver.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.3,
+  "mecaniques": [
+   "des",
+   "draft"
+  ],
+  "univers": [
+   "postapo"
+  ]
  },
  {
   "id": "parks",
   "titre": "PARKS",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   70
+  ],
+  "age": 10,
+  "themes": [
+   "famille",
+   "strategie"
+  ],
+  "resume": "Une balade à travers les parcs nationaux américains, superbement illustrés : on randonne, on prend des photos et on visite les parcs.",
+  "tour": "Chaque saison, chacun a deux randonneurs sur un sentier fait de tuiles. À ton tour, tu avances un randonneur d'autant de cases que tu veux et tu fais l'action de la case : ressources (forêt, montagne, eau, soleil), photo, gourde, équipement. Au bout du sentier, tu dépenses tes ressources pour visiter des parcs, qui rapportent des points. Quatre saisons, et le sentier s'allonge.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.2,
+  "mecaniques": [
+   "course",
+   "collection"
+  ],
+  "univers": [
+   "nature"
+  ]
  },
  {
   "id": "perspectives",
   "titre": "Perspectives",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 14,
+  "themes": [
+   "coop",
+   "deduction"
+  ],
+  "resume": "Un jeu d'enquête coopératif où chacun voit une partie des indices : il faut décrire ce qu'on a sous les yeux pour reconstituer l'affaire. Trois enquêtes par boîte.",
+  "tour": "Chaque enquête se joue en quatre actes. Les cartes (photos, rapports, indices) sont réparties entre les joueurs, et personne ne regarde celles des autres : il faut les décrire. On peut poser une carte face visible pour tous, mais chaque carte révélée en plus coûte un point. À la fin de chaque acte, on répond ensemble aux questions.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "com_limitee",
+   "deduction"
+  ],
+  "univers": [
+   "polar"
+  ]
  },
  {
   "id": "pessoa",
   "titre": "Pessoa",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 10,
+  "themes": [
+   "strategie"
+  ],
+  "resume": "Chacun incarne un hétéronyme du poète portugais Fernando Pessoa, entre les cafés de Lisbonne et l'intérieur de sa tête. Un thème littéraire très original.",
+  "tour": "La partie couvre, en 12 manches, les 22 dernières années de la vie de l'écrivain. À ton tour, tu déplaces ton hétéronyme, ou le pion Pessoa commun, dans un quartier de Lisbonne pour y faire une action (s'inspirer dans un café, visiter une librairie…). Particularité : tous les hétéronymes sont aussi la même personne, ce qui change les règles de placement. Le plus de points de victoire l'emporte.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 2.7,
+  "mecaniques": [
+   "placement"
+  ],
+  "univers": [
+   "historique",
+   "art"
+  ]
  },
  {
   "id": "petits-meurtres-faits-divers",
   "titre": "Petits Meurtres & Faits Divers",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   7
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 14,
+  "themes": [
+   "ambiance",
+   "bluff",
+   "deduction"
+  ],
+  "resume": "Un jeu d'ambiance et d'impro signé Hervé Marly : des enquêtes délirantes où les suspects doivent se défendre en glissant des mots imposés dans leurs alibis.",
+  "tour": "À chaque enquête, l'inspecteur lit l'histoire d'un crime loufoque. Chaque suspect, innocent ou coupable, improvise sa défense en plaçant les mots imposés par son livret, le greffier vérifie. L'inspecteur interroge, puis désigne le coupable. Les rôles tournent d'une enquête à l'autre.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.3,
+  "mecaniques": [
+   "roles_caches",
+   "jeu_de_role"
+  ],
+  "univers": [
+   "polar",
+   "humour"
+  ]
  },
  {
   "id": "pili-pili",
   "titre": "Pili Pili",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "themes": [
+   "plis",
+   "ambiance",
+   "famille"
+  ],
+  "resume": "Un jeu de plis et de paris bien pimenté, où une carte Mission change les règles à chaque manche.",
+  "tour": "Chaque manche, on révèle une carte Mission qui modifie les règles. Chacun parie sur le nombre de plis qu'il pense remporter, puis on joue les plis. Chaque pronostic raté te donne un Pili, le malus à éviter ; trop de Pilis et tu es éliminé.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.2,
+  "mecaniques": [
+   "paris"
+  ],
+  "univers": [
+   "humour"
+  ]
  },
  {
   "id": "port-royal",
   "titre": "Port Royal",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   50
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Un stop ou encore de commerce dans les Caraïbes : on recrute matelots, colons et capitaines pour devenir le marchand le plus influent.",
+  "tour": "À ton tour, tu révèles des cartes une par une : navires (à couler ou à laisser passer pour leur or), personnages à engager, expéditions. Tu peux t'arrêter quand tu veux et prendre une carte, mais si deux navires de même couleur sortent, ton tour s'arrête sans rien. Ensuite, chaque autre joueur peut acheter une carte parmi celles que tu as révélées, en te payant une pièce. Premier à 12 points d'influence.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "stop_encore",
+   "collection"
+  ],
+  "univers": [
+   "pirates"
+  ]
  },
  {
   "id": "port-royal-big-box",
   "titre": "Port Royal : Big Box",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   50
+  ],
+  "age": 8,
+  "themes": [
+   "famille"
+  ],
+  "resume": "Le jeu Port Royal réuni avec ses extensions dans une même boîte : plus de cartes, de contrats et de variantes.",
+  "tour": "À ton tour, tu révèles des cartes une par une : navires (à couler ou à laisser passer pour leur or), personnages à engager, expéditions. Tu peux t'arrêter quand tu veux et prendre une carte, mais si deux navires de même couleur sortent, ton tour s'arrête sans rien. Ensuite, chaque autre joueur peut acheter une carte parmi celles que tu as révélées, en te payant une pièce. Premier à 12 points d'influence.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.8,
+  "mecaniques": [
+   "stop_encore",
+   "collection"
+  ],
+  "univers": [
+   "pirates"
+  ]
  },
  {
   "id": "presages",
   "titre": "Présages",
   "alias": [],
   "extensions": [],
-  "joueurs": null,
-  "duree": null,
-  "age": null,
-  "themes": [],
-  "resume": "",
-  "tour": "",
+  "joueurs": [
+   4,
+   6
+  ],
+  "duree": [
+   25,
+   30
+  ],
+  "age": 10,
+  "themes": [
+   "plis"
+  ],
+  "resume": "Un jeu de cartes en équipes inspiré du tarot divinatoire : il faut se débarrasser de ses cartes avec l'aide de son partenaire, sans pouvoir se parler.",
+  "tour": "À chaque tour, l'un pose une carte et les autres suivent. Celui qui a joué la plus forte la défausse, les autres reprennent la leur. Chaque carte (de 1 à 35) a un pouvoir qui se déclenche sous condition et peut changer les règles du pli. La première équipe dont un joueur n'a plus qu'une carte en main gagne.",
   "img_boite": "",
   "img_jeu": "",
   "bgg_id": null,
-  "poids": null,
-  "mecaniques": [],
-  "univers": []
+  "poids": 1.6,
+  "mecaniques": [
+   "com_limitee",
+   "pouvoirs"
+  ],
+  "univers": [
+   "fantastique"
+  ]
  },
  {
   "id": "q-e-quantitative-easing",
