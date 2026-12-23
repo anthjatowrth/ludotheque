@@ -243,7 +243,8 @@ const THEMES = [
 ];
 const MECA = {deck_actions:"Deck d'actions",deckbuilding:"Deckbuilding",placement:"Placement d'ouvriers",draft:"Draft",moteur:"Construction de moteur",tuiles:"Pose de tuiles",des:"Dés",rollwrite:"Roll / flip & write",encheres:"Enchères",programmation:"Programmation",com_limitee:"Communication limitée",roles_caches:"Rôles cachés",selection_roles:"Sélection de rôles",gestion_main:"Gestion de main",pickdeliver:"Pick-up & deliver",territoire:"Contrôle de territoire",campagne:"Campagne",temps_reel:"Temps réel",appli:"Appli",deduction:"Déduction",collection:"Collection",course:"Course",livre:"Livre d'aventure",tests:"Tests de compétence",pouvoirs:"Pouvoirs asymétriques",mots:"Mots & devinettes",dessin:"Dessin",paris:"Paris & annonces",simultane:"Choix simultanés",jeu_de_role:"Jeu de rôle",memoire:"Mémoire",dexterite:"Adresse",vote:"Vote",negociation:"Négociation"};
 const UNIV = {fantasy:"Fantasy",sf:"Science-fiction",postapo:"Post-apo",fantastique:"Fantastique",historique:"Historique",medieval:"Médiéval",nature:"Nature & animaux",polar:"Polar & crime",mythologie:"Mythologie",pirates:"Pirates",abstrait:"Abstrait",humour:"Humour",licence:"Licence (films, BD…)",art:"Art",trains:"Trains & transports",espionnage:"Espionnage",western:"Western",asie:"Asie",cuisine:"Cuisine"};
-const DIFF = {simple:"Simple",moyen:"Moyen",costaud:"Costaud"};
+const DIFF = {simple:"🟢 Facile",moyen:"🟠 Moyen",costaud:"🔴 Costaud"};
+const DIFF_FACT = {simple:"🟢 Difficulté : facile",moyen:"🟠 Difficulté : moyenne",costaud:"🔴 Difficulté : costaud"};
 const DUREE = {rapide:"30 min max",moyenne:"30 min à 1 h",longue:"Plus d'1 h"};
 const COLORS = ["#C8553D","#2D6A5F","#6B4572","#D49A3A","#32628D"];
 const icon = (id,size) => `<svg ${size?`width="${size}" height="${size}"`:""} aria-hidden="true"><use href="#i-${id}"/></svg>`;
@@ -310,7 +311,7 @@ function render(){
 function openGame(id, push=true){
   const g = JEUX.find(x=>x.id===id); if(!g) return;
   if($("#quiz").open){ fromQuiz=true; $("#quiz").close(); }
-  const facts = [fmtP(g)&&"👥 "+fmtP(g), fmtD(g)&&"⏱ "+fmtD(g), g.age&&"🎂 dès "+g.age+" ans", poidsCat(g.poids)&&"🧠 "+DIFF[poidsCat(g.poids)]].filter(Boolean);
+  const facts = [fmtP(g)&&"👥 "+fmtP(g), fmtD(g)&&"⏱ "+fmtD(g), g.age&&"🎂 dès "+g.age+" ans", poidsCat(g.poids)&&DIFF_FACT[poidsCat(g.poids)]].filter(Boolean);
   const kw = (k,list,dict,cls) => list&&list.length?`<div class="kw">${list.map(v=>`<button class="${cls}" onclick="pickKw('${k}','${v}')">${esc(dict[v]||v)}</button>`).join("")}</div>`:"";
   const tags = THEMES.filter(t=>hasTheme(g,t.id));
   const pic = (src,cap) => `<figure>${src?`<img src="${esc(src)}" alt="${esc(cap+" : "+g.titre)}" loading="lazy">`:ph(g)}<figcaption>${cap}</figcaption></figure>`;
