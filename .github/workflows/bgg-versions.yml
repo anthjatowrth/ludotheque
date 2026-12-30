@@ -1,0 +1,21 @@
+name: bgg-versions
+on:
+  workflow_dispatch:
+  push:
+    paths: [pilote/versions_req.json, scripts/bgg_versions.py]
+permissions:
+  contents: write
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: cd scripts && cd .. && PYTHONPATH=scripts python scripts/bgg_versions.py
+        env:
+          BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add pilote && git commit -m "Éditions françaises BGG (vérification)" || exit 0
+          git pull --rebase -q && git push
