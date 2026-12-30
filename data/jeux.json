@@ -21,7 +21,7 @@
   ],
   "resume": "Un petit jeu de cartes coopératif : ensemble, on essaie d'accomplir un maximum de missions imposées, sans jamais montrer ni annoncer ses cartes.",
   "tour": "Tu poses une de tes cartes sur l'une des piles du centre, à condition qu'elle partage la valeur ou le symbole avec la carte du dessus. Dès que les cartes visibles remplissent une mission, elle est validée et remplacée. On peut parler, mais pas dire ce qu'on a en main.",
-  "img_boite": "https://cf.geekdo-images.com/HbDx3mCSSnO6XIRhwV3uLg__original/img/2R-FEy1aoczi1skm6wVWc0YFyD0=/0x0/filters:format(jpeg)/pic3989425.jpg",
+  "img_boite": "https://cf.geekdo-images.com/VBZX2XOUgHa1JP3by5nerw__original/img/eBgeL0gdcMxJiyGpf8uf3DN1JYo=/0x0/filters:format(jpeg)/pic6705052.jpg",
   "img_jeu": "",
   "bgg_id": 246761,
   "poids": 1.1,
@@ -31,7 +31,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/HbDx3mCSSnO6XIRhwV3uLg__small/img/ychKq_7420t0peZAtT5JggPHyuk=/fit-in/200x150/filters:strip_icc()/pic3989425.jpg"
+  "img_mini": "https://cf.geekdo-images.com/VBZX2XOUgHa1JP3by5nerw__small/img/0Sicnj9i6gwZCkdlGI4oKnoA95k=/fit-in/200x150/filters:strip_icc()/pic6705052.jpg"
  },
  {
   "id": "6-qui-surprend",
@@ -56,7 +56,7 @@
   ],
   "resume": "La version anniversaire du 6 qui prend, avec des cartes spéciales en plus. Le but : ramasser le moins de têtes de bœuf possible.",
   "tour": "Tout le monde choisit une carte en secret et on les révèle ensemble. Dans l'ordre croissant, chaque carte va au bout de la rangée qui lui correspond. Celui qui pose la sixième carte d'une rangée ramasse les cinq autres et leurs têtes de bœuf.",
-  "img_boite": "https://cf.geekdo-images.com/DFeZsC973xdZ1CKUzmjAUw__original/img/Tq8bVKV-ihLPfFPpf8FjfTpXiZk=/0x0/filters:format(jpeg)/pic4496538.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Op5LsiI_VLGaIBO56YTO-A__original/img/lwwgaSeW-37T6IySuBtrXtz_Qeo=/0x0/filters:format(png)/pic6389829.png",
   "img_jeu": "",
   "bgg_id": 268586,
   "poids": 1.21,
@@ -66,7 +66,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/DFeZsC973xdZ1CKUzmjAUw__small/img/TTIPiPwQpowcHjYMxtk920ZwR3c=/fit-in/200x150/filters:strip_icc()/pic4496538.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Op5LsiI_VLGaIBO56YTO-A__small/img/7AhU9erq8St7MNQOzVVIz_CLxpg=/fit-in/200x150/filters:strip_icc()/pic6389829.png"
  },
  {
   "id": "7-wonders-duel",
@@ -161,7 +161,7 @@
   ],
   "resume": "Intrigues dans un royaume sous-marin : on rassemble des alliés pour recruter des seigneurs puissants et prendre le contrôle de territoires. Le matériel est superbe.",
   "tour": "À ton tour, trois choix. Explorer : tu retournes les cartes Allié une à une, et chaque adversaire peut acheter celle qui vient d'apparaître ; si personne ne l'achète, tu peux la garder ou continuer. Demander le soutien du Conseil : tu récupères une pile d'alliés d'une même race. Ou recruter un seigneur en payant avec des alliés de races différentes. Les seigneurs donnent des pouvoirs permanents et permettent de contrôler des territoires. La partie se termine quand quelqu'un recrute son septième seigneur.",
-  "img_boite": "https://cf.geekdo-images.com/O9nPs9wrCghDF4izqFtoGQ__original/img/rStAIe-Q4IjeOhxlkg1SAinMbcY=/0x0/filters:format(jpeg)/pic1965255.jpg",
+  "img_boite": "https://cf.geekdo-images.com/D6es1xRTLkIn8D-c0K-pnQ__original/img/Eeqri4AOnk2xBGsqb-IfCt-jc2Y=/0x0/filters:format(jpeg)/pic5060602.jpg",
   "img_jeu": "",
   "bgg_id": 155987,
   "poids": 2.32,
@@ -172,7 +172,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/O9nPs9wrCghDF4izqFtoGQ__small/img/v2bPSjIYCfD7ekFGQswrRLwkonY=/fit-in/200x150/filters:strip_icc()/pic1965255.jpg"
+  "img_mini": "https://cf.geekdo-images.com/D6es1xRTLkIn8D-c0K-pnQ__small/img/A1M4nr5kmdnIdGPlnku3GUhDIAo=/fit-in/200x150/filters:strip_icc()/pic5060602.jpg"
  },
  {
   "id": "aftermath",
@@ -195,7 +195,7 @@
   ],
   "resume": "Une aventure coopérative et narrative : l'humanité a disparu et de petits animaux tentent de faire vivre leur colonie dans les ruines. Le plateau est un grand livre dont les pages forment les lieux visités.",
   "tour": "Une partie, c'est une mission tirée du Livre d'aventure, qui sert aussi de plateau. À ton tour, tu pioches 5 cartes Action : ce sont elles qui te font bouger, fouiller ou combattre. Pour réussir un test, tu poses une carte avec le bon symbole et tu peux en ajouter d'autres pour atteindre la difficulté. Pendant ce temps, une carte Calamité est révélée et des cartes Menace remplissent une piste : quand elle déborde, les ennemis passent à l'attaque. Entre deux missions, on rentre gérer la colonie, et c'est elle qu'il faut garder à flot pour gagner la campagne.",
-  "img_boite": "https://cf.geekdo-images.com/v5FE5VZ6CV7N5zUk1IRXQg__original/img/BJShPvT6lQsbP23jYDEuYFQehzw=/0x0/filters:format(jpeg)/pic4781087.jpg",
+  "img_boite": "https://cf.geekdo-images.com/opT6XgMnqBAFwoCgCvtdqg__original/img/M6mGBgfFOp1fN3LiwFDnfsCBQAI=/0x0/filters:format(png)/pic6013552.png",
   "img_jeu": "",
   "bgg_id": 281946,
   "poids": 2.89,
@@ -209,7 +209,7 @@
    "postapo",
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/v5FE5VZ6CV7N5zUk1IRXQg__small/img/r3wI53cGFf_oukNdARc88Z_sIl0=/fit-in/200x150/filters:strip_icc()/pic4781087.jpg"
+  "img_mini": "https://cf.geekdo-images.com/opT6XgMnqBAFwoCgCvtdqg__small/img/Z445b3RCszccjkTkGsFc9Wp6WoI=/fit-in/200x150/filters:strip_icc()/pic6013552.png"
  },
  {
   "id": "agricola",
@@ -230,7 +230,7 @@
   ],
   "resume": "Le grand classique du placement d'ouvriers : on développe sa ferme au XVIIe siècle en labourant, semant, élevant des animaux et agrandissant sa maison, tout en nourrissant sa famille.",
   "tour": "La partie dure 14 manches, et chaque manche ajoute une nouvelle action au plateau. Chacun à son tour, on place un membre de sa famille sur une case libre : prendre du bois, de l'argile ou de la nourriture, labourer, semer, poser des clôtures, agrandir la maison, ou faire un enfant, qui deviendra un ouvrier de plus. Une case prise est bloquée pour les autres. À certaines manches, c'est la moisson : il faut nourrir toute la famille, sinon on prend des cartes Mendicité. À la fin, on marque des points pour une ferme variée et bien remplie.",
-  "img_boite": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__original/img/V37KuMJlCzpxAilzN39BzeLvc9Q=/0x0/filters:format(jpeg)/pic1899157.jpg",
+  "img_boite": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__original/img/KSsKQCdlG81GGpkgyzYyHPCzAHc=/0x0/filters:format(jpeg)/pic4893612.jpg",
   "img_jeu": "",
   "bgg_id": 31260,
   "poids": 3.64,
@@ -240,7 +240,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__small/img/TpNF65wCIb1n3EGW18eJJ3MlRMo=/fit-in/200x150/filters:strip_icc()/pic1899157.jpg"
+  "img_mini": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__small/img/t-LF9HLkpzgsxjnFnBJxjKZjf6Y=/fit-in/200x150/filters:strip_icc()/pic4893612.jpg"
  },
  {
   "id": "alice-is-missing",
@@ -293,7 +293,7 @@
   ],
   "resume": "On dirige une université à la Renaissance : attirer étudiants et professeurs, acheter des livres et faire rayonner son établissement. Un jeu de placement exigeant.",
   "tour": "La partie dure six manches. À chaque manche, tu envoies tes maîtres (4 à 6) sur le plateau pour recruter des étudiants, embaucher des professeurs, faire de la recherche ou acheter des livres. Les livres sont la monnaie du savoir : un étudiant en coûte, un professeur encore plus, et il faut des ducats pour en acheter, ce qui pousse à commercer avec les autres joueurs. Le but est d'accumuler le plus de prestige en fin de partie.",
-  "img_boite": "https://cf.geekdo-images.com/TYaY5oUlCIOCwDYJkjgKWg__original/img/HJD7_FeLkRx9BDSsFYp8GTC3jsM=/0x0/filters:format(jpeg)/pic5199243.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Cg1rHNyTZGeD3NFrbSpI_w__original/img/_RA5WM4Rp50AscWRZ0IVBvDj-lE=/0x0/filters:format(jpeg)/pic9182605.jpg",
   "img_jeu": "",
   "bgg_id": 299960,
   "poids": 3.75,
@@ -303,7 +303,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/TYaY5oUlCIOCwDYJkjgKWg__small/img/bj66Z9SfSDy3futFwlY-HAJM1fo=/fit-in/200x150/filters:strip_icc()/pic5199243.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Cg1rHNyTZGeD3NFrbSpI_w__small/img/REipZB981oH76AVXQBbff75UGQE=/fit-in/200x150/filters:strip_icc()/pic9182605.jpg"
  },
  {
   "id": "ark-nova",
@@ -324,7 +324,7 @@
   ],
   "resume": "On conçoit un zoo moderne : enclos, animaux, mécènes et programmes de conservation. Un des jeux experts les mieux notés de ces dernières années.",
   "tour": "Tu as cinq cartes Action en ligne : Cartes (piocher), Construction (enclos et bâtiments sur ton plateau), Animaux (installer des animaux dans les enclos), Association (projets de conservation, partenariats avec d'autres zoos) et Sponsors. Plus une carte est loin dans la ligne, plus son action est forte. Une fois jouée, elle revient en première position et les autres glissent. Deux pistes, l'attrait et la conservation, avancent l'une vers l'autre : la partie se termine quand elles se croisent chez un joueur.",
-  "img_boite": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__original/img/g4S18szTdrXCdIwVKzMKrZrYAcM=/0x0/filters:format(jpeg)/pic6293412.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Qc0898I81-4Biw2PhxaMJw__original/img/XTet_MmbeIX9twGTS8IHPOdgf8c=/0x0/filters:format(png)/pic6921531.png",
   "img_jeu": "",
   "bgg_id": 342942,
   "poids": 3.8,
@@ -335,7 +335,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__small/img/4KuHNTWSMPf8vTNDKSRMMI3oOv8=/fit-in/200x150/filters:strip_icc()/pic6293412.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Qc0898I81-4Biw2PhxaMJw__small/img/emn_Tj4fQRrZkH6WK2lipKoTn1c=/fit-in/200x150/filters:strip_icc()/pic6921531.png"
  },
  {
   "id": "azul",
@@ -356,7 +356,7 @@
   ],
   "resume": "On décore les murs d'un palais portugais avec des carreaux de faïence. Très joli sur la table, règles en cinq minutes, mais on se fait vite piquer les tuiles qu'on visait.",
   "tour": "À ton tour, tu prends toutes les tuiles d'une même couleur sur un présentoir (le reste part au centre) ou au centre de la table, puis tu les ranges sur une ligne de ton plateau. En fin de manche, chaque ligne complète envoie une tuile sur ton mur et rapporte des points selon ses voisines.",
-  "img_boite": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png",
+  "img_boite": "https://cf.geekdo-images.com/VhN9GjivgBh44__8r8Jp2Q__original/img/OEULJ8_7v9Z9LKw9eHAF-9lN-PM=/0x0/filters:format(jpeg)/pic5874742.jpg",
   "img_jeu": "",
   "bgg_id": 230802,
   "poids": 1.77,
@@ -366,7 +366,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__small/img/ccsXKrdGJw-YSClWwzVUwk5Nh9Y=/fit-in/200x150/filters:strip_icc()/pic6973671.png"
+  "img_mini": "https://cf.geekdo-images.com/VhN9GjivgBh44__8r8Jp2Q__small/img/GJ5JIocNskMNhO8iyYbH8ZO-aHM=/fit-in/200x150/filters:strip_icc()/pic5874742.jpg"
  },
  {
   "id": "betrayal-at-house-on-the-hill",
@@ -390,7 +390,7 @@
   ],
   "resume": "Une équipe explore une maison hantée qui se construit pièce par pièce. À un moment, la Hantise se déclenche : un des joueurs devient le traître et tout bascule dans l'un des 50 scénarios.",
   "tour": "Dans la première partie, on explore la maison ensemble : on se déplace, on découvre de nouvelles pièces en posant des tuiles, et on pioche des cartes Événement, Objet ou Présage. Les Présages obligent à lancer des dés, et à un moment la Hantise se déclenche. On consulte alors les livrets : en général, un joueur devient le traître et lit son objectif en secret, pendant que les autres lisent le leur. La suite est un affrontement propre au scénario, réglé par des jets de dés sur les caractéristiques des personnages.",
-  "img_boite": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__original/img/7R6yYk8A2eUMmSDaxGjae5SceGI=/0x0/filters:format(png)/pic5146864.png",
+  "img_boite": "https://cf.geekdo-images.com/ysrkykFIaPCSDUjzXx2PXg__original/img/F-2RS4Nl4q9GGFfzmE04x3LRtmE=/0x0/filters:format(jpeg)/pic6515833.jpg",
   "img_jeu": "",
   "bgg_id": 10547,
   "poids": 2.4,
@@ -402,7 +402,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__small/img/EDOmDbRhLy4za2PHkJ5IbhNxZmk=/fit-in/200x150/filters:strip_icc()/pic5146864.png"
+  "img_mini": "https://cf.geekdo-images.com/ysrkykFIaPCSDUjzXx2PXg__small/img/b924EdCKNYIFA3kqcsFU7cYoA0w=/fit-in/200x150/filters:strip_icc()/pic6515833.jpg"
  },
  {
   "id": "blanc-manger-coco",
@@ -423,7 +423,7 @@
   ],
   "resume": "Le jeu d'apéro à l'humour noir et volontairement pas politiquement correct : on complète des phrases à trous avec la réponse la plus drôle ou la plus trash.",
   "tour": "Un joueur lit une carte Question avec un trou. Les autres posent en secret la carte Réponse de leur main qui leur semble la plus drôle. Le lecteur choisit sa préférée, et son auteur marque le point.",
-  "img_boite": "https://cf.geekdo-images.com/5KCW7TmROAa0zHrtCWyUWw__original/img/ZGQMXIKTF1uJdtJI3MhwqysiyGk=/0x0/filters:format(jpeg)/pic4614123.jpg",
+  "img_boite": "https://cf.geekdo-images.com/6p-ZaGXY54yskU9DGlErOg__original/img/MMJOWgiVDDd7_f48iihn9BP8uoA=/0x0/filters:format(png)/pic2984927.png",
   "img_jeu": "",
   "bgg_id": 193328,
   "poids": 1.04,
@@ -433,7 +433,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/5KCW7TmROAa0zHrtCWyUWw__small/img/bQb9tWmOnsV-7R5BBgyrEj64XmI=/fit-in/200x150/filters:strip_icc()/pic4614123.jpg"
+  "img_mini": "https://cf.geekdo-images.com/6p-ZaGXY54yskU9DGlErOg__small/img/BStKcEqNkdK4QavLNEp4Qs_2w5I=/fit-in/200x150/filters:strip_icc()/pic2984927.png"
  },
  {
   "id": "bomb-busters",
@@ -455,7 +455,7 @@
   ],
   "resume": "Une équipe de démineurs doit désamorcer une bombe, mais les fils sont répartis entre les joueurs et chacun ne voit que les siens. Coopératif, avec 66 missions de plus en plus corsées. Spiel des Jahres 2025.",
   "tour": "Tu désignes un fil caché chez un coéquipier en annonçant sa valeur, qui doit être celle d'un de tes fils. Si c'est bon, les deux sont coupés. Sinon, le détonateur avance, et si c'était un fil rouge, tout explose.",
-  "img_boite": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__original/img/2uApg8IOYjNVSzbUIwJUa-Z8eL8=/0x0/filters:format(png)/pic8303080.png",
+  "img_boite": "https://cf.geekdo-images.com/rvxRk7wjnAjiDoisMWKfOw__original/img/GiobTS_kWNZtwBE3JrkjQx5WdoI=/0x0/filters:format(jpeg)/pic8213519.jpg",
   "img_jeu": "",
   "bgg_id": 413246,
   "poids": 2.01,
@@ -464,7 +464,7 @@
    "campagne"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__small/img/8wfQelnNsbXCykJWMjD8UAjhleU=/fit-in/200x150/filters:strip_icc()/pic8303080.png"
+  "img_mini": "https://cf.geekdo-images.com/rvxRk7wjnAjiDoisMWKfOw__small/img/R4fuBKVm85DFZu5CFaItkVtWoHg=/fit-in/200x150/filters:strip_icc()/pic8213519.jpg"
  },
  {
   "id": "brazil-imperial",
@@ -485,7 +485,7 @@
   ],
   "resume": "Chacun développe son empire dans le Brésil du XIXe siècle : explorer, fonder des villes, construire, et affronter les voisins quand il le faut.",
   "tour": "Chacun incarne un monarque avec ses propres pouvoirs. À ton tour, tu choisis d'abord une action sur ton plateau personnel parmi sept : déployer une unité militaire, acquérir des personnages historiques (pouvoirs et points), construire des fermes, des mines ou des villes, rénover un bâtiment, produire des ressources (bois, canne à sucre, coton, café), aller au port ou commercer. Puis vient le mouvement : explorer des lieux cachés ou attaquer un voisin, le combat se réglant en comparant la force des troupes, modifiée par des cartes. Remplir ses missions fait passer à l'ère suivante, et la partie s'arrête quand un joueur boucle la troisième.",
-  "img_boite": "https://cf.geekdo-images.com/KuiDNcMdWaeDe5_-rISFRQ__original/img/lLQh6xW5n-SW9LNNMiSloEh3XUM=/0x0/filters:format(jpeg)/pic6222695.jpg",
+  "img_boite": "https://cf.geekdo-images.com/5DY9C5Yg6qZA8-Jwiu60Iw__original/img/gPQbVkrl-SfmICVnSuZN7tfQzfE=/0x0/filters:format(png)/pic6919860.png",
   "img_jeu": "",
   "bgg_id": 249277,
   "poids": 3.02,
@@ -496,7 +496,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/KuiDNcMdWaeDe5_-rISFRQ__small/img/Mfht3Q1IcjyVG8A2fdDBP--MWf8=/fit-in/200x150/filters:strip_icc()/pic6222695.jpg"
+  "img_mini": "https://cf.geekdo-images.com/5DY9C5Yg6qZA8-Jwiu60Iw__small/img/_y8cyw_bBNM-qzYUVFOstUnE0Jw=/fit-in/200x150/filters:strip_icc()/pic6919860.png"
  },
  {
   "id": "canvas",
@@ -517,7 +517,7 @@
   ],
   "resume": "On compose des tableaux en superposant des cartes transparentes. Très beau, simple, et chaque peinture doit répondre aux critères de score du moment.",
   "tour": "Tu prends une carte Art dans la rangée du milieu (en payant pour celles qui sont loin), ou tu termines un tableau en superposant trois cartes. Le tableau fini rapporte selon les symboles visibles et les objectifs en jeu.",
-  "img_boite": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__original/img/jiORb05QSdRMi-eo1Vi_3wjUSWU=/0x0/filters:format(jpeg)/pic7125372.jpg",
+  "img_boite": "https://cf.geekdo-images.com/xGCBbh8myoyflZKCFVCXsg__original/img/BH01ReeLa2Yz4WxnyLVCNpFnbRA=/0x0/filters:format(jpeg)/pic8485858.jpg",
   "img_jeu": "",
   "bgg_id": 290236,
   "poids": 1.73,
@@ -528,7 +528,7 @@
   "univers": [
    "art"
   ],
-  "img_mini": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__small/img/5kQGDC3kYmvil7dU8uT-o0sZiEo=/fit-in/200x150/filters:strip_icc()/pic7125372.jpg"
+  "img_mini": "https://cf.geekdo-images.com/xGCBbh8myoyflZKCFVCXsg__small/img/zFZKUzOnb8fhVYK1ClxRgcqYS0U=/fit-in/200x150/filters:strip_icc()/pic8485858.jpg"
  },
  {
   "id": "carcassonne",
@@ -560,7 +560,7 @@
   ],
   "resume": "Le grand classique : on construit ensemble une carte du sud de la France, tuile après tuile, en plaçant ses meeples sur des villes, des routes et des abbayes.",
   "tour": "Tu pioches une tuile et tu la poses en continuité du paysage. Tu peux ensuite y poser un de tes meeples. Quand une ville, une route ou une abbaye est terminée, elle rapporte des points et tu récupères ton meeple.",
-  "img_boite": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__original/img/bP18m_PYjyFOv1IBGgMOteQUneA=/0x0/filters:format(jpeg)/pic8621446.jpg",
+  "img_boite": "https://cf.geekdo-images.com/7wZCKLzo4G460TnesTfaew__original/img/KWc1nFSrc2kaD1D6rdIxltk5dnU=/0x0/filters:format(png)/pic7178287.png",
   "img_jeu": "",
   "bgg_id": 822,
   "poids": 1.88,
@@ -571,7 +571,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__small/img/oEEslN-EGqh82sNI6Aj4_MFXYg0=/fit-in/200x150/filters:strip_icc()/pic8621446.jpg"
+  "img_mini": "https://cf.geekdo-images.com/7wZCKLzo4G460TnesTfaew__small/img/cjEk9J_vnWItXBQ0EMOF6DaV2cQ=/fit-in/200x150/filters:strip_icc()/pic7178287.png"
  },
  {
   "id": "carro-combo",
@@ -592,7 +592,7 @@
   ],
   "resume": "Un jeu de cartes où il faut se débarrasser de sa main avant les autres. Particularité : on ne peut jamais réorganiser l'ordre de ses cartes.",
   "tour": "Tu joues une ou plusieurs cartes qui se suivent dans ta main pour battre la combinaison posée, ou tu passes. Le premier à vider sa main fait rendre des jetons aux autres. Celui qui doit rendre un jeton alors qu'il n'en a plus perd la partie, et tous les autres gagnent.",
-  "img_boite": "https://cf.geekdo-images.com/VQvEmtoFrOrjgF18yfh9Lw__original/img/lXbEsAQqO1WdO2UF_D6WhBc8yZg=/0x0/filters:format(png)/pic5518213.png",
+  "img_boite": "https://cf.geekdo-images.com/y44zMx8YVQ7FYiiPL4A3oA__original/img/wmA6B9TPjOHJWjRb7dEB3mGICj4=/0x0/filters:format(jpeg)/pic8427626.jpg",
   "img_jeu": "",
   "bgg_id": 243430,
   "poids": 1.43,
@@ -602,7 +602,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/VQvEmtoFrOrjgF18yfh9Lw__small/img/5DPm6BDeLC1pzgL98vDy9ReUGBs=/fit-in/200x150/filters:strip_icc()/pic5518213.png"
+  "img_mini": "https://cf.geekdo-images.com/y44zMx8YVQ7FYiiPL4A3oA__small/img/WdM7cDvrbBET6vngUcbv63ArMFs=/fit-in/200x150/filters:strip_icc()/pic8427626.jpg"
  },
  {
   "id": "cartographers",
@@ -623,7 +623,7 @@
   ],
   "resume": "Un « flip and write » : chacun dessine sa carte d'un royaume sur sa propre feuille, avec les mêmes formes de terrain pour tout le monde, en essayant de remplir les objectifs de la saison.",
   "tour": "On révèle une carte Exploration qui indique un terrain et une forme. Tout le monde la dessine en même temps où il veut sur sa carte. Parfois, une embuscade de monstres : c'est le voisin qui dessine sur ta carte.",
-  "img_boite": "https://cf.geekdo-images.com/GifbnAmsA4lfEcDkeaC9VA__original/img/YzJORdIDNza8kmrY6KEU_h2p2Wo=/0x0/filters:format(png)/pic4397932.png",
+  "img_boite": "https://cf.geekdo-images.com/TcKvqwCXFYWwHCPZdM4qRg__original/img/Ie9oihccmNIXWXbT3ZKkfpbfa_0=/0x0/filters:format(jpeg)/pic5454942.jpg",
   "img_jeu": "",
   "bgg_id": 263918,
   "poids": 1.89,
@@ -633,7 +633,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/GifbnAmsA4lfEcDkeaC9VA__small/img/TTxZzwbna07hMcPQ0xaFtT10egE=/fit-in/200x150/filters:strip_icc()/pic4397932.png"
+  "img_mini": "https://cf.geekdo-images.com/TcKvqwCXFYWwHCPZdM4qRg__small/img/BN4wiE9QAaX1fi8GhQ71eJWdIsg=/fit-in/200x150/filters:strip_icc()/pic5454942.jpg"
  },
  {
   "id": "cerbere",
@@ -658,7 +658,7 @@
   ],
   "resume": "On fuit les Enfers avec Cerbère aux trousses. Au début on s'entraide, mais la barque n'a pas assez de places pour tout le monde. Les joueurs rattrapés changent de camp et aident Cerbère.",
   "tour": "Tu joues une carte de ta main pour avancer, faire avancer d'autres joueurs ou piocher. Chaque action a un coût qui rapproche Cerbère. Si Cerbère te rattrape, tu passes de son côté et tu gagnes si les autres échouent.",
-  "img_boite": "https://cf.geekdo-images.com/ABZviyGtdvSexTS3l1Q6cA__original/img/Yo24SiXhbm5wY00JJILHtaH6iwg=/0x0/filters:format(png)/pic4244549.png",
+  "img_boite": "https://cf.geekdo-images.com/6MkOolOGJt7b_YHeTvBN7g__original/img/p93wipA9ci8Brv3d5nwxxriyUMg=/0x0/filters:format(jpeg)/pic8394423.jpg",
   "img_jeu": "",
   "bgg_id": 256918,
   "poids": 1.74,
@@ -669,7 +669,7 @@
   "univers": [
    "mythologie"
   ],
-  "img_mini": "https://cf.geekdo-images.com/ABZviyGtdvSexTS3l1Q6cA__small/img/DnW03G2_pqOgoA76-YWQB87x_GA=/fit-in/200x150/filters:strip_icc()/pic4244549.png"
+  "img_mini": "https://cf.geekdo-images.com/6MkOolOGJt7b_YHeTvBN7g__small/img/3h9xUbhKCMz6bEXmBtJTmGN4kA8=/fit-in/200x150/filters:strip_icc()/pic8394423.jpg"
  },
  {
   "id": "chateau-combo",
@@ -690,7 +690,7 @@
   ],
   "resume": "Chacun construit une grille de 3 × 3 personnages, venus du château ou du village. Les effets et les combos entre cartes font tout le sel du jeu.",
   "tour": "Tu prends une des cartes de la rangée où se trouve le messager, tu la paies en or et tu la places dans ta grille pour appliquer son effet. Si tu ne veux pas payer, tu la poses face cachée contre de l'or et des clés. Après 9 cartes, on compte les points.",
-  "img_boite": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__original/img/XtVFdYXLAxdGOjQOGCkrms-hLUU=/0x0/filters:format(png)/pic8250341.png",
+  "img_boite": "https://cf.geekdo-images.com/SJVYH7JJvpUtVp97X883ew__original/img/ezbRIaglNlhLzi4SyRgjV4INhEI=/0x0/filters:format(png)/pic8147308.png",
   "img_jeu": "",
   "bgg_id": 416851,
   "poids": 1.74,
@@ -701,7 +701,7 @@
    "medieval",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__small/img/DnptKBxT6l_W2B3jGXdnEDEkDM0=/fit-in/200x150/filters:strip_icc()/pic8250341.png"
+  "img_mini": "https://cf.geekdo-images.com/SJVYH7JJvpUtVp97X883ew__small/img/2Ee47_nbxDotHYrKIF-llicpTAk=/fit-in/200x150/filters:strip_icc()/pic8147308.png"
  },
  {
   "id": "citadelles",
@@ -723,7 +723,7 @@
   ],
   "resume": "Un classique du bluff : chaque tour, on choisit secrètement un personnage (assassin, voleur, roi, architecte…) pour construire sa cité au plus vite.",
   "tour": "Les personnages sont choisis en secret, puis appelés dans l'ordre. Quand le tien est appelé, tu prends de l'or ou des cartes, tu peux construire un quartier et tu utilises le pouvoir de ton personnage. Fin quand une cité est complète.",
-  "img_boite": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__original/img/ochY5pK4sq4vtzkka0OPRwsGLOE=/0x0/filters:format(jpeg)/pic3239104.jpg",
+  "img_boite": "https://cf.geekdo-images.com/-fyzCcggkH-3BnGhQ8NQDQ__original/img/QTDFEo4lD4TOOj07wzU1ME3Etqk=/0x0/filters:format(jpeg)/pic4109398.jpg",
   "img_jeu": "",
   "bgg_id": 478,
   "poids": 2.05,
@@ -734,7 +734,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__small/img/lxwVwqIO1RkDyyykSDFnpmwbgyI=/fit-in/200x150/filters:strip_icc()/pic3239104.jpg"
+  "img_mini": "https://cf.geekdo-images.com/-fyzCcggkH-3BnGhQ8NQDQ__small/img/h7mbblkdfX5FsNiBNuOnOuUFOAc=/fit-in/200x150/filters:strip_icc()/pic4109398.jpg"
  },
  {
   "id": "codex-naturalis",
@@ -792,7 +792,7 @@
   ],
   "resume": "Une aventure coopérative dans l'esprit d'un savant plongé dans le coma. Comme Aftermath, le plateau est un grand livre dont les pages sont les lieux de l'histoire.",
   "tour": "On plonge dans le subconscient du patient, page après page d'un Livre d'aventure qui sert de plateau. À ton tour, tu tires 5 dés d'un sac : chaque couleur correspond à un type d'action (jaune pour fouiller, rouge pour attaquer au corps à corps…). Les dés noirs vont sur une piste de menace et finissent par réveiller les ennemis. Tu peux garder des dés pour plus tard ou en donner à un coéquipier. En campagne, il faut vaincre plusieurs démons intérieurs pour réveiller le docteur.",
-  "img_boite": "https://cf.geekdo-images.com/MyjNjZCe6nuYUMAsd8d-LA__original/img/-2Z5_yc99AaJrfmRCMLkRlhO1tk=/0x0/filters:format(jpeg)/pic4230768.jpg",
+  "img_boite": "https://cf.geekdo-images.com/J2pwgNblt5nEz-04xuostg__original/img/zeE_6jDy3wu32D8T7d1C5CylQD8=/0x0/filters:format(png)/pic4610595.png",
   "img_jeu": "",
   "bgg_id": 256883,
   "poids": 2.68,
@@ -804,7 +804,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/MyjNjZCe6nuYUMAsd8d-LA__small/img/PE48t5D7ohXIOV5zIywEQyFJ9T8=/fit-in/200x150/filters:strip_icc()/pic4230768.jpg"
+  "img_mini": "https://cf.geekdo-images.com/J2pwgNblt5nEz-04xuostg__small/img/eAuE7z7VlqjRnQTd35epxZkMpfE=/fit-in/200x150/filters:strip_icc()/pic4610595.png"
  },
  {
   "id": "concept",
@@ -825,7 +825,7 @@
   ],
   "resume": "Un jeu de devinettes : il faut faire deviner un mot ou une expression en posant des pions sur un plateau rempli d'icônes, sans parler.",
   "tour": "Une équipe de deux choisit un mot à faire deviner et place des pions sur les icônes qui le décrivent (couleur, forme, « animal », « grand »…). Les autres proposent des réponses à voix haute. Le premier qui trouve marque des points avec l'équipe qui fait deviner.",
-  "img_boite": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__original/img/vbR7Wrdlq4fPcwUE1Ck9CowlJHY=/0x0/filters:format(jpeg)/pic4991925.jpg",
+  "img_boite": "https://cf.geekdo-images.com/WomPP-YQnpnsKO439hSCxA__original/img/CWl3UP6eV8AqGi3OewRyTicYZs0=/0x0/filters:format(jpeg)/pic1761597.jpg",
   "img_jeu": "",
   "bgg_id": 147151,
   "poids": 1.37,
@@ -833,7 +833,7 @@
    "mots"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__small/img/1MmGQvJVNw8TA7eWAJ8oIK-ZENc=/fit-in/200x150/filters:strip_icc()/pic4991925.jpg"
+  "img_mini": "https://cf.geekdo-images.com/WomPP-YQnpnsKO439hSCxA__small/img/6IpLQ7o79ICFqlRjEkz3ndG_KTM=/fit-in/200x150/filters:strip_icc()/pic1761597.jpg"
  },
  {
   "id": "convoi-express",
@@ -854,7 +854,7 @@
   ],
   "resume": "Un jeu coopératif ferroviaire : ensemble, on gère un réseau de trains pour livrer toutes les marchandises à temps.",
   "tour": "À ton tour, tu révèles d'abord une carte Départ : elle fait entrer de nouveaux trains ou en fait avancer certains, de la valeur du dé de leur couleur (lents, moyens ou express). Ensuite, tu joues autant de cartes Action que tu veux pour passer des signaux au vert, changer des aiguillages ou déplacer un train, et tu recomplètes ta main à 5 cartes. Il faut livrer toutes les marchandises au port avant d'avoir épuisé les cartes Départ.",
-  "img_boite": "https://cf.geekdo-images.com/yRliFmp8SCRMxKVR8cApJg__original/img/FFiYzKYdfS7CfgEt3aYD7IaADgk=/0x0/filters:format(jpeg)/pic6630215.jpg",
+  "img_boite": "https://cf.geekdo-images.com/tYqp8s3mpcGVSGb5NnE-6g__original/img/Stg9-x8seKAA_5OCJZY8in3w2mE=/0x0/filters:format(jpeg)/pic6623416.jpg",
   "img_jeu": "",
   "bgg_id": 317311,
   "poids": 2.09,
@@ -866,7 +866,7 @@
   "univers": [
    "trains"
   ],
-  "img_mini": "https://cf.geekdo-images.com/yRliFmp8SCRMxKVR8cApJg__small/img/2G-SpqNWmlyMby7xDybCOo-pAB0=/fit-in/200x150/filters:strip_icc()/pic6630215.jpg"
+  "img_mini": "https://cf.geekdo-images.com/tYqp8s3mpcGVSGb5NnE-6g__small/img/MsY3WDtWtMlldu_Cz3fYKW8SOOY=/fit-in/200x150/filters:strip_icc()/pic6623416.jpg"
  },
  {
   "id": "cryptide",
@@ -887,7 +887,7 @@
   ],
   "resume": "Chaque joueur détient un indice sur le repaire d'une créature mystérieuse. En combinant les indices des autres sans qu'ils les révèlent, il faut trouver la seule case qui les respecte tous.",
   "tour": "Tu interroges un joueur sur une case : il pose un disque si son indice l'autorise, un cube sinon. Ou tu tentes de trouver la créature. Si tu poses un cube, tu dois aussi révéler une case où elle ne peut pas être.",
-  "img_boite": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__original/img/QenUCVaFRry4-wlimHmeLn226Bo=/0x0/filters:format(jpeg)/pic4037705.jpg",
+  "img_boite": "https://cf.geekdo-images.com/6E7-fUP0UK7dH6q_5Wkz0w__original/img/KwQmJEZWvLydnAiT2e9UZdnKCCI=/0x0/filters:format(jpeg)/pic5251699.jpg",
   "img_jeu": "",
   "bgg_id": 246784,
   "poids": 2.27,
@@ -897,7 +897,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__small/img/ZFL0o-lhnuWE21Sa9YS8qi8ayGU=/fit-in/200x150/filters:strip_icc()/pic4037705.jpg"
+  "img_mini": "https://cf.geekdo-images.com/6E7-fUP0UK7dH6q_5Wkz0w__small/img/4ZkFz4PYxFE1yDlgNnw0iju8PYc=/fit-in/200x150/filters:strip_icc()/pic5251699.jpg"
  },
  {
   "id": "daimyo-la-renaissance-de-l-empire",
@@ -918,7 +918,7 @@
   ],
   "resume": "Après un grand cataclysme, le Japon se reconstruit et chaque clan veut devenir le nouveau Daimyo. Un gros jeu de développement, réservé aux joueurs aguerris.",
   "tour": "Le jeu mélange beaucoup de mécaniques : tu améliores ton paquet de cartes au fil de la partie (deckbuilding), tu utilises des dés pour déclencher des actions, tu gères tes ressources et tu déploies tes troupes sur la carte pour y prendre des majorités. La popularité, qui fait gagner, vient de ces majorités, d'objectifs et de plusieurs pistes de progression.",
-  "img_boite": "https://cf.geekdo-images.com/lN-cUNC9pnhifBGUnn53xw__original/img/90sxIzNQXYs-O3KdPICwnRrbmVw=/0x0/filters:format(jpeg)/pic6101593.jpg",
+  "img_boite": "https://cf.geekdo-images.com/CJ9pR6Bl3vlkgeaq5inmOA__original/img/ZMbA-4N067ECIcEDO5GN89238Xc=/0x0/filters:format(png)/pic5210499.png",
   "img_jeu": "",
   "bgg_id": 237145,
   "poids": 3.23,
@@ -932,7 +932,7 @@
    "asie",
    "postapo"
   ],
-  "img_mini": "https://cf.geekdo-images.com/lN-cUNC9pnhifBGUnn53xw__small/img/dqtxwECQx_mNq5SIrKjWKSq8-O8=/fit-in/200x150/filters:strip_icc()/pic6101593.jpg"
+  "img_mini": "https://cf.geekdo-images.com/CJ9pR6Bl3vlkgeaq5inmOA__small/img/-GUxbrVzVi4xSunKX5-Dz25phqQ=/fit-in/200x150/filters:strip_icc()/pic5210499.png"
  },
  {
   "id": "dany",
@@ -955,7 +955,7 @@
   ],
   "resume": "Tout se passe dans la tête de Dany. Chaque joueur y incarne en secret une personnalité… sauf un, qui est Dany lui-même et veut faire taire toutes ces voix.",
   "tour": "La personnalité active reçoit une idée parmi cinq et doit la faire deviner en composant une scène avec des cartes Souvenir illustrées, sans parler ni mimer. Après discussion, un joueur donne la réponse et toute la table marque un succès ou un échec. Dany, caché parmi vous, brouille les pistes pour faire échouer le groupe, sans se faire griller. À la fin, on vote pour l'éliminer.",
-  "img_boite": "https://cf.geekdo-images.com/15ZfT3y5Wndrg7Cxp8BAYg__original/img/szRj8CG3d7bnafbV-DL9xnr6-NY=/0x0/filters:format(jpeg)/pic4465422.jpg",
+  "img_boite": "https://cf.geekdo-images.com/SxMf_0VPPftgbgP3-snHJQ__original/img/Wb7t1R3W00prHBdQtv7G75oEdh8=/0x0/filters:format(jpeg)/pic7423771.jpg",
   "img_jeu": "",
   "bgg_id": 265381,
   "poids": 1.21,
@@ -965,7 +965,7 @@
    "vote"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/15ZfT3y5Wndrg7Cxp8BAYg__small/img/kJTC0OB3o0_4WwrTPCIFuycpULw=/fit-in/200x150/filters:strip_icc()/pic4465422.jpg"
+  "img_mini": "https://cf.geekdo-images.com/SxMf_0VPPftgbgP3-snHJQ__small/img/V0cLMe-HaAcdT631_GNSkB8H-NE=/fit-in/200x150/filters:strip_icc()/pic7423771.jpg"
  },
  {
   "id": "daydream",
@@ -1021,7 +1021,7 @@
   ],
   "resume": "Un hiver sans fin, des zombies dehors et une colonie de survivants à faire tenir. On gagne ensemble… sauf que chacun a un objectif secret, et qu'il y a peut-être un traître à table.",
   "tour": "Chaque manche, chacun lance ses dés d'action (un par survivant, plus un). Les dés servent à fouiller les lieux, tuer des zombies, barricader ou nettoyer la colonie ; chaque déplacement fait lancer le dé d'exposition, qui peut blesser ou contaminer. Pendant ton tour, ton voisin tire une carte Croisée des chemins et la lit si sa condition se déclenche : un petit moment d'histoire avec un choix à faire. En fin de manche, il faut nourrir tout le monde et régler la crise en cours, sinon le moral chute. On peut voter l'exil d'un joueur suspect.",
-  "img_boite": "https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__original/img/NjrnSg1aeia8I4eETDU3I1Br7a8=/0x0/filters:format(jpeg)/pic3016500.jpg",
+  "img_boite": "https://cf.geekdo-images.com/jrv_FTmh5rI7r3oWi1yg5A__original/img/Xgc18dxASPX9DxVGSK6qYwTl990=/0x0/filters:format(jpeg)/pic2432912.jpg",
   "img_jeu": "",
   "bgg_id": 150376,
   "poids": 3.01,
@@ -1034,7 +1034,7 @@
   "univers": [
    "postapo"
   ],
-  "img_mini": "https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__small/img/foFGN8KwmN8BaYNpolq0HcMba4M=/fit-in/200x150/filters:strip_icc()/pic3016500.jpg"
+  "img_mini": "https://cf.geekdo-images.com/jrv_FTmh5rI7r3oWi1yg5A__small/img/sydv2HiKndW_2P6VxbSJ5JwWft4=/fit-in/200x150/filters:strip_icc()/pic2432912.jpg"
  },
  {
   "id": "deep-blue",
@@ -1120,7 +1120,7 @@
   ],
   "resume": "Une vraie enquête de police moderne : on suit des pistes, on interroge des témoins et on fouille une base de données en ligne pour reconstituer l'affaire. Un scénario occupe une soirée.",
   "tour": "Les enquêteurs disposent d'un nombre d'heures limité. Chaque piste suivie (aller sur un lieu, interroger quelqu'un, demander une analyse) coûte du temps et fait lire une carte. Certaines infos se vérifient sur la base de données Antares, sur internet. On prend des notes, on débat, on choisit quoi creuser, et quand le temps est écoulé on remplit le rapport final.",
-  "img_boite": "https://cf.geekdo-images.com/wJphcoCCYScWCNkE32D_hw__original/img/qSYnPWdXgggfxYvT03Oa32zSrh0=/0x0/filters:format(jpeg)/pic5756205.jpg",
+  "img_boite": "https://cf.geekdo-images.com/flb3aUqlUGXeZkQTjUnt-Q__original/img/e0iz_rdNxRDuhnSbRJi9Vnb-x9I=/0x0/filters:format(jpeg)/pic4273769.jpg",
   "img_jeu": "",
   "bgg_id": 223321,
   "poids": 2.74,
@@ -1131,7 +1131,7 @@
   "univers": [
    "polar"
   ],
-  "img_mini": "https://cf.geekdo-images.com/wJphcoCCYScWCNkE32D_hw__small/img/9FV7H95C0vPv_y60nitZVlMTTgc=/fit-in/200x150/filters:strip_icc()/pic5756205.jpg"
+  "img_mini": "https://cf.geekdo-images.com/flb3aUqlUGXeZkQTjUnt-Q__small/img/nqrE5DOD8LPnclP9MxrTX9CkpaY=/fit-in/200x150/filters:strip_icc()/pic4273769.jpg"
  },
  {
   "id": "detective-club",
@@ -1154,7 +1154,7 @@
   ],
   "resume": "Un cousin de Dixit avec un intrus : un joueur ne connaît pas le mot et doit faire comme si.",
   "tour": "Le joueur actif choisit un mot et le donne à tout le monde, sauf à un joueur : le Conspirateur. Chacun pose deux cartes illustrées en lien avec le mot, le Conspirateur improvise. Puis chacun explique ses choix et on vote pour démasquer l'intrus.",
-  "img_boite": "https://cf.geekdo-images.com/Fy-jrkPaNbPEOV8414pKqw__original/img/A1DG5nsO42tyfoDvNaG9PLBtcXs=/0x0/filters:format(jpeg)/pic4783811.jpg",
+  "img_boite": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__original/img/WpTZVK2UO2otI7CcmBlPh1S8T4A=/0x0/filters:format(jpeg)/pic8328767.jpg",
   "img_jeu": "",
   "bgg_id": 256788,
   "poids": 1.23,
@@ -1165,7 +1165,7 @@
   "univers": [
    "art"
   ],
-  "img_mini": "https://cf.geekdo-images.com/Fy-jrkPaNbPEOV8414pKqw__small/img/QADFRTNGx45dtrGDh5hWvyi2z3M=/fit-in/200x150/filters:strip_icc()/pic4783811.jpg"
+  "img_mini": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__small/img/-nqX58NgJ_th5TM20xu6OLzsh90=/fit-in/200x150/filters:strip_icc()/pic8328767.jpg"
  },
  {
   "id": "dice-theme-park",
@@ -1186,7 +1186,7 @@
   ],
   "resume": "Tu diriges un parc d'attractions forain, et tes visiteurs sont des dés : le but est de leur faire faire un maximum de manèges avant qu'ils rentrent chez eux.",
   "tour": "Chaque manche, chacun choisit deux cartes de rôle numérotées de 1 à 6 : elles fixent l'ordre du tour et les actions (prendre des visiteurs, construire ou améliorer une attraction, recruter une mascotte…). À l'ouverture du parc, une attraction fonctionne si elle reçoit les bons dés : chaque passage fait baisser la valeur du dé, qui continue vers l'attraction voisine jusqu'à tomber à 1 et quitter le parc. Chaque tour de manège rapporte étoiles et argent.",
-  "img_boite": "https://cf.geekdo-images.com/f-ayXeVk4snrTKfUwoZyig__original/img/CBk9mex-uxtu16WtLhqSH0cQTKc=/0x0/filters:format(jpeg)/pic5480434.jpg",
+  "img_boite": "https://cf.geekdo-images.com/_eVpBmYGYxf5haxqCQL8YA__original/img/BjGCjzBINQ8J-SoOPZW98VlTOOQ=/0x0/filters:format(jpeg)/pic7327692.jpg",
   "img_jeu": "",
   "bgg_id": 311725,
   "poids": 3.06,
@@ -1196,7 +1196,7 @@
    "tuiles"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/f-ayXeVk4snrTKfUwoZyig__small/img/-TOLapifHCPr0GulTHNdGH5YSis=/fit-in/200x150/filters:strip_icc()/pic5480434.jpg"
+  "img_mini": "https://cf.geekdo-images.com/_eVpBmYGYxf5haxqCQL8YA__small/img/dOi9ktYxK0XiYeRHITfMTDAJW2Q=/fit-in/200x150/filters:strip_icc()/pic7327692.jpg"
  },
  {
   "id": "dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange",
@@ -1215,7 +1215,7 @@
   "themes": [],
   "resume": "Duel de super-héros à coups de dés : chaque perso a son plateau, ses dés et son paquet de cartes. Cette boîte contient Black Panther, Captain Marvel, Black Widow et Doctor Strange.",
   "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
-  "img_boite": "https://cf.geekdo-images.com/YfmaHoELS6vpc0E-ceoCJw__original/img/q7Cy1mEWln5nzz5w-C2ObS4Oc3M=/0x0/filters:format(jpeg)/pic8136250.jpg",
+  "img_boite": "https://cf.geekdo-images.com/0CAdIt5YKivGJge0JflhGA__original/img/6ltQWgetKSbhLFwTRB95oIZF1Ok=/0x0/filters:format(png)/pic8223468.png",
   "img_jeu": "",
   "bgg_id": 418801,
   "poids": 2.62,
@@ -1226,7 +1226,7 @@
   "univers": [
    "licence"
   ],
-  "img_mini": "https://cf.geekdo-images.com/YfmaHoELS6vpc0E-ceoCJw__small/img/qMEJcwpecL8RCSCmXZQh1-QX2yw=/fit-in/200x150/filters:strip_icc()/pic8136250.jpg"
+  "img_mini": "https://cf.geekdo-images.com/0CAdIt5YKivGJge0JflhGA__small/img/d7CxCDh9k8Zr1as3AK9WhZtrvJA=/fit-in/200x150/filters:strip_icc()/pic8223468.png"
  },
  {
   "id": "dice-throne-marvel-scarlet-witch-thor-loki-spider-man",
@@ -1278,7 +1278,7 @@
   "themes": [],
   "resume": "Duel à coups de dés entre le Moine et le Paladin, chacun avec son plateau, ses dés et son paquet de cartes. Compatible avec les boîtes Marvel pour varier les affrontements.",
   "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
-  "img_boite": "https://cf.geekdo-images.com/FKxLKWq66W3eBUjKCFUkQw__original/img/Vwh4Ki5I2FAMgR0gVIOkJalghSI=/0x0/filters:format(png)/pic9731313.png",
+  "img_boite": "https://cf.geekdo-images.com/qzmv4rDai8kDR-lbyTZz2g__original/img/alcnF10bzFaDKiVOHjhNV09-GpA=/0x0/filters:format(jpeg)/pic6674579.jpg",
   "img_jeu": "",
   "bgg_id": 322562,
   "poids": 2.0,
@@ -1289,7 +1289,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/FKxLKWq66W3eBUjKCFUkQw__small/img/rXy-oj0zetdwf_pzWXmyP-krmks=/fit-in/200x150/filters:strip_icc()/pic9731313.png"
+  "img_mini": "https://cf.geekdo-images.com/qzmv4rDai8kDR-lbyTZz2g__small/img/GA1mIcV6TRdBxTIcu5vr3-vrLkk=/fit-in/200x150/filters:strip_icc()/pic6674579.jpg"
  },
  {
   "id": "dig-your-way-out",
@@ -1345,7 +1345,7 @@
   ],
   "resume": "Un stop ou encore avec des enchères : tire des cartes sans jamais dépasser dix.",
   "tour": "Les joueurs tirent des cartes une par une en essayant d'en aligner le plus possible sans dépasser un total de 10, sinon ils sont grillés. Des jetons, à utiliser au bon moment, ajoutent une part d'enchères.",
-  "img_boite": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__original/img/nJV7yhQ49Y0AxSoq3Z0ML3ZFg8Y=/0x0/filters:format(png)/pic6109559.png",
+  "img_boite": "https://cf.geekdo-images.com/qHPgicigsqqgxcicgeQZsQ__original/img/R8XwPI8jJzVffdHkkkN0HbSlhHY=/0x0/filters:format(jpeg)/pic6666081.jpg",
   "img_jeu": "",
   "bgg_id": 335609,
   "poids": 1.45,
@@ -1356,7 +1356,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__small/img/pDsxBxqBHtML4GYSskmpGJ4qp3o=/fit-in/200x150/filters:strip_icc()/pic6109559.png"
+  "img_mini": "https://cf.geekdo-images.com/qHPgicigsqqgxcicgeQZsQ__small/img/wzmxSexnW7y70H8-H-soGzYfDOM=/fit-in/200x150/filters:strip_icc()/pic6666081.jpg"
  },
  {
   "id": "dj-set",
@@ -1409,7 +1409,7 @@
   ],
   "resume": "Le jeu qui a lancé le deckbuilding : tout le monde part du même petit paquet de cartes et l'améliore pour bâtir le royaume le plus riche.",
   "tour": "Ton tour suit toujours le même ordre : Action (tu joues une carte Action), Achat (tu dépenses l'or de tes Trésors pour acheter une carte, qui part dans ta défausse), puis Ajustement (tu défausses tout et tu repioches 5 cartes). Les cartes Action donnent des actions, des achats ou des cartes en plus. Le piège : les cartes Victoire rapportent des points mais encombrent ton paquet. Les 10 piles de cartes Royaume changent à chaque partie.",
-  "img_boite": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__original/img/96COuakNiLRrjDLc1sM4Zxsw4WE=/0x0/filters:format(jpeg)/pic394356.jpg",
+  "img_boite": "https://cf.geekdo-images.com/6kyObtpdyCcSoDi5wcj7hw__original/img/l6u1s7iXLNQe2dq7KGVB4_te3Yw=/0x0/filters:format(jpeg)/pic582815.jpg",
   "img_jeu": "",
   "bgg_id": 36218,
   "poids": 2.34,
@@ -1420,7 +1420,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__small/img/B2u2ghwlmI_qsUtCwuvcbnBcIqU=/fit-in/200x150/filters:strip_icc()/pic394356.jpg"
+  "img_mini": "https://cf.geekdo-images.com/6kyObtpdyCcSoDi5wcj7hw__small/img/744rP19jFuGKqVrmCBhw4rk-jY4=/fit-in/200x150/filters:strip_icc()/pic582815.jpg"
  },
  {
   "id": "duck-cover",
@@ -1507,7 +1507,7 @@
   ],
   "resume": "Polar noir dans le Los Angeles des années 40 : des inspecteurs rivaux veulent boucler l'affaire les premiers, pendant qu'un joueur, le Marionnettiste, manipule l'enquête.",
   "tour": "Les inspecteurs parcourent la ville pour fouiller les lieux et interroger témoins et suspects, ce qui fait apparaître de nouvelles preuves. Ils peuvent aussi intimider, cacher des preuves ou recruter des indics pour garder une longueur d'avance sur leurs collègues. En face, le Marionnettiste tire les ficelles pour faire accuser le mauvais suspect. Le premier inspecteur à monter un dossier solide contre le vrai coupable gagne.",
-  "img_boite": "https://cf.geekdo-images.com/xWdK1lL-2ZTdzBZGYjjqkw__original/img/952nbRCH-EE0TtcMD_Cpol0tRXQ=/0x0/filters:format(jpeg)/pic3469246.jpg",
+  "img_boite": "https://cf.geekdo-images.com/pTlj89s2fG09mz6wMVpouw__original/img/Tk6pV_s-Q4SE2JGtxzRZUh7HxZs=/0x0/filters:format(jpeg)/pic6111362.jpg",
   "img_jeu": "",
   "bgg_id": 218074,
   "poids": 2.35,
@@ -1518,7 +1518,7 @@
   "univers": [
    "polar"
   ],
-  "img_mini": "https://cf.geekdo-images.com/xWdK1lL-2ZTdzBZGYjjqkw__small/img/wl_YxOhd-S6QbpyHAQZGhV109rw=/fit-in/200x150/filters:strip_icc()/pic3469246.jpg"
+  "img_mini": "https://cf.geekdo-images.com/pTlj89s2fG09mz6wMVpouw__small/img/RFYE1Wn71fMl3Re7rHaz_TUcATg=/fit-in/200x150/filters:strip_icc()/pic6111362.jpg"
  },
  {
   "id": "escape-tales-the-awakening",
@@ -1575,7 +1575,7 @@
   ],
   "resume": "Le téléphone arabe en dessins : un mot devient un gribouillis, puis un autre mot, puis un autre gribouillis… Moins on sait dessiner, plus on rit.",
   "tour": "Chacun reçoit un mot secret et le dessine dans son carnet effaçable, puis passe le carnet à son voisin, qui écrit ce qu'il croit voir. Le suivant dessine ce nouveau mot, et ainsi de suite. Quand les carnets reviennent, on découvre comment tout a dérapé. On donne un point à son dessin préféré ; trois manches en tout.",
-  "img_boite": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__original/img/SAMxnv21q2rwvViEOu2nti4H0Is=/0x0/filters:format(jpeg)/pic8855812.jpg",
+  "img_boite": "https://cf.geekdo-images.com/G0E8NBTyz6HoVa8EgkCq6A__original/img/OYy5GpLqyjLCBBJsFAx_q8J-WoM=/0x0/filters:format(png)/pic5046786.png",
   "img_jeu": "",
   "bgg_id": 46213,
   "poids": 1.07,
@@ -1586,7 +1586,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__small/img/CcgassIExgVh2dwANVY_Srp6be0=/fit-in/200x150/filters:strip_icc()/pic8855812.jpg"
+  "img_mini": "https://cf.geekdo-images.com/G0E8NBTyz6HoVa8EgkCq6A__small/img/RX5JKBGj66m-c1ugYTx9NbmRXag=/fit-in/200x150/filters:strip_icc()/pic5046786.png"
  },
  {
   "id": "exploding-kittens-party-pack",
@@ -1608,7 +1608,7 @@
   ],
   "resume": "La roulette russe des chatons explosifs, en version grand groupe jusqu'à 10.",
   "tour": "Tu joues autant de cartes que tu veux (voir le dessus de la pioche, passer ton tour, faire piocher un autre…), puis tu termines en piochant une carte. Si c'est un Chaton explosif, tu es éliminé, sauf si tu as un Désamorçage pour le remettre où tu veux dans la pioche. Le dernier survivant gagne.",
-  "img_boite": "https://cf.geekdo-images.com/TTsbFSWQjf6ALCmct9Q02g__original/img/X5tRRwzB7DK-hkna5VocAS6Kx0w=/0x0/filters:format(png)/pic5940391.png",
+  "img_boite": "https://cf.geekdo-images.com/3A_CU5w4wkDGkFGt5wYqKQ__original/img/ZwafUQCca-N2sdEOPhky4oQi8js=/0x0/filters:format(jpeg)/pic9352668.jpg",
   "img_jeu": "",
   "bgg_id": 256804,
   "poids": 1.06,
@@ -1618,7 +1618,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/TTsbFSWQjf6ALCmct9Q02g__small/img/A7iYWe-75YPppgCss4YelSjrPQs=/fit-in/200x150/filters:strip_icc()/pic5940391.png"
+  "img_mini": "https://cf.geekdo-images.com/3A_CU5w4wkDGkFGt5wYqKQ__small/img/w5HmbNmeAVrP41vzBI0nza5ZW10=/fit-in/200x150/filters:strip_icc()/pic9352668.jpg"
  },
  {
   "id": "fantasy-realms",
@@ -1639,7 +1639,7 @@
   ],
   "resume": "Un petit jeu de cartes à combos : avec 7 cartes en main à la fin, il faut composer la main qui rapporte le plus, entre armées, sorciers, dragons et inondations.",
   "tour": "À ton tour, tu pioches une carte (dans la pioche ou parmi les cartes défaussées, visibles au centre) puis tu en défausses une. Chaque carte a une force et des bonus ou malus selon les autres cartes de ta main. Quand la défausse atteint 10 cartes, la partie s'arrête et on compte les mains.",
-  "img_boite": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__original/img/kaYIVoFZkbWe0z80bvcqJdFCNlo=/0x0/filters:format(jpeg)/pic6177962.jpg",
+  "img_boite": "https://cf.geekdo-images.com/E68plausQHXvnyGskQHnCA__original/img/bxZK9oHVJpPqtuPrRe33PMYZ6Hw=/0x0/filters:format(jpeg)/pic8999251.jpg",
   "img_jeu": "",
   "bgg_id": 223040,
   "poids": 1.83,
@@ -1650,7 +1650,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__small/img/XoD3fXgApfY7-dfYyFeE6FVkbfY=/fit-in/200x150/filters:strip_icc()/pic6177962.jpg"
+  "img_mini": "https://cf.geekdo-images.com/E68plausQHXvnyGskQHnCA__small/img/fqM9WLLtxMtY3bvmmHYfR7Zn43o=/fit-in/200x150/filters:strip_icc()/pic8999251.jpg"
  },
  {
   "id": "fiesta-de-los-muertos",
@@ -1704,7 +1704,7 @@
   ],
   "resume": "Au pays des Mille et une nuits, on déplace des tribus de meeples sur un plateau de tuiles pour prendre le contrôle du sultanat.",
   "tour": "On enchérit d'abord pour l'ordre du tour. À ton tour, tu ramasses tous les meeples d'une tuile et tu les égrènes un par un sur les tuiles suivantes, comme au mancala. Le dernier meeple doit tomber sur une tuile où sa couleur est déjà présente : tu retires alors tous les meeples de cette couleur et tu déclenches leur pouvoir (assassins, marchands, bâtisseurs…), puis l'action de la tuile. Vider une tuile te la fait gagner.",
-  "img_boite": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__original/img/PS9HXrThM8Pepbd-cuA1tX8KCYU=/0x0/filters:format(jpeg)/pic2055255.jpg",
+  "img_boite": "https://cf.geekdo-images.com/BDVuatpM6F63BgoJwWLymA__original/img/EslfhOu6axZ8WxBWPC6-BLA04p0=/0x0/filters:format(jpeg)/pic2433454.jpg",
   "img_jeu": "",
   "bgg_id": 157354,
   "poids": 2.84,
@@ -1716,7 +1716,7 @@
   "univers": [
    "orient"
   ],
-  "img_mini": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__small/img/I6KVJlQgS1GfWDPSWAFNqce4Cgc=/fit-in/200x150/filters:strip_icc()/pic2055255.jpg"
+  "img_mini": "https://cf.geekdo-images.com/BDVuatpM6F63BgoJwWLymA__small/img/kGpLlLoly7sARSQXwIyLtsc8kGw=/fit-in/200x150/filters:strip_icc()/pic2433454.jpg"
  },
  {
   "id": "flip-7",
@@ -1738,7 +1738,7 @@
   ],
   "resume": "Un stop ou encore ultra simple qui marche aussi avec beaucoup de monde.",
   "tour": "À ton tour, tu prends une carte de plus ou tu t'arrêtes pour garder tes points. Si tu reçois un nombre que tu as déjà, tu perds tout pour la manche. Aligner 7 nombres différents rapporte un bonus et arrête la manche. Des cartes Action (geler, piocher 3, seconde chance) pimentent le tout. Premier à 200 points.",
-  "img_boite": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__original/img/hK6k-x_GYfooemrkkRuF0bTvKxE=/0x0/filters:format(jpeg)/pic8780246.jpg",
+  "img_boite": "https://cf.geekdo-images.com/hI-W0Em8DVxfeBVEKHgoRQ__original/img/_zdBoEpey8sPrbdYmXx4EUAty8M=/0x0/filters:format(png)/pic8432492.png",
   "img_jeu": "",
   "bgg_id": 420087,
   "poids": 1.04,
@@ -1748,7 +1748,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__small/img/_dNNsSelyw9qUEOIXBRt6PE_1us=/fit-in/200x150/filters:strip_icc()/pic8780246.jpg"
+  "img_mini": "https://cf.geekdo-images.com/hI-W0Em8DVxfeBVEKHgoRQ__small/img/QNF6xDCduRVJxTy4swc85lE7tUE=/fit-in/200x150/filters:strip_icc()/pic8432492.png"
  },
  {
   "id": "flotilla",
@@ -1769,7 +1769,7 @@
   ],
   "resume": "Du post-apo maritime : après la catastrophe, ce qu'il reste de l'humanité vit sur une flottille. On développe sa faction à la surface et dans les profondeurs. Un gros jeu, riche et exigeant.",
   "tour": "Le jeu se joue sur deux zones, la surface et le fond, avec des mécaniques proches mais quelques différences. On y envoie ses équipages et ses plongeurs pour récolter des ressources, faire des recherches avec des dés spéciaux et améliorer sa flotte. Les personnages et cartes obtenus se retournent plus tard sur leur autre face, ce qui fait évoluer ta faction. La partie s'arrête quand tous les points de victoire préparés au départ ont été raflés.",
-  "img_boite": "https://cf.geekdo-images.com/ldSFIyYArYU_iXHRnOF7iA__original/img/xCC6KPlFqBps5Z9UJuIJfZaWE74=/0x0/filters:format(jpeg)/pic4653762.jpg",
+  "img_boite": "https://cf.geekdo-images.com/68mXL8lay4exEqm3etJwvw__original/img/UyzWIk8tF-w1nEwFnYQgN2trfZg=/0x0/filters:format(jpeg)/pic9559548.jpg",
   "img_jeu": "",
   "bgg_id": 275969,
   "poids": 3.83,
@@ -1780,7 +1780,7 @@
   "univers": [
    "postapo"
   ],
-  "img_mini": "https://cf.geekdo-images.com/ldSFIyYArYU_iXHRnOF7iA__small/img/Uuhmrda91vHNrI0qVMZCEw6c5eQ=/fit-in/200x150/filters:strip_icc()/pic4653762.jpg"
+  "img_mini": "https://cf.geekdo-images.com/68mXL8lay4exEqm3etJwvw__small/img/P0rMKAYi5VjRgJd9S76k793Cbrs=/fit-in/200x150/filters:strip_icc()/pic9559548.jpg"
  },
  {
   "id": "fog-of-love",
@@ -1801,7 +1801,7 @@
   ],
   "resume": "Une comédie romantique en jeu : deux personnages se rencontrent, et la partie raconte leur histoire, avec ses hauts et ses bas.",
   "tour": "Chacun crée son personnage (traits, métier, petits travers) et reçoit une destinée secrète. À ton tour, tu joues une carte Scène qui pose une situation de couple ; souvent, chacun choisit sa réponse en secret et on révèle ensemble. Selon les choix, les personnalités évoluent et la satisfaction monte ou baisse. À la fin, chacun regarde si l'histoire l'a mené à sa destinée : rester ensemble, partir, ou se perdre dans l'autre.",
-  "img_boite": "https://cf.geekdo-images.com/FDOlU-KIv3iRKqHzC57-Qg__original/img/8QVHmUJv4t1bq_4mEiOQ6RHIXNM=/0x0/filters:format(jpeg)/pic6353234.jpg",
+  "img_boite": "https://cf.geekdo-images.com/_j4QIZKrJ_1NNKzLQXE1Eg__original/img/nPlw_hKZbYFtxFx76_WRRg-XnMU=/0x0/filters:format(jpeg)/pic5147089.jpg",
   "img_jeu": "",
   "bgg_id": 175324,
   "poids": 2.25,
@@ -1812,7 +1812,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/FDOlU-KIv3iRKqHzC57-Qg__small/img/mIpM0XTT_9GvRvCAPmXfRG-sGtw=/fit-in/200x150/filters:strip_icc()/pic6353234.jpg"
+  "img_mini": "https://cf.geekdo-images.com/_j4QIZKrJ_1NNKzLQXE1Eg__small/img/t3w4kMyBxlH9zQwSouSQ9K7tdu8=/fit-in/200x150/filters:strip_icc()/pic5147089.jpg"
  },
  {
   "id": "fort",
@@ -1833,7 +1833,7 @@
   ],
   "resume": "Des gamins construisent la cabane de leurs rêves avec leurs copains… qui changent de camp si on les néglige.",
   "tour": "Ton paquet, ce sont tes copains. À ton tour, tu en joues un pour faire son action principale, que les autres peuvent copier en jouant une carte du même type. Les copains que tu n'as pas joués finissent dans ta cour, où les autres peuvent venir les recruter. Avec les jouets et les parts de pizza ramassés, tu agrandis ton fort et tu marques des points.",
-  "img_boite": "https://cf.geekdo-images.com/hAsqLdANmtExR5Zi41v94Q__original/img/YSzUnMqcnTg-mSk8VEnBQaRRmJU=/0x0/filters:format(png)/pic5241325.png",
+  "img_boite": "https://cf.geekdo-images.com/4oVMsbdLxWPEbzwdxYPFsQ__original/img/o5QfoFukNWnUBAmbGUi_qjxt2FM=/0x0/filters:format(png)/pic6618624.png",
   "img_jeu": "",
   "bgg_id": 296912,
   "poids": 2.44,
@@ -1843,7 +1843,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/hAsqLdANmtExR5Zi41v94Q__small/img/YqmIsRVLpQqM-r5i1rsN91Q6fzg=/fit-in/200x150/filters:strip_icc()/pic5241325.png"
+  "img_mini": "https://cf.geekdo-images.com/4oVMsbdLxWPEbzwdxYPFsQ__small/img/CUpU7ZLU-NSDPoDN24IjIyypPJ4=/fit-in/200x150/filters:strip_icc()/pic6618624.png"
  },
  {
   "id": "full-metal-planete",
@@ -1896,7 +1896,7 @@
   ],
   "resume": "On construit en vitesse un vaisseau en bric et en broc, puis on le regarde partir en morceaux dans l'espace.",
   "tour": "Chaque manche se joue en deux temps. D'abord tout le monde construit en même temps, en piochant des tuiles face cachée au centre (tuyaux, moteurs, canons, cabines, soutes) et en les fixant sur son plan, sablier en marche. Ensuite on vole : on révèle des cartes Aventure (météores, pirates, planètes à piller, épidémies) qui abîment ou récompensent les vaisseaux selon leur construction. Trois manches, avec des vaisseaux de plus en plus gros.",
-  "img_boite": "https://cf.geekdo-images.com/gLFt1Kif5Cfag505_COYYw__original/img/5vUNCkVDoQpcTfmlhFzkS4e1EaQ=/0x0/filters:format(jpeg)/pic3926631.jpg",
+  "img_boite": "https://cf.geekdo-images.com/-CTO_wPt8u2lIgLf4A2t9Q__original/img/d_k83eEIhxGUuocQnXaR3ANtq2Y=/0x0/filters:format(jpeg)/pic3921785.jpg",
   "img_jeu": "",
   "bgg_id": 31481,
   "poids": 2.33,
@@ -1908,7 +1908,7 @@
    "sf",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/gLFt1Kif5Cfag505_COYYw__small/img/WOW_QsRuV1KyP8dLjP0yH6TlpvU=/fit-in/200x150/filters:strip_icc()/pic3926631.jpg"
+  "img_mini": "https://cf.geekdo-images.com/-CTO_wPt8u2lIgLf4A2t9Q__small/img/PgJvSwtT15HDyDg-qXMyNeuQN_Q=/fit-in/200x150/filters:strip_icc()/pic3921785.jpg"
  },
  {
   "id": "galerapagos",
@@ -1931,7 +1931,7 @@
   ],
   "resume": "Naufragés sur une île, il faut construire un radeau ensemble avant l'ouragan. Mais quand l'eau et la nourriture manquent, on vote pour savoir qui ne mangera pas.",
   "tour": "À ton tour, tu choisis une action : pêcher, ramasser de l'eau, couper du bois pour le radeau (au risque de te faire mordre par un serpent) ou fouiller l'épave pour trouver des objets. En fin de tour, il faut une ration d'eau et de nourriture par survivant ; s'il en manque, on vote pour éliminer quelqu'un. Seuls ceux qui embarquent sur le radeau gagnent.",
-  "img_boite": "https://cf.geekdo-images.com/2OjDcY1_CIvjKT-kvyb9Lw__original/img/cx9mQfnLgYqYWmbquP4jRKYP20A=/0x0/filters:format(jpeg)/pic3484991.jpg",
+  "img_boite": "https://cf.geekdo-images.com/IYwYZ1ppyYkaEfc-G2kJQg__original/img/gmZvcH_bAfszXUHAoX_FTXWFvmM=/0x0/filters:format(jpeg)/pic3738541.jpg",
   "img_jeu": "",
   "bgg_id": 224272,
   "poids": 1.33,
@@ -1942,7 +1942,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/2OjDcY1_CIvjKT-kvyb9Lw__small/img/eK4AY-YtrMfORTGUp44mSp6ves4=/fit-in/200x150/filters:strip_icc()/pic3484991.jpg"
+  "img_mini": "https://cf.geekdo-images.com/IYwYZ1ppyYkaEfc-G2kJQg__small/img/-4H-iR_OylY4sxBKFfGsspZHNl4=/fit-in/200x150/filters:strip_icc()/pic3738541.jpg"
  },
  {
   "id": "glasgow",
@@ -1963,7 +1963,7 @@
   ],
   "resume": "Un petit jeu à deux où deux marchands bâtissent la ville de Glasgow : contrats sur les docks, achat de bâtiments et gestion de ressources.",
   "tour": "Les tuiles Contrat et Bâtiment forment un circuit au centre de la table. C'est toujours le joueur le plus en retard qui joue : aller loin pour prendre la tuile qu'on veut, c'est laisser à l'autre plusieurs coups gratuits. Les contrats rapportent des ressources, qui servent à construire des bâtiments dans la ville commune ; les points dépendent des combinaisons et de l'emplacement. La partie s'arrête au 20e bâtiment.",
-  "img_boite": "https://cf.geekdo-images.com/jf8tzy1AGz0hXF4_tre32A__original/img/-cPQmUylzHCkpMRh3FBDMrQbh4E=/0x0/filters:format(jpeg)/pic5413002.jpg",
+  "img_boite": "https://cf.geekdo-images.com/dfVhHKKQ_hvipL5iGFaUWw__original/img/4lMPtekdZabeadihUg4cL7byV3k=/0x0/filters:format(jpeg)/pic6429328.jpg",
   "img_jeu": "",
   "bgg_id": 301716,
   "poids": 2.02,
@@ -1974,7 +1974,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/jf8tzy1AGz0hXF4_tre32A__small/img/FnYsm9_z8Q2LwC-2ZpSGr_1zyKY=/fit-in/200x150/filters:strip_icc()/pic5413002.jpg"
+  "img_mini": "https://cf.geekdo-images.com/dfVhHKKQ_hvipL5iGFaUWw__small/img/JTl3S1pxn6bhxmvLaA3TgGPPD2Q=/fit-in/200x150/filters:strip_icc()/pic6429328.jpg"
  },
  {
   "id": "gloomhaven",
@@ -1998,7 +1998,7 @@
   ],
   "resume": "La grosse campagne de donjons : une bande de mercenaires enchaîne des scénarios tactiques, et l'histoire évolue selon leurs choix sur des dizaines de parties.",
   "tour": "Pas de dés : chaque round, tu choisis secrètement 2 cartes de ta main. Chaque carte a une action en haut et une en bas, tu prends le haut de l'une et le bas de l'autre. L'initiative de la carte fixe ton ordre de jeu face aux monstres, qui suivent leur propre IA. Ta main sert aussi de chrono : quand tu n'as plus de cartes, ton personnage est épuisé. Entre les scénarios, la ville, les quêtes perso et les choix narratifs font avancer la campagne.",
-  "img_boite": "https://cf.geekdo-images.com/sZYp_3BTDGjh2unaZfZmuA__original/img/7d-lj5Gd1e8PFnD97LYFah2c45M=/0x0/filters:format(jpeg)/pic2437871.jpg",
+  "img_boite": "https://cf.geekdo-images.com/41SoSCaCuoeqqhgykO5DgA__original/img/BrCgCuA--pRnG4aKP2fpof597kE=/0x0/filters:format(jpeg)/pic7236698.jpg",
   "img_jeu": "",
   "bgg_id": 174430,
   "poids": 3.92,
@@ -2011,7 +2011,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/sZYp_3BTDGjh2unaZfZmuA__small/img/veqFeP4d_3zNhFc3GNBkV95rBEQ=/fit-in/200x150/filters:strip_icc()/pic2437871.jpg"
+  "img_mini": "https://cf.geekdo-images.com/41SoSCaCuoeqqhgykO5DgA__small/img/i2RVzlC-OoMrlxdFUK4o5fyLgaE=/fit-in/200x150/filters:strip_icc()/pic7236698.jpg"
  },
  {
   "id": "gods-love-dinosaurs",
@@ -2033,7 +2033,7 @@
   ],
   "resume": "Tu joues un dieu qui façonne un écosystème : proies, prédateurs et dinosaures doivent trouver de quoi manger pour prospérer.",
   "tour": "Chaque tour, tout le monde ajoute une tuile à son monde, ce qui fait naître des animaux (rats, grenouilles, lapins…). Vient ensuite la chaîne alimentaire : les prédateurs mangent les proies, puis les dinosaures mangent les prédateurs. Ceux qui n'ont rien à manger disparaissent, les dinosaures bien nourris pondent des œufs. Les dinosaures servent ensuite à dominer les territoires et à marquer des points.",
-  "img_boite": "https://cf.geekdo-images.com/0-D0fyKt7-_WzmuGGqN-Ag__original/img/m88IsXxkz--N2TXG2OHhQPlXnVw=/0x0/filters:format(png)/pic5585737.png",
+  "img_boite": "https://cf.geekdo-images.com/Rz-SHB3C9Xl8Uwr79jM9_w__original/img/6pUtior9uXYVkdRsixVrheuXxEg=/0x0/filters:format(png)/pic6162445.png",
   "img_jeu": "",
   "bgg_id": 316622,
   "poids": 2.26,
@@ -2043,7 +2043,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/0-D0fyKt7-_WzmuGGqN-Ag__small/img/LSXue4qRfjykYuTo_kVpFjZd4c8=/fit-in/200x150/filters:strip_icc()/pic5585737.png"
+  "img_mini": "https://cf.geekdo-images.com/Rz-SHB3C9Xl8Uwr79jM9_w__small/img/j--gdet2YUYf1-3T0ZLmmCLlRN8=/fit-in/200x150/filters:strip_icc()/pic6162445.png"
  },
  {
   "id": "greenville-1989",
@@ -2101,7 +2101,7 @@
   ],
   "resume": "Au XVe siècle, chacun dirige un atelier d'imprimerie : honorer des commandes, améliorer ses presses et gagner l'appui de mécènes.",
   "tour": "Le jeu mélange placement d'ouvriers et enchères : à chaque manche, on se dispute l'ordre dans lequel on accédera aux différentes actions. Ces actions permettent de récupérer des caractères, d'améliorer ses ateliers, de recruter des mécènes et surtout d'imprimer pour honorer des commandes. Au bout de six manches, l'imprimeur le plus riche et le plus renommé gagne.",
-  "img_boite": "https://cf.geekdo-images.com/bDUgQ1CfnrTniZytZ5UlQA__original/img/s7VbTdeob5YJVueIOWVn2gyJ90o=/0x0/filters:format(jpeg)/pic6618432.jpg",
+  "img_boite": "https://cf.geekdo-images.com/40EOLVqn-Gufn6QutfLJvQ__original/img/lXj1p6hlr2NmpphSflc-EZK_V30=/0x0/filters:format(jpeg)/pic6326239.jpg",
   "img_jeu": "",
   "bgg_id": 339958,
   "poids": 2.72,
@@ -2112,7 +2112,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/bDUgQ1CfnrTniZytZ5UlQA__small/img/M1mWVYtIfyKxWFO8Pn4KH3aS1-c=/fit-in/200x150/filters:strip_icc()/pic6618432.jpg"
+  "img_mini": "https://cf.geekdo-images.com/40EOLVqn-Gufn6QutfLJvQ__small/img/mMEa5SrRWjGIPhUIyJsaiPhx_tA=/fit-in/200x150/filters:strip_icc()/pic6326239.jpg"
  },
  {
   "id": "happy-city",
@@ -2133,7 +2133,7 @@
   ],
   "resume": "Un petit jeu de cartes où l'on construit sa ville : il faut des habitants, mais surtout des habitants heureux.",
   "tour": "À ton tour, tu touches l'argent que rapporte ta ville, puis tu peux acheter un bâtiment parmi ceux proposés au centre. Certains rapportent de l'argent, d'autres des habitants ou du bonheur. À la fin, ton score, c'est ton nombre d'habitants multiplié par ton bonheur. La partie s'arrête quand quelqu'un a 10 bâtiments.",
-  "img_boite": "https://cf.geekdo-images.com/LKCjDd_tqDPpUdCOM6i9Qg__original/img/ndgLsawgZd-9Y8933oU268V8y4Y=/0x0/filters:format(jpeg)/pic6256486.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Q9KaMyT2Tl0DjhmJKU3AyQ__original/img/9QWqQUeUFm6UhsF7zvMexS095ww=/0x0/filters:format(jpeg)/pic5665568.jpg",
   "img_jeu": "",
   "bgg_id": 319793,
   "poids": 1.26,
@@ -2144,7 +2144,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/LKCjDd_tqDPpUdCOM6i9Qg__small/img/Un5-NmBFbY3wo9IpUy-oNYoq1Qg=/fit-in/200x150/filters:strip_icc()/pic6256486.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Q9KaMyT2Tl0DjhmJKU3AyQ__small/img/m_sY-XtAe1_6o_sVKMIGekoQ9JI=/fit-in/200x150/filters:strip_icc()/pic5665568.jpg"
  },
  {
   "id": "harry-potter-bataille-a-poudlard",
@@ -2166,7 +2166,7 @@
   ],
   "resume": "Un deckbuilding coopératif dans l'univers de Harry Potter : on joue Harry, Ron, Hermione ou Neville et on repousse les méchants à travers 7 années de plus en plus dures.",
   "tour": "Ton tour commence par un événement des Forces du Mal et les effets des méchants en jeu. Ensuite tu joues tes cartes : l'influence sert à acheter de nouvelles cartes (sorts, objets, alliés), les attaques à combattre les méchants. Si les méchants prennent trop de lieux, tout le monde perd. Chaque année ouvre une nouvelle boîte avec de nouvelles cartes et règles.",
-  "img_boite": "https://cf.geekdo-images.com/ugYBvYxyWyx8_BqaFKZlGw__original/img/7ifajkbPyvyn8GUavbNOjWZbNYU=/0x0/filters:format(jpeg)/pic3518231.jpg",
+  "img_boite": "https://cf.geekdo-images.com/2ikj5dyFxd4_bCP9emz4Bg__original/img/b0oLGr0zO-J9AkZlrnTjOZ-kBLg=/0x0/filters:format(jpeg)/pic5714257.jpg",
   "img_jeu": "",
   "bgg_id": 199042,
   "poids": 2.08,
@@ -2178,7 +2178,7 @@
    "licence",
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/ugYBvYxyWyx8_BqaFKZlGw__small/img/dMUeyEvlaSp_x0EoQBuCHfwFCtM=/fit-in/200x150/filters:strip_icc()/pic3518231.jpg"
+  "img_mini": "https://cf.geekdo-images.com/2ikj5dyFxd4_bCP9emz4Bg__small/img/U6Q48yBmPX1qbnafhcOusJLvWCA=/fit-in/200x150/filters:strip_icc()/pic5714257.jpg"
  },
  {
   "id": "hidden-leaders",
@@ -2200,7 +2200,7 @@
   ],
   "resume": "Chacun incarne en secret un des six héritiers de l'Empereur, allié à deux des quatre factions de l'île d'Oshra, et pousse le conflit dans le sens qui l'arrange, sans se dévoiler.",
   "tour": "À ton tour, tu joues une carte Héros dans ton équipe (parfois face cachée) ou tu défausses. La plupart des héros font avancer ou reculer les deux jetons de puissance (Tribus des Collines et Armée Impériale), d'autres ont des effets spéciaux. À la fin, la position des deux jetons désigne la faction gagnante parmi les quatre. Les leaders alliés à cette faction sont prétendants, et celui qui a le plus de héros de cette faction l'emporte.",
-  "img_boite": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__original/img/SP1CFuPlOKKOVtz66o1nKQwBS3o=/0x0/filters:format(jpeg)/pic5845169.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Z87o4J-gafdIJGB-149TtQ__original/img/SSnHnK8clR9dWapnwESfD0J3O38=/0x0/filters:format(jpeg)/pic6981825.jpg",
   "img_jeu": "",
   "bgg_id": 320718,
   "poids": 1.84,
@@ -2211,7 +2211,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__small/img/3AcQZQ_MB1dJiQlQzcJMjDK637M=/fit-in/200x150/filters:strip_icc()/pic5845169.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Z87o4J-gafdIJGB-149TtQ__small/img/z_bB9CeBIZcpbE5Vtp8ivuEVurY=/fit-in/200x150/filters:strip_icc()/pic6981825.jpg"
  },
  {
   "id": "hit",
@@ -2266,7 +2266,7 @@
   ],
   "resume": "La version augmentée de Hit ! : mêmes règles, plus des cartes spéciales pour encore plus de crasses.",
   "tour": "Comme dans Hit ! : à ton tour, tu mets à l'abri les cartes encore devant toi, puis tu révèles des cartes une par une en volant chez les autres celles de même valeur. Une valeur déjà présente devant toi et tu perds ce que tu viens de révéler. Les nouvelles cartes spéciales ajoutent des effets et des dilemmes.",
-  "img_boite": "https://cf.geekdo-images.com/mCtomH-aFmtEvL0aVJ-7pQ__original/img/ccmax3aCqcMZiw98oZAX1EvGAxI=/0x0/filters:format(png)/pic8772408.png",
+  "img_boite": "https://cf.geekdo-images.com/n8ML8ws4CumX5oXYBwukhA__original/img/ffoxBtwgR2Fy3v9IFoLqBsNNyt4=/0x0/filters:format(png)/pic8303506.png",
   "img_jeu": "",
   "bgg_id": 435979,
   "poids": 1.1,
@@ -2277,7 +2277,7 @@
    "western",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/mCtomH-aFmtEvL0aVJ-7pQ__small/img/Hk51nQWkmPDsA5zx2_vVdVQIxKA=/fit-in/200x150/filters:strip_icc()/pic8772408.png"
+  "img_mini": "https://cf.geekdo-images.com/n8ML8ws4CumX5oXYBwukhA__small/img/nzXy6GJbd1_2UnzVyl2jaoXLSCc=/fit-in/200x150/filters:strip_icc()/pic8303506.png"
  },
  {
   "id": "hula-hoo",
@@ -2298,7 +2298,7 @@
   ],
   "resume": "Un petit jeu de défausse un peu vache, signé Jacques Zeimet : chaque animal doit garder son cerceau en l'air.",
   "tour": "Chacun a 5 cartes en main et 5 cartes face visible devant lui. À ton tour, tu joues une carte de ta main ou de devant toi en respectant la condition posée par la carte précédente ; ta carte impose à son tour une condition au joueur suivant. Si tu ne peux pas, ton cerceau tombe et tu es éliminé de la manche, sauf avec un Joker. On gagne en se débarrassant de toutes ses cartes ou en restant le dernier en jeu.",
-  "img_boite": "https://cf.geekdo-images.com/M8nFMWiTY-8YEddJ3hFYzQ__original/img/YcuDkSJXzdeiE7IqmQ4UAuFQrVg=/0x0/filters:format(jpeg)/pic7524685.jpg",
+  "img_boite": "https://cf.geekdo-images.com/ht3iT6HwOIzX2BN1vea8zg__original/img/AFbcOVzKcvAWwytMzsfsj7FYHBw=/0x0/filters:format(jpeg)/pic7813475.jpg",
   "img_jeu": "",
   "bgg_id": 328859,
   "poids": 1.14,
@@ -2309,7 +2309,7 @@
    "nature",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/M8nFMWiTY-8YEddJ3hFYzQ__small/img/x5JCZHfExQ_1DeEeQjFpCvpRHuw=/fit-in/200x150/filters:strip_icc()/pic7524685.jpg"
+  "img_mini": "https://cf.geekdo-images.com/ht3iT6HwOIzX2BN1vea8zg__small/img/VBzlsLTtt2DvhCdErXev60ECVbg=/fit-in/200x150/filters:strip_icc()/pic7813475.jpg"
  },
  {
   "id": "humanity",
@@ -2396,7 +2396,7 @@
   ],
   "resume": "Chaque chef de clan agrandit son royaume écossais tuile après tuile. Le sel du jeu : c'est toi qui fixes le prix des tuiles que les autres peuvent t'acheter.",
   "tour": "Chaque manche, tu pioches 3 tuiles, tu en défausses une en secret et tu fixes un prix pour les deux autres. Ensuite, chacun peut acheter une tuile chez un adversaire ; celles qui restent, tu les gardes en payant ton propre prix. Puis on pose ses tuiles dans son royaume. Quatre objectifs tirés au hasard, actifs à des manches différentes, changent la façon de marquer à chaque partie.",
-  "img_boite": "https://cf.geekdo-images.com/GCxsnITFBO1pNXiBYkq_qA__original/img/8uoTbz4B_M1GbT4N3vGN-bhZF2Q=/0x0/filters:format(jpeg)/pic2524838.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Vjgq4ZG-veDJfk-IFoG76Q__original/img/Qr_TDe360xkrWTioZeCDWouNlb0=/0x0/filters:format(jpeg)/pic3029989.jpg",
   "img_jeu": "",
   "bgg_id": 176494,
   "poids": 2.26,
@@ -2407,7 +2407,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/GCxsnITFBO1pNXiBYkq_qA__small/img/0BJUretj0lJj09f2JjDGrQzmakI=/fit-in/200x150/filters:strip_icc()/pic2524838.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Vjgq4ZG-veDJfk-IFoG76Q__small/img/WyXFigIcGid60_d7RIg28Hcd-tg=/fit-in/200x150/filters:strip_icc()/pic3029989.jpg"
  },
  {
   "id": "it-s-a-wonderful-world",
@@ -2438,7 +2438,7 @@
   ],
   "resume": "Chacun bâtit son empire dans un monde rétro-futuriste, à coups de cartes qui produisent de plus en plus. Un jeu de draft et de construction de moteur fluide, où tout le monde joue en même temps.",
   "tour": "Chaque manche, on drafte : on garde une carte et on passe le reste, jusqu'à en avoir 7. Chaque carte est ensuite soit mise en construction dans ton empire, soit recyclée pour la ressource qu'elle donne. Viennent alors cinq phases de production (matériaux, énergie, science, or, exploration) : tout le monde produit en même temps et place ses cubes pour terminer ses constructions, qui produisent à leur tour. Quatre manches, et les combos de ton empire font les points.",
-  "img_boite": "https://cf.geekdo-images.com/od4vDTdXGPSVc-kjLqM11w__original/img/sN8TnSkFGCzNM01b_drFxwYnqlM=/0x0/filters:format(jpeg)/pic4651175.jpg",
+  "img_boite": "https://cf.geekdo-images.com/4izbPoJhr4oH4QWQw7IgiA__original/img/4IruvqUl0bqTmB_SvqIN7K11blk=/0x0/filters:format(jpeg)/pic5692138.jpg",
   "img_jeu": "",
   "bgg_id": 271324,
   "poids": 2.32,
@@ -2450,7 +2450,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/od4vDTdXGPSVc-kjLqM11w__small/img/T2ukKoCUNv2LMxg5GOlOb8WTzNI=/fit-in/200x150/filters:strip_icc()/pic4651175.jpg"
+  "img_mini": "https://cf.geekdo-images.com/4izbPoJhr4oH4QWQw7IgiA__small/img/AKaGYqKPJFTac_zQP7OArITlnqY=/fit-in/200x150/filters:strip_icc()/pic5692138.jpg"
  },
  {
   "id": "jaipur",
@@ -2471,7 +2471,7 @@
   ],
   "resume": "Duel de marchands à Jaipur : on achète et on vend épices, soieries et pierres précieuses pour devenir le marchand attitré du Maharaja.",
   "tour": "À ton tour, soit tu prends des cartes (une marchandise au marché, tous les chameaux, ou un échange de plusieurs cartes), soit tu vends des cartes d'un même type contre des jetons dont la valeur baisse au fil des ventes. Vendre 3, 4 ou 5 cartes d'un coup rapporte un bonus. La manche s'arrête quand trois piles de jetons sont vides ; il faut gagner deux manches.",
-  "img_boite": "https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__original/img/zUnAdsgt4dCxvtoRDc_9DHbic0M=/0x0/filters:format(jpeg)/pic5100947.jpg",
+  "img_boite": "https://cf.geekdo-images.com/8QDzYumQyj8LR3RxYlh7xA__original/img/_J34Za14JQwJkXVPV6nKcETiWYc=/0x0/filters:format(png)/pic5633955.png",
   "img_jeu": "",
   "bgg_id": 54043,
   "poids": 1.46,
@@ -2482,7 +2482,7 @@
   "univers": [
    "asie"
   ],
-  "img_mini": "https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__small/img/82vhODfpxIT03BzW4NkisJ5Unzs=/fit-in/200x150/filters:strip_icc()/pic5100947.jpg"
+  "img_mini": "https://cf.geekdo-images.com/8QDzYumQyj8LR3RxYlh7xA__small/img/hAzkq55gdAzOQbHQx7qS5lTdfZM=/fit-in/200x150/filters:strip_icc()/pic5633955.png"
  },
  {
   "id": "jamaica",
@@ -2503,7 +2503,7 @@
   ],
   "resume": "Une course de pirates autour de la Jamaïque, avec de l'or à piller, de la poudre et des combats en route.",
   "tour": "Le capitaine du tour lance deux dés et choisit lequel sert le matin et lequel le soir. Chacun choisit en secret une carte de sa main qui indique, pour chaque moment, une action (avancer, reculer, charger de l'or, de la nourriture ou de la poudre) multipliée par la valeur du dé. On révèle et on joue. Il faut payer les escales, et quand deux bateaux se croisent, on se bat à la poudre et au dé. Quand quelqu'un boucle le tour de l'île, on compte l'or et la position.",
-  "img_boite": "https://cf.geekdo-images.com/jZRfv3isrBG5waCzEx60Cw__original/img/aLqKSqw-RWyR4wyfFUywWMQXUTc=/0x0/filters:format(png)/pic6434838.png",
+  "img_boite": "https://cf.geekdo-images.com/6POucNIb7r5-uEoTm6Jd-Q__original/img/rN1Z1mT-7KQ3PfdvQPuI4F3LRK4=/0x0/filters:format(png)/pic6380922.png",
   "img_jeu": "",
   "bgg_id": 28023,
   "poids": 1.66,
@@ -2515,7 +2515,7 @@
   "univers": [
    "pirates"
   ],
-  "img_mini": "https://cf.geekdo-images.com/jZRfv3isrBG5waCzEx60Cw__small/img/6q5nirF5yn1d0qtjm2UEI5HV874=/fit-in/200x150/filters:strip_icc()/pic6434838.png"
+  "img_mini": "https://cf.geekdo-images.com/6POucNIb7r5-uEoTm6Jd-Q__small/img/nfNdCgNSo7JY4Ormfi9qDPJPv9M=/fit-in/200x150/filters:strip_icc()/pic6380922.png"
  },
  {
   "id": "k3",
@@ -2573,7 +2573,7 @@
   ],
   "resume": "Chacun développe sa cité de la Grèce antique : économie, culture, armée et politique, en neuf manches.",
   "tour": "Chaque manche, tu lances tes dés et tu les places sur des actions différentes (philosophie, législation, culture, commerce, armée, politique, développement). Chaque action demande une valeur minimale de dé, sinon il faut compenser avec des citoyens. Tu fais ainsi progresser ta cité sur ses pistes, tu joues des cartes Politique et tu remplis des objectifs.",
-  "img_boite": "https://cf.geekdo-images.com/Bo-JkTTZmznNwVPg9AMb5w__original/img/WDG19Q0xjPkotJH0fKsazlKZXSs=/0x0/filters:format(jpeg)/pic6078973.jpg",
+  "img_boite": "https://cf.geekdo-images.com/SnBMNBw9NnpbN3H313zE2g__original/img/4zAi2Ykyzn7KoBSdXXLJe60_WfI=/0x0/filters:format(png)/pic6024564.png",
   "img_jeu": "",
   "bgg_id": 299684,
   "poids": 2.74,
@@ -2584,7 +2584,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/Bo-JkTTZmznNwVPg9AMb5w__small/img/2v5fHaKMLng-tFw7cMl0WugkPJE=/fit-in/200x150/filters:strip_icc()/pic6078973.jpg"
+  "img_mini": "https://cf.geekdo-images.com/SnBMNBw9NnpbN3H313zE2g__small/img/Yv_YPkur93GKS4-Ww0bWrdEkUNM=/fit-in/200x150/filters:strip_icc()/pic6024564.png"
  },
  {
   "id": "king-of-tokyo-dark-edition",
@@ -2740,7 +2740,7 @@
   ],
   "resume": "Aubergistes sans scrupules dans la campagne du XIXe siècle : on détrousse les voyageurs… et il faut ensuite cacher les corps.",
   "tour": "À ton tour, tu fais deux actions parmi : soudoyer un voyageur pour en faire un complice, construire une annexe, tuer un client, enterrer un cadavre ou blanchir l'argent. La plupart des actions demandent de défausser des complices de ta main. Et gare à la police qui passe : un cadavre mal caché coûte cher.",
-  "img_boite": "https://cf.geekdo-images.com/GTUmt2ViVzJOT4ZKXbq2Zg__original/img/8dJoI4olAHxnPu7n4PiXTmyGJ20=/0x0/filters:format(jpeg)/pic2618699.jpg",
+  "img_boite": "https://cf.geekdo-images.com/IljVPfGCAplqm5i7JiUE5Q__original/img/Oak-27SjBLCy60ULKwEZwstYauc=/0x0/filters:format(jpeg)/pic2596007.jpg",
   "img_jeu": "",
   "bgg_id": 180593,
   "poids": 2.33,
@@ -2751,7 +2751,7 @@
    "humour",
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/GTUmt2ViVzJOT4ZKXbq2Zg__small/img/h-GMHsoeG4S6wRVjzlMGmP0UmQE=/fit-in/200x150/filters:strip_icc()/pic2618699.jpg"
+  "img_mini": "https://cf.geekdo-images.com/IljVPfGCAplqm5i7JiUE5Q__small/img/O-VeLp6WSfcFQPlShL-vRFBgiYo=/fit-in/200x150/filters:strip_icc()/pic2596007.jpg"
  },
  {
   "id": "l-insondable",
@@ -2774,7 +2774,7 @@
   ],
   "resume": "1913, un paquebot traverse l'Atlantique et des créatures des profondeurs l'attaquent. Les passagers doivent atteindre le port… mais des hybrides se cachent parmi eux.",
   "tour": "À ton tour, tu fais deux actions (bouger, combattre, réparer, fouiller), puis vient une crise : tout le monde y contribue en secret avec des cartes de compétences, et les mauvaises cartes glissées par les traîtres la font échouer. Les humains doivent mener le navire à bon port ; les hybrides, et peut-être un cultiste, veulent le couler sans se faire démasquer. On peut voter pour enfermer un suspect au cachot.",
-  "img_boite": "https://cf.geekdo-images.com/_kZDRdv3tONk9vTcA_OwSA__original/img/oEyl7gbuPch1ZM8H8e47XEOb_rs=/0x0/filters:format(png)/pic8317346.png",
+  "img_boite": "https://cf.geekdo-images.com/Xa6JUmucnsgZwRA-vk3viQ__original/img/ogba4uuhPO4yZDsmqh4j88biJbA=/0x0/filters:format(jpeg)/pic6230249.jpg",
   "img_jeu": "",
   "bgg_id": 340466,
   "poids": 3.12,
@@ -2786,7 +2786,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/_kZDRdv3tONk9vTcA_OwSA__small/img/_8WyQKScotYGRBbKT1ypXnH2YiA=/fit-in/200x150/filters:strip_icc()/pic8317346.png"
+  "img_mini": "https://cf.geekdo-images.com/Xa6JUmucnsgZwRA-vk3viQ__small/img/fq6nrTjwZqkWIddLBYhgqHovjnA=/fit-in/200x150/filters:strip_icc()/pic6230249.jpg"
  },
  {
   "id": "la-baie-des-marchands",
@@ -2807,7 +2807,7 @@
   ],
   "resume": "Chacun tient une boutique très différente sur le marché le plus célèbre des Cinq Royaumes. Un jeu de gestion très asymétrique, gros et riche.",
   "tour": "Chaque journée, des aventuriers arrivent par bateau au port. Chacun utilise ensuite son temps pour agir dans sa boutique : produire des marchandises, améliorer son efficacité, recruter des habitants. Chaque marchand a ses propres règles de production. Les clients achètent ensuite selon ce qui leur est proposé, et le plus riche à la fin devient Roi des marchands.",
-  "img_boite": "https://cf.geekdo-images.com/-JD8JLncWYMes9Q6YIgorg__original/img/HkR7hlj4qqYD1oUvKXeyCLKjsKE=/0x0/filters:format(jpeg)/pic6136538.jpg",
+  "img_boite": "https://cf.geekdo-images.com/VIMChbjeZ_BXuUzxlBsPTA__original/img/HTcDaMlnJAtj31fgS2tpZaAgVEE=/0x0/filters:format(jpeg)/pic6614334.jpg",
   "img_jeu": "",
   "bgg_id": 277700,
   "poids": 2.76,
@@ -2818,7 +2818,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/-JD8JLncWYMes9Q6YIgorg__small/img/Ce6a64m5DxVae_ZXnAsrgdEnqBQ=/fit-in/200x150/filters:strip_icc()/pic6136538.jpg"
+  "img_mini": "https://cf.geekdo-images.com/VIMChbjeZ_BXuUzxlBsPTA__small/img/gpw8hivdRESynbIa5d-4Ek7vMrQ=/fit-in/200x150/filters:strip_icc()/pic6614334.jpg"
  },
  {
   "id": "las-vegas",
@@ -2840,7 +2840,7 @@
   ],
   "resume": "Six casinos, des billets en jeu et une poignée de dés : un jeu de majorités très simple et plein de rebondissements.",
   "tour": "À ton tour, tu lances tous tes dés restants et tu dois placer tous ceux d'une même valeur sur le casino portant ce numéro. Quand tout le monde a joué tous ses dés, chaque casino paie dans l'ordre ceux qui y ont le plus de dés. Piège : en cas d'égalité, les joueurs à égalité ne touchent rien.",
-  "img_boite": "https://cf.geekdo-images.com/aQJ0HRKx2mobP0g3FCeR_Q__original/img/0lvxwLBBElto13XPMisB0ZCTSkA=/0x0/filters:format(jpeg)/pic1261796.jpg",
+  "img_boite": "https://cf.geekdo-images.com/H7MQsY-rI_iW0mlA0K1v_w__original/img/JnA0RkYg_iy1qdX5pNbB5GhPlYI=/0x0/filters:format(jpeg)/pic8563119.jpg",
   "img_jeu": "",
   "bgg_id": 117959,
   "poids": 1.17,
@@ -2849,7 +2849,7 @@
    "majorite"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/aQJ0HRKx2mobP0g3FCeR_Q__small/img/7g-l6beAu5RtsAykBhoO7kMWexc=/fit-in/200x150/filters:strip_icc()/pic1261796.jpg"
+  "img_mini": "https://cf.geekdo-images.com/H7MQsY-rI_iW0mlA0K1v_w__small/img/Z9K33JSI8M7DrNthx_ttxE0MHh4=/fit-in/200x150/filters:strip_icc()/pic8563119.jpg"
  },
  {
   "id": "le-dilemme-du-roi",
@@ -2872,7 +2872,7 @@
   ],
   "resume": "Un jeu legacy où chacun dirige une maison noble du conseil royal : on vote les décisions du royaume au fil d'une longue campagne, et l'histoire se souvient de tout.",
   "tour": "Chaque partie, le roi soumet des dilemmes au conseil. On débat, puis chacun vote pour ou contre en misant du pouvoir. La décision fait bouger les jauges du royaume (richesse, moral, influence…) et débloque cartes, autocollants et événements qui modifient le jeu pour la suite. Chaque maison poursuit aussi ses objectifs secrets.",
-  "img_boite": "https://cf.geekdo-images.com/FJlTdSMkK5hMNtCympJFmg__original/img/pr_jKPa74JjBBm30Mo9Uj9Jq1-w=/0x0/filters:format(jpeg)/pic5429837.jpg",
+  "img_boite": "https://cf.geekdo-images.com/6DQ4jwKVKVjMrdX-Vdsl2A__original/img/wz3TPwyz6bmA_pBdAQRI-40zwiA=/0x0/filters:format(jpeg)/pic5616455.jpg",
   "img_jeu": "",
   "bgg_id": 245655,
   "poids": 2.26,
@@ -2884,7 +2884,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/FJlTdSMkK5hMNtCympJFmg__small/img/WqPUfQOfiIe5FnBXz-EAavw5jCs=/fit-in/200x150/filters:strip_icc()/pic5429837.jpg"
+  "img_mini": "https://cf.geekdo-images.com/6DQ4jwKVKVjMrdX-Vdsl2A__small/img/L2xtcKoQlyttlcHHyJ7X01tbodw=/fit-in/200x150/filters:strip_icc()/pic5616455.jpg"
  },
  {
   "id": "le-roi-des-12",
@@ -2906,7 +2906,7 @@
   ],
   "resume": "Les prétendants au trône des Douze Royaumes s'affrontent avec un dé à 12 faces et une poignée de personnages aux pouvoirs variés.",
   "tour": "Chacun lance son dé à 12 faces. Puis tout le monde choisit en secret une carte personnage et on les révèle en même temps : les effets modifient son propre dé ou celui des autres, et les cartes identiques s'annulent. Les meilleurs totaux marquent des points, le meilleur score gagne la manche, et le premier à deux manches gagnées devient Roi des 12.",
-  "img_boite": "https://cf.geekdo-images.com/scEKDr-EcEK5a70OydyDKg__original/img/9C0W-es1uo1xybjru9N1bUlxjVw=/0x0/filters:format(jpeg)/pic5399079.jpg",
+  "img_boite": "https://cf.geekdo-images.com/3k5uoWHM_OhZScHmEgfMug__original/img/iUIBw0i2PG_SS6-BkKH_PZoMXEY=/0x0/filters:format(png)/pic6114865.png",
   "img_jeu": "",
   "bgg_id": 302917,
   "poids": 1.4,
@@ -2917,7 +2917,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/scEKDr-EcEK5a70OydyDKg__small/img/YXX83vnJqw1j6jSjEDXV5gqw2xA=/fit-in/200x150/filters:strip_icc()/pic5399079.jpg"
+  "img_mini": "https://cf.geekdo-images.com/3k5uoWHM_OhZScHmEgfMug__small/img/Fw91y46pw_Je9LsHZ4602jy2HO8=/fit-in/200x150/filters:strip_icc()/pic6114865.png"
  },
  {
   "id": "le-trone-de-fer-b-twix",
@@ -2939,7 +2939,7 @@
   ],
   "resume": "Intrigues politiques à Port-Réal : chacun mène une grande maison du Trône de Fer et veut le petit conseil le plus puissant.",
   "tour": "Chaque joueur a deux petits conseils, un de chaque côté, partagés avec ses voisins. On joue des cartes Influence pour attirer des alliés dans ces conseils, ce qui aide aussi le voisin qui partage le conseil. On gagne aussi des jetons Pouvoir, dont la valeur (1 à 3) reste cachée jusqu'à la fin. À chaque saison, des événements et des trahisons rebattent les cartes. À la fin, on additionne la puissance de ses deux conseils.",
-  "img_boite": "https://cf.geekdo-images.com/QhHDH3bgRGW9KU5QhW8UwA__original/img/ukmXGYTZgJhkoNGQBIH4ymtJ2BA=/0x0/filters:format(jpeg)/pic6702286.jpg",
+  "img_boite": "https://cf.geekdo-images.com/7i--dhwy3thEn56kaZtj7Q__original/img/eVGyhzBf8_5rpajT5KnlGk2AJTQ=/0x0/filters:format(jpeg)/pic7012906.jpg",
   "img_jeu": "",
   "bgg_id": 346199,
   "poids": 2.15,
@@ -2951,7 +2951,7 @@
    "licence",
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/QhHDH3bgRGW9KU5QhW8UwA__small/img/EdNFo_FyWjenNnDbs5A06RIQ2Mw=/fit-in/200x150/filters:strip_icc()/pic6702286.jpg"
+  "img_mini": "https://cf.geekdo-images.com/7i--dhwy3thEn56kaZtj7Q__small/img/2rDoG0bxGLU7tE6ah0dAX8PwBRg=/fit-in/200x150/filters:strip_icc()/pic7012906.jpg"
  },
  {
   "id": "les-chateaux-de-bourgogne",
@@ -3011,7 +3011,7 @@
   ],
   "resume": "Le grand classique des soirées : un village, des loups-garous cachés parmi les habitants, et des débats enflammés. Ce Best Of réunit les rôles préférés de la gamme.",
   "tour": "Un meneur distribue les rôles en secret. La nuit, tout le monde ferme les yeux et seuls certains personnages se réveillent à son appel : les loups choisissent une victime, la voyante espionne un joueur, la sorcière peut sauver ou tuer… Le jour, le village découvre la victime, débat et vote pour éliminer un suspect. Les villageois gagnent s'ils éliminent tous les loups, les loups s'ils dévorent le village.",
-  "img_boite": "https://cf.geekdo-images.com/rZ0tOafAt1oue_7NKqELsg__original/img/Mxx1Abak0zV1FhoDr5HOnMirFAM=/0x0/filters:format(jpeg)/pic7203269.jpg",
+  "img_boite": "https://cf.geekdo-images.com/822JRdNeqUflh7T1Eu2lIQ__original/img/isbaFL_oB9jmpUcu33TXkqqTgmE=/0x0/filters:format(jpeg)/pic6564360.jpg",
   "img_jeu": "",
   "bgg_id": 25821,
   "poids": 1.31,
@@ -3023,7 +3023,7 @@
    "medieval",
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/rZ0tOafAt1oue_7NKqELsg__small/img/jqycRUhCBZjq1E87oQVIFb1_j0A=/fit-in/200x150/filters:strip_icc()/pic7203269.jpg"
+  "img_mini": "https://cf.geekdo-images.com/822JRdNeqUflh7T1Eu2lIQ__small/img/XqHAfC2iEkp3leFyAJ4LGtROqs0=/fit-in/200x150/filters:strip_icc()/pic6564360.jpg"
  },
  {
   "id": "les-petites-bourgades",
@@ -3045,7 +3045,7 @@
   ],
   "resume": "Les animaux de la forêt fondent leur petit village : il faut caser les ressources au bon endroit pour bâtir la plus belle bourgade sur une grille de 4 sur 4.",
   "tour": "À tour de rôle, un joueur annonce une ressource (bois, brique, verre, blé ou pierre) et tout le monde doit la placer sur une case de sa grille. Quand des ressources forment le motif d'un bâtiment, on peut les retirer pour construire ce bâtiment sur l'une de ces cases. La partie s'arrête quand personne ne peut plus rien placer ; les cases vides font perdre des points.",
-  "img_boite": "https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__original/img/-GDAsvmQ3wkuHaZ8h9G5Gk_nvVA=/0x0/filters:format(jpeg)/pic4460401.jpg",
+  "img_boite": "https://cf.geekdo-images.com/N6Zh5MB2DYo_Ipf2ZtKAFQ__original/img/tM8cTOgjmdYb6dz4zIeNX0IwqUI=/0x0/filters:format(jpeg)/pic5212774.jpg",
   "img_jeu": "",
   "bgg_id": 265736,
   "poids": 2.06,
@@ -3055,7 +3055,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__small/img/AI-Ro3wLJtpyZLmCMNywOlpz0S8=/fit-in/200x150/filters:strip_icc()/pic4460401.jpg"
+  "img_mini": "https://cf.geekdo-images.com/N6Zh5MB2DYo_Ipf2ZtKAFQ__small/img/IUPaLf7jwQ4V0KcAeS2KRSytsck=/fit-in/200x150/filters:strip_icc()/pic5212774.jpg"
  },
  {
   "id": "les-ruines-perdues-de-narak",
@@ -3080,7 +3080,7 @@
   ],
   "resume": "Une expédition sur une île inexplorée à la recherche d'une civilisation disparue : on combine deckbuilding et placement d'ouvriers pour explorer, combattre des gardiens et faire des découvertes.",
   "tour": "À ton tour, tu fais une seule action, puis c'est au suivant : jouer une carte pour son effet, envoyer un archéologue sur un site (en payant le transport indiqué par tes cartes) pour gagner des ressources ou découvrir un nouveau lieu, combattre un gardien, ou faire de la recherche pour avancer sur la piste. Ton paquet s'enrichit des objets et artefacts achetés. Cinq manches.",
-  "img_boite": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__original/img/CXqwimJPonWy1oyXEMgPN_ZVmUI=/0x0/filters:format(jpeg)/pic5674958.jpg",
+  "img_boite": "https://cf.geekdo-images.com/RiyIlOey2KYj4Flwl1nOPg__original/img/IU0Aws6_XM22XdEBJJZMLzX8OuM=/0x0/filters:format(jpeg)/pic5531793.jpg",
   "img_jeu": "",
   "bgg_id": 312484,
   "poids": 2.94,
@@ -3091,7 +3091,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__small/img/J8SVmGOJXZGxNjkT3xYNQU7Haxg=/fit-in/200x150/filters:strip_icc()/pic5674958.jpg"
+  "img_mini": "https://cf.geekdo-images.com/RiyIlOey2KYj4Flwl1nOPg__small/img/I4LpDfOcfDeF5sT2f9-UpI-k9SM=/fit-in/200x150/filters:strip_icc()/pic5531793.jpg"
  },
  {
   "id": "ligretto",
@@ -3113,7 +3113,7 @@
   ],
   "resume": "Un jeu de cartes de rapidité pure, sans tour de jeu : tout le monde pose en même temps.",
   "tour": "Chacun a son paquet et une pile Ligretto de 10 cartes. Tout le monde pose en même temps ses cartes au centre, sur des séries d'une même couleur, dans l'ordre de 1 à 10. Dès qu'un joueur vide sa pile Ligretto, il crie « Ligretto stop ! » : chaque carte posée au centre rapporte 1 point, chaque carte restante dans la pile en coûte 2.",
-  "img_boite": "https://cf.geekdo-images.com/BQ6UyXXeivndO4F9Hu8CHw__original/img/vHmnrTRfyetzHO1iLIfRtF4Jv6I=/0x0/filters:format(jpeg)/pic1306961.jpg",
+  "img_boite": "https://cf.geekdo-images.com/p7L9X7XiRcTYrgzdyjv0Lw__original/img/4-zQXpzJyl7YRSWIQCaLoY9VZYk=/0x0/filters:format(jpeg)/pic129423.jpg",
   "img_jeu": "",
   "bgg_id": 943,
   "poids": 1.17,
@@ -3123,7 +3123,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/BQ6UyXXeivndO4F9Hu8CHw__small/img/2dXMh9HI7oiLw7ZGeLcrwfXLtjI=/fit-in/200x150/filters:strip_icc()/pic1306961.jpg"
+  "img_mini": "https://cf.geekdo-images.com/p7L9X7XiRcTYrgzdyjv0Lw__small/img/ID-AS3V7CM0D-vxqF3I0WNFRN7k=/fit-in/200x150/filters:strip_icc()/pic129423.jpg"
  },
  {
   "id": "little-town",
@@ -3179,7 +3179,7 @@
   ],
   "resume": "Chacun construit son paysage andin en relief pour y élever des lamas.",
   "tour": "À ton tour, tu prends une tuile et tu la poses dans ton paysage, à plat ou par-dessus d'autres tuiles. Selon l'endroit, tu fais apparaître des lamas, des ressources ou des récompenses, et des objectifs communs rapportent des points.",
-  "img_boite": "https://cf.geekdo-images.com/SZS3cUukT7DFA04aNMjD5A__original/img/916JpcDbN66156QkN2AcBNZnOY4=/0x0/filters:format(jpeg)/pic6036704.jpg",
+  "img_boite": "https://cf.geekdo-images.com/3cX0xVtox_uca789MJXlrQ__original/img/35keBjpoKMl0RDlgrCwISUU0mc0=/0x0/filters:format(jpeg)/pic6270476.jpg",
   "img_jeu": "",
   "bgg_id": 330038,
   "poids": 2.01,
@@ -3189,7 +3189,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/SZS3cUukT7DFA04aNMjD5A__small/img/2nYAiUDGDP8x_2kXhBYUaMsQ7ZI=/fit-in/200x150/filters:strip_icc()/pic6036704.jpg"
+  "img_mini": "https://cf.geekdo-images.com/3cX0xVtox_uca789MJXlrQ__small/img/9Qr7Xr__pxJ5w-sfNJtZFFkk2i4=/fit-in/200x150/filters:strip_icc()/pic6270476.jpg"
  },
  {
   "id": "loading",
@@ -3240,7 +3240,7 @@
   ],
   "resume": "Un jeu d'équipe où il faut se mettre dans la tête du médium : où place-t-il « une pizza ananas » entre « bon » et « mauvais » ?",
   "tour": "Une équipe joue à la fois. Le médium voit en secret où se cache la cible sur la roue, puis tire une carte avec deux extrêmes (chaud/froid, sous-coté/surcoté…) et donne un indice qui doit tomber au bon endroit entre les deux. Son équipe discute et tourne l'aiguille, puis l'autre équipe parie si la cible est plus à gauche ou plus à droite. Plus on est près, plus on marque.",
-  "img_boite": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__original/img/bP1gM8RC-o5iz20_WazBaBNDHnU=/0x0/filters:format(png)/pic4552862.png",
+  "img_boite": "https://cf.geekdo-images.com/VODm0rPUZgk4Ify1rtu2RA__original/img/vG_uPgTABNc5OAavQsFWBV0D2DI=/0x0/filters:format(jpeg)/pic5932806.jpg",
   "img_jeu": "",
   "bgg_id": 262543,
   "poids": 1.1,
@@ -3248,7 +3248,7 @@
    "mots"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__small/img/bxLuHVLF-Y06jWRSKA-tuQ3YYcE=/fit-in/200x150/filters:strip_icc()/pic4552862.png"
+  "img_mini": "https://cf.geekdo-images.com/VODm0rPUZgk4Ify1rtu2RA__small/img/hUKJsvyv2Yun-GtcWHIz9sEAajo=/fit-in/200x150/filters:strip_icc()/pic5932806.jpg"
  },
  {
   "id": "lost-cities-le-duel",
@@ -3269,7 +3269,7 @@
   ],
   "resume": "Le classique de Reiner Knizia : deux explorateurs lancent des expéditions vers des cités perdues, mais une expédition mal préparée fait perdre des points.",
   "tour": "À ton tour, tu poses une carte (devant toi dans l'expédition de sa couleur, en ordre croissant, ou sur la défausse de cette couleur), puis tu pioches dans la pioche ou sur une défausse. Lancer une expédition coûte 20 points : il faut assez de cartes pour la rentabiliser. Les cartes Pari, posées avant les chiffres, multiplient le résultat, en bien comme en mal. Trois manches.",
-  "img_boite": "https://cf.geekdo-images.com/AL5D-dXabY-Lk3PqIFk_0g__original/img/PdGBQ7xc0GA9ndKnnInx_sQwvl4=/0x0/filters:format(jpeg)/pic4597095.jpg",
+  "img_boite": "https://cf.geekdo-images.com/pV8_xI6Xf44sq-v5OW06aQ__original/img/cFNuDbZCDPDtrzGucq0mr7AxQSs=/0x0/filters:format(jpeg)/pic669703.jpg",
   "img_jeu": "",
   "bgg_id": 50,
   "poids": 1.47,
@@ -3278,7 +3278,7 @@
    "gestion_main"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/AL5D-dXabY-Lk3PqIFk_0g__small/img/Q-76aN92M3OveMp26t7b0i7V-i4=/fit-in/200x150/filters:strip_icc()/pic4597095.jpg"
+  "img_mini": "https://cf.geekdo-images.com/pV8_xI6Xf44sq-v5OW06aQ__small/img/5O7_gy0s5nhh1CptXsP5jC-gcaU=/fit-in/200x150/filters:strip_icc()/pic669703.jpg"
  },
  {
   "id": "loups-garous-pour-une-nuit",
@@ -3301,7 +3301,7 @@
   ],
   "resume": "Les Loups-Garous en une seule nuit et dix minutes, sans meneur et sans élimination.",
   "tour": "Chacun reçoit un rôle secret et trois cartes restent au centre. Pendant une seule nuit, guidée par l'appli, les rôles se réveillent un par un : les loups se reconnaissent, la voyante regarde une carte, le voleur échange son rôle, la noiseuse échange ceux des autres… Au matin, personne n'est sûr de son rôle. Quelques minutes de débat, puis vote simultané : si un loup est éliminé, le village gagne.",
-  "img_boite": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__original/img/eOxUlbCuix0lOjuyBYpjtIXVihc=/0x0/filters:format(png)/pic8783294.png",
+  "img_boite": "https://cf.geekdo-images.com/BdLW8yO5Nnlzb0V7lJ2oXw__original/img/lmfuDZNSlawJxcR3Ge7HPiyTYi0=/0x0/filters:format(jpeg)/pic3443013.jpg",
   "img_jeu": "",
   "bgg_id": 147949,
   "poids": 1.38,
@@ -3313,7 +3313,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__small/img/viW0s_SZmeEo53dKbM84WbVjIaY=/fit-in/200x150/filters:strip_icc()/pic8783294.png"
+  "img_mini": "https://cf.geekdo-images.com/BdLW8yO5Nnlzb0V7lJ2oXw__small/img/nyhPD4U6QkFeWk9cbPPHmMkG_So=/fit-in/200x150/filters:strip_icc()/pic3443013.jpg"
  },
  {
   "id": "love-letter",
@@ -3335,7 +3335,7 @@
   ],
   "resume": "Seize cartes, une poignée de minutes, et beaucoup de déduction : il faut faire parvenir sa lettre à la princesse en éliminant les rivaux.",
   "tour": "Tu as une carte en main, tu en pioches une et tu en joues une des deux. Chaque personnage a un pouvoir : deviner la carte d'un adversaire, comparer vos mains, se protéger… Le dernier en lice, ou celui qui a la carte la plus forte à la fin, gagne la manche.",
-  "img_boite": "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__original/img/xIAzJY7rl-mtPStRZSqnTVsAr8Y=/0x0/filters:format(jpeg)/pic1401448.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Hcj7Mji7aHz4sfUSn2fsdw__original/img/j0vZteKBFwa1GSzhQPJXY0M0lPw=/0x0/filters:format(jpeg)/pic6231254.jpg",
   "img_jeu": "",
   "bgg_id": 129622,
   "poids": 1.18,
@@ -3346,7 +3346,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Hcj7Mji7aHz4sfUSn2fsdw__small/img/mjSPa9sWjEDcxRaFDgmlObyiAMg=/fit-in/200x150/filters:strip_icc()/pic6231254.jpg"
  },
  {
   "id": "mafia-de-cuba",
@@ -3400,7 +3400,7 @@
   ],
   "resume": "Un gros jeu d'aventure et de commerce dans les Caraïbes du XVIIe siècle, où trois nations se disputent l'influence. Il peut se jouer en campagne.",
   "tour": "Ton bateau fait le tour des Caraïbes : à ton tour, tu avances de quelques cases et tu fais l'action du lieu où tu t'arrêtes (quêtes, livraisons, combats pour une nation, exploration). Les arrêts en ville te permettent aussi de jouer des cartes de ta main pour construire ton tableau, qui te rapporte revenus et bonus. Un explorateur avance sur une piste d'histoire commune. Quatre tours de carte, et les points viennent de partout.",
-  "img_boite": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__original/img/yhnCcq9UplffqjSCe08mjTFvgOM=/0x0/filters:format(jpeg)/pic4917407.jpg",
+  "img_boite": "https://cf.geekdo-images.com/TlxFdLesn_UY60zVuexHKQ__original/img/oofezwqAyM5BkWg_KvqdnxrI6NM=/0x0/filters:format(jpeg)/pic5924202.jpg",
   "img_jeu": "",
   "bgg_id": 276025,
   "poids": 3.92,
@@ -3413,7 +3413,7 @@
    "pirates",
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__small/img/lVlnhYyxlZb3WuKZJHLoJcFHEjs=/fit-in/200x150/filters:strip_icc()/pic4917407.jpg"
+  "img_mini": "https://cf.geekdo-images.com/TlxFdLesn_UY60zVuexHKQ__small/img/ix5KEAYdNPOpWcYJ0juj_b4qoZs=/fit-in/200x150/filters:strip_icc()/pic5924202.jpg"
  },
  {
   "id": "mes-amis-sont",
@@ -3468,7 +3468,7 @@
   ],
   "resume": "Un immense plan de ville en noir et blanc, fourmillant de détails, sur lequel on suit à la loupe le fil de crimes. Ce deuxième volume propose de nouvelles affaires.",
   "tour": "Pas de tours : tout le monde se penche ensemble sur le plan. On tire une carte d'affaire qui pose des questions (qui, pourquoi, où est passée l'arme ?) et on cherche les réponses en suivant les personnages, dessinés à plusieurs moments de la journée. Les réponses se vérifient au dos des cartes.",
-  "img_boite": "https://cf.geekdo-images.com/bNuZIssobDbFYaLbgMofgw__original/img/_UyVrUsVU_AZNO93QmcosKGs0TA=/0x0/filters:format(jpeg)/pic6242068.jpg",
+  "img_boite": "https://cf.geekdo-images.com/mfRS8DsNiB6bJWDuvL6SIA__original/img/waP6jNY_HU3Rz1InG3iDfKv4rnI=/0x0/filters:format(jpeg)/pic6308228.jpg",
   "img_jeu": "",
   "bgg_id": 338834,
   "poids": 1.17,
@@ -3479,7 +3479,7 @@
    "polar",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/bNuZIssobDbFYaLbgMofgw__small/img/VEB-DHKUWobYsUOFwuywHnsbF2k=/fit-in/200x150/filters:strip_icc()/pic6242068.jpg"
+  "img_mini": "https://cf.geekdo-images.com/mfRS8DsNiB6bJWDuvL6SIA__small/img/iRUwb6hwXsV-juaeNy2n__4EUag=/fit-in/200x150/filters:strip_icc()/pic6308228.jpg"
  },
  {
   "id": "minuit-meurtre-en-mer",
@@ -3535,7 +3535,7 @@
   ],
   "resume": "Dix minutes chrono pour désamorcer un maximum de bombes ensemble, avec une poignée de dés et beaucoup de cris.",
   "tour": "On lance des dés de couleur, chacun en prend un à tour de rôle et le place sur une carte Bombe devant lui en respectant ses contraintes (couleur, valeur, ordre). Un dé qu'on ne peut pas placer fait des dégâts. Il faut se répartir les dés en parlant vite, avant que le temps ne soit écoulé.",
-  "img_boite": "https://cf.geekdo-images.com/q6V72bfqeoKi3bfThY3XfQ__original/img/WpL6_RxwhMEZJrS3Z4-DztN78l0=/0x0/filters:format(jpeg)/pic5172335.jpg",
+  "img_boite": "https://cf.geekdo-images.com/TvAFcxRENDLOG-Xdww3bDw__original/img/_xf8w9KdN0UBoVSYxWNoLgMaqQM=/0x0/filters:format(jpeg)/pic5593857.jpg",
   "img_jeu": "",
   "bgg_id": 171273,
   "poids": 1.66,
@@ -3546,7 +3546,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/q6V72bfqeoKi3bfThY3XfQ__small/img/dUvznEJMuiiQvA729qtAa6iA40g=/fit-in/200x150/filters:strip_icc()/pic5172335.jpg"
+  "img_mini": "https://cf.geekdo-images.com/TvAFcxRENDLOG-Xdww3bDw__small/img/D2YvFmUJKB-90_zr_-DZgoQZebg=/fit-in/200x150/filters:strip_icc()/pic5593857.jpg"
  },
  {
   "id": "moon-colony-bloodbath",
@@ -3567,7 +3567,7 @@
   ],
   "resume": "Par l'auteur de Dominion : chacun développe sa colonie lunaire… et regarde des catastrophes en tuer les habitants. Celui qui garde le plus de survivants gagne.",
   "tour": "Chaque tour, on révèle une carte du paquet commun. Une carte Travail permet à chacun de choisir en même temps une action : miner de l'argent, cultiver de la nourriture, faire de la recherche pour piocher des cartes ou construire un bâtiment. Les cartes Problème tuent des colons, sauf si tes bâtiments t'en protègent. On ajoute aussi des cartes au paquet commun, qui touchent tout le monde. Quand une colonie est vide ou le paquet épuisé, le plus de survivants gagne.",
-  "img_boite": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__original/img/XD-aeaMShk-TN_n0n6O9kbczxNY=/0x0/filters:format(jpeg)/pic8638247.jpg",
+  "img_boite": "https://cf.geekdo-images.com/WB607oX_invQ1zFIlkQV6A__original/img/JbH1bUtu0GGrxaP1CqrLDmEIJLw=/0x0/filters:format(jpeg)/pic9652903.jpg",
   "img_jeu": "",
   "bgg_id": 425549,
   "poids": 2.18,
@@ -3579,7 +3579,7 @@
    "sf",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__small/img/EusjojuWYxwkxaP7eAnaBn1QzLg=/fit-in/200x150/filters:strip_icc()/pic8638247.jpg"
+  "img_mini": "https://cf.geekdo-images.com/WB607oX_invQ1zFIlkQV6A__small/img/ygqypeiymcO4yTqUpTJwbsMHq1I=/fit-in/200x150/filters:strip_icc()/pic9652903.jpg"
  },
  {
   "id": "mot-malin",
@@ -3604,7 +3604,7 @@
   ],
   "resume": "Un petit jeu coopératif d'association d'idées : il faut faire deviner une case de la grille avec un seul mot.",
   "tour": "Les lettres des colonnes et les chiffres des lignes sont associés chacun à un mot. Chacun reçoit en secret une coordonnée, par exemple B3, et donne un seul mot-indice qui relie le mot de la colonne et celui de la ligne (« Vétérinaire » pour Docteur et Ours). Les autres discutent et proposent une seule réponse. On compte les bonnes réponses avant la fin du sablier.",
-  "img_boite": "https://cf.geekdo-images.com/ZN2V2U-Ng_nyBgsg9dxWCg__original/img/nZVqYbJ4vtNQnm58R20kmKlDlp0=/0x0/filters:format(jpeg)/pic5532617.jpg",
+  "img_boite": "https://cf.geekdo-images.com/dMuuQoeVMbgNv3LdAhLJnA__original/img/C2IYMDfYEG9ajr6_yXh7BZgeuHY=/0x0/filters:format(jpeg)/pic5928480.jpg",
   "img_jeu": "",
   "bgg_id": 300753,
   "poids": 1.09,
@@ -3612,7 +3612,7 @@
    "mots"
   ],
   "univers": [],
-  "img_mini": "https://cf.geekdo-images.com/ZN2V2U-Ng_nyBgsg9dxWCg__small/img/Nwo-Ur7atIZiV5Y1nL9STHw5sVg=/fit-in/200x150/filters:strip_icc()/pic5532617.jpg"
+  "img_mini": "https://cf.geekdo-images.com/dMuuQoeVMbgNv3LdAhLJnA__small/img/amFpTY0mGX-n7Q5EGAEVsX7oDd4=/fit-in/200x150/filters:strip_icc()/pic5928480.jpg"
  },
  {
   "id": "mysterium",
@@ -3635,7 +3635,7 @@
   ],
   "resume": "Un fantôme muet aide des médiums à résoudre son meurtre en leur envoyant des visions : des cartes illustrées très oniriques à interpréter.",
   "tour": "Le fantôme distribue à chaque médium une ou plusieurs cartes Vision censées évoquer un suspect, puis un lieu, puis l'arme. Les médiums discutent, devinent, et avancent sur leur piste. Tout le monde doit finir avant le septième coup d'horloge.",
-  "img_boite": "https://cf.geekdo-images.com/1nQ3ZKudtDeAP7IiKE-kNg__original/img/6igmXolQesapNU9yEnexip6m9B8=/0x0/filters:format(jpeg)/pic8625343.jpg",
+  "img_boite": "https://cf.geekdo-images.com/VZ19u0GAH5aIsxWKff5VHQ__original/img/0Z5yA2MinnnYRFVTf6Fst-HFuA4=/0x0/filters:format(jpeg)/pic9062367.jpg",
   "img_jeu": "",
   "bgg_id": 181304,
   "poids": 1.89,
@@ -3645,7 +3645,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/1nQ3ZKudtDeAP7IiKE-kNg__small/img/sW38512N2r1ZuuPE2TUD2LNfoxM=/fit-in/200x150/filters:strip_icc()/pic8625343.jpg"
+  "img_mini": "https://cf.geekdo-images.com/VZ19u0GAH5aIsxWKff5VHQ__small/img/f9uL8t9XKi38T-NZVzxzs-LvjsE=/fit-in/200x150/filters:strip_icc()/pic9062367.jpg"
  },
  {
   "id": "near-and-far",
@@ -3668,7 +3668,7 @@
   ],
   "resume": "Des aventuriers partent à la recherche des Ruines perdues. Un jeu d'aventure avec un livre d'histoires et une campagne où ton personnage évolue de partie en partie.",
   "tour": "À chaque tour, tu choisis : passer en ville pour placer ton personnage dans un bâtiment (recruter des aventuriers, acheter des trésors, gagner de l'or) ou partir explorer la carte. En route, tu tombes sur des rencontres qu'un autre joueur te lit dans le Livre des contes, avec un choix à faire. On peut jouer des parties indépendantes ou suivre la campagne.",
-  "img_boite": "https://cf.geekdo-images.com/lm8OOgJupqd3Q-fZ3DsQhw__original/img/hTV2P_-UPntaLbQB3Dl17LYz42A=/0x0/filters:format(jpeg)/pic3605785.jpg",
+  "img_boite": "https://cf.geekdo-images.com/qy2a6EBcOgJ5bqdY3KXdKA__original/img/YtP7V26hVuCtUVptCWg8eKpLKc0=/0x0/filters:format(png)/pic5959299.png",
   "img_jeu": "",
   "bgg_id": 195421,
   "poids": 2.9,
@@ -3680,7 +3680,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/lm8OOgJupqd3Q-fZ3DsQhw__small/img/mZV5Pve42U5PlK-GkFSDTDXCzdg=/fit-in/200x150/filters:strip_icc()/pic3605785.jpg"
+  "img_mini": "https://cf.geekdo-images.com/qy2a6EBcOgJ5bqdY3KXdKA__small/img/8yukBqv7HcXn1EDlmnphYEOGyUU=/fit-in/200x150/filters:strip_icc()/pic5959299.png"
  },
  {
   "id": "nouvelles-contrees",
@@ -3734,7 +3734,7 @@
   ],
   "resume": "Un jeu d'apéro tout simple : trouver un mot lié au précédent… sans utiliser les lettres interdites posées sur la table.",
   "tour": "On révèle des cartes lettres qui s'accumulent : ce sont les lettres interdites. À ton tour, tu dois dire un mot lié au précédent sans aucune de ces lettres et sans répéter un mot déjà dit, en 12 secondes. Si tu échoues, tout le monde crie « Guacamolé ! » et tu ramasses les cartes. À la fin, celui qui en a le moins gagne.",
-  "img_boite": "https://cf.geekdo-images.com/gOpT6uyjPdS8zSKH1BdZaw__original/img/-44KyiKViBQeqn0dH1sL9IWYG-U=/0x0/filters:format(png)/pic6863272.png",
+  "img_boite": "https://cf.geekdo-images.com/VAc5VUF95xEAkfdxWDqaGA__original/img/9fVvX8NbZE8JHD3I5QZWr87n4xc=/0x0/filters:format(png)/pic6254347.png",
   "img_jeu": "",
   "bgg_id": 341315,
   "poids": 1.14,
@@ -3744,7 +3744,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/gOpT6uyjPdS8zSKH1BdZaw__small/img/KgLQCc2gd8PERxKfRdi93fK-AZk=/fit-in/200x150/filters:strip_icc()/pic6863272.png"
+  "img_mini": "https://cf.geekdo-images.com/VAc5VUF95xEAkfdxWDqaGA__small/img/3hA4QOTnQQ2v9nKWddPGLB5030E=/fit-in/200x150/filters:strip_icc()/pic6254347.png"
  },
  {
   "id": "oltree",
@@ -3868,7 +3868,7 @@
   ],
   "resume": "Dans la France médiévale, on développe son influence en recrutant des personnages qu'on pioche dans un sac. Le jeu qui a popularisé le bag building.",
   "tour": "Ton sac contient des pions personnages (fermiers, artisans, marchands, chevaliers, moines…). Chaque manche, tu en tires quelques-uns et tu les places sur les actions de ton plateau, qui demandent chacune la bonne combinaison : recruter de nouveaux personnages (qui rejoignent ton sac), avancer sur les pistes, voyager pour récolter des marchandises, construire des comptoirs. Tout le monde planifie en même temps, puis on active les actions à tour de rôle.",
-  "img_boite": "https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__original/img/Qn6vlBaTUaHNFsqohIUjd0EA4z0=/0x0/filters:format(jpeg)/pic6228507.jpg",
+  "img_boite": "https://cf.geekdo-images.com/VZEhfp0rT4Fw641B5Bg2Qw__original/img/YEBLMzxZ1bdoQOrPJtRCIZQTujI=/0x0/filters:format(jpeg)/pic2626838.jpg",
   "img_jeu": "",
   "bgg_id": 164928,
   "poids": 3.01,
@@ -3881,7 +3881,7 @@
    "medieval",
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__small/img/ykeqdM_Naz4IiqOgyB1arzteOiU=/fit-in/200x150/filters:strip_icc()/pic6228507.jpg"
+  "img_mini": "https://cf.geekdo-images.com/VZEhfp0rT4Fw641B5Bg2Qw__small/img/2VRhJhYYSGc59tTCGnyrGog1uCI=/fit-in/200x150/filters:strip_icc()/pic2626838.jpg"
  },
  {
   "id": "paleo",
@@ -3907,7 +3907,7 @@
   ],
   "resume": "Une tribu préhistorique doit survivre, chasser et explorer pour peindre ensemble une grande fresque. Coopératif, avec des scénarios de difficulté croissante.",
   "tour": "Chaque joueur a son propre paquet de cartes. Au début du tour, chacun regarde ses deux cartes du dessus et en choisit une : explorer, chasser, cueillir, affronter un danger, en combinant les compétences de ses humains, et on peut aider un coéquipier. En fin de journée, il faut nourrir tout le monde. On gagne en complétant la fresque, on perd avec trop de morts.",
-  "img_boite": "https://cf.geekdo-images.com/85t1wkwgvh3d2mmjsRcDrw__original/img/ejYTb1MVpf9optjLWlwbYua0TMk=/0x0/filters:format(jpeg)/pic6039256.jpg",
+  "img_boite": "https://cf.geekdo-images.com/7muSt3-1M62yYac9qxvXVQ__original/img/9EBVfG2bJCMAC8Shi5_Kj6euvoE=/0x0/filters:format(png)/pic5618533.png",
   "img_jeu": "",
   "bgg_id": 300531,
   "poids": 2.66,
@@ -3917,7 +3917,7 @@
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/85t1wkwgvh3d2mmjsRcDrw__small/img/K1IMVdd39Or51HpLAfiXz3JNUvI=/fit-in/200x150/filters:strip_icc()/pic6039256.jpg"
+  "img_mini": "https://cf.geekdo-images.com/7muSt3-1M62yYac9qxvXVQ__small/img/JNh5-6pn49zi3m7Qmy0Bb3Yn92o=/fit-in/200x150/filters:strip_icc()/pic5618533.png"
  },
  {
   "id": "palm-island",
@@ -3938,7 +3938,7 @@
   ],
   "resume": "Un petit jeu de cartes qui se joue dans la main, sans table : parfait en voyage. On développe son île tropicale en améliorant ses cartes.",
   "tour": "Tu tiens ton paquet de 17 cartes en main. À chaque tour, tu regardes les deux premières : pour chacune, tu peux la passer derrière, ou payer en ressources pour la faire pivoter ou la retourner, ce qui l'améliore (de ressource en bâtiment, par exemple). Après huit tours de paquet, on compte la réputation.",
-  "img_boite": "https://cf.geekdo-images.com/CPJhhXGPCPIIpsTh-p3UQQ__original/img/o0OXnGNtsBkYd4lupJxcZPpNJgU=/0x0/filters:format(png)/pic3995767.png",
+  "img_boite": "https://cf.geekdo-images.com/-9byk0VQNgL5jtPicdtDmw__original/img/DvYSFMVTn8_vU1zOczDgo1FwvVs=/0x0/filters:format(jpeg)/pic4840414.jpg",
   "img_jeu": "",
   "bgg_id": 239464,
   "poids": 1.75,
@@ -3948,7 +3948,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/CPJhhXGPCPIIpsTh-p3UQQ__small/img/2N2T0qeyGfqLCy7egIYquhGhhHU=/fit-in/200x150/filters:strip_icc()/pic3995767.png"
+  "img_mini": "https://cf.geekdo-images.com/-9byk0VQNgL5jtPicdtDmw__small/img/jnXru98ms6jf471bWzoDO9jwZVw=/fit-in/200x150/filters:strip_icc()/pic4840414.jpg"
  },
  {
   "id": "paris-new-eden",
@@ -4002,7 +4002,7 @@
   ],
   "resume": "Une balade à travers les parcs nationaux américains, superbement illustrés : on randonne, on prend des photos et on visite les parcs.",
   "tour": "Chaque saison, chacun a deux randonneurs sur un sentier fait de tuiles. À ton tour, tu avances un randonneur d'autant de cases que tu veux et tu fais l'action de la case : ressources (forêt, montagne, eau, soleil), photo, gourde, équipement. Au bout du sentier, tu dépenses tes ressources pour visiter des parcs, qui rapportent des points. Quatre saisons, et le sentier s'allonge.",
-  "img_boite": "https://cf.geekdo-images.com/mF2cSNRk2O6HtE45Sl9TcA__original/img/_KNgPoC_4l7iN0ntbFILexOJpfc=/0x0/filters:format(jpeg)/pic4852372.jpg",
+  "img_boite": "https://cf.geekdo-images.com/MNDChof7MGQD5F4AJKOQ9A__original/img/9s7-q8d49w0RQA3tMInI41EZiMU=/0x0/filters:format(png)/pic9878045.png",
   "img_jeu": "",
   "bgg_id": 266524,
   "poids": 2.13,
@@ -4013,7 +4013,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/mF2cSNRk2O6HtE45Sl9TcA__small/img/K2AgL-KE_CTcvwahWd7zlt9YR0U=/fit-in/200x150/filters:strip_icc()/pic4852372.jpg"
+  "img_mini": "https://cf.geekdo-images.com/MNDChof7MGQD5F4AJKOQ9A__small/img/xE9_pOp9-WT7oR8Y6a6F4iQQ8Oo=/fit-in/200x150/filters:strip_icc()/pic9878045.png"
  },
  {
   "id": "perspectives",
@@ -4070,7 +4070,7 @@
   ],
   "resume": "Chacun incarne un hétéronyme du poète portugais Fernando Pessoa, entre les cafés de Lisbonne et l'intérieur de sa tête. Un thème littéraire très original.",
   "tour": "La partie couvre, en 12 manches, les 22 dernières années de la vie de l'écrivain. À ton tour, tu déplaces ton hétéronyme, ou le pion Pessoa commun, dans un quartier de Lisbonne pour y faire une action (s'inspirer dans un café, visiter une librairie…). Particularité : tous les hétéronymes sont aussi la même personne, ce qui change les règles de placement. Le plus de points de victoire l'emporte.",
-  "img_boite": "https://cf.geekdo-images.com/xZA17IBD4W5h5AybG5wVSg__original/img/sH06hAdCPFqIG5l8HffGKPnyiqk=/0x0/filters:format(jpeg)/pic6255216.jpg",
+  "img_boite": "https://cf.geekdo-images.com/bmMqlcfP0c0Ch29EVX0ypQ__original/img/aNEC0rdBVPEyAIyGeqk3PMRNb2g=/0x0/filters:format(jpeg)/pic6276813.jpg",
   "img_jeu": "",
   "bgg_id": 309728,
   "poids": 2.64,
@@ -4081,7 +4081,7 @@
    "historique",
    "art"
   ],
-  "img_mini": "https://cf.geekdo-images.com/xZA17IBD4W5h5AybG5wVSg__small/img/KVmotBr3JfxRJQyjl1cmaN1SXNE=/fit-in/200x150/filters:strip_icc()/pic6255216.jpg"
+  "img_mini": "https://cf.geekdo-images.com/bmMqlcfP0c0Ch29EVX0ypQ__small/img/sVPgRgJDx6vRfeb2dl7E51Y8Gew=/fit-in/200x150/filters:strip_icc()/pic6276813.jpg"
  },
  {
   "id": "petits-meurtres-faits-divers",
@@ -4170,7 +4170,7 @@
   ],
   "resume": "Un stop ou encore de commerce dans les Caraïbes : on recrute matelots, colons et capitaines pour devenir le marchand le plus influent.",
   "tour": "À ton tour, tu révèles des cartes une par une : navires (à couler ou à laisser passer pour leur or), personnages à engager, expéditions. Tu peux t'arrêter quand tu veux et prendre une carte, mais si deux navires de même couleur sortent, ton tour s'arrête sans rien. Ensuite, chaque autre joueur peut acheter une carte parmi celles que tu as révélées, en te payant une pièce. Premier à 12 points d'influence.",
-  "img_boite": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__original/img/NglW8f48YV2Guo7yAcHjPc-wKMM=/0x0/filters:format(jpeg)/pic1949286.jpg",
+  "img_boite": "https://cf.geekdo-images.com/mWWeUWZN4XyoFrQjcJTN6A__original/img/lRNG2qHahxv__UXBvMkWdeVNFck=/0x0/filters:format(jpeg)/pic4473024.jpg",
   "img_jeu": "",
   "bgg_id": 156009,
   "poids": 1.64,
@@ -4181,7 +4181,7 @@
   "univers": [
    "pirates"
   ],
-  "img_mini": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__small/img/uiCYTRqVF3TMqfpFGM-O0az_Q4A=/fit-in/200x150/filters:strip_icc()/pic1949286.jpg"
+  "img_mini": "https://cf.geekdo-images.com/mWWeUWZN4XyoFrQjcJTN6A__small/img/jEm_gyALhegUTqx2D4N7FJ85I-E=/fit-in/200x150/filters:strip_icc()/pic4473024.jpg"
  },
  {
   "id": "port-royal-big-box",
@@ -4202,7 +4202,7 @@
   ],
   "resume": "Le jeu Port Royal réuni avec ses extensions dans une même boîte : plus de cartes, de contrats et de variantes.",
   "tour": "À ton tour, tu révèles des cartes une par une : navires (à couler ou à laisser passer pour leur or), personnages à engager, expéditions. Tu peux t'arrêter quand tu veux et prendre une carte, mais si deux navires de même couleur sortent, ton tour s'arrête sans rien. Ensuite, chaque autre joueur peut acheter une carte parmi celles que tu as révélées, en te payant une pièce. Premier à 12 points d'influence.",
-  "img_boite": "https://cf.geekdo-images.com/T2czH3s3vbNV0pf1bZhhQQ__original/img/JjOQBblshAUuKKtYxIqQ3CKM4bM=/0x0/filters:format(jpeg)/pic6265475.jpg",
+  "img_boite": "https://cf.geekdo-images.com/NtEHONZm6P8aZRG6hDBhXA__original/img/ED22ULgAoBd_jQqjiMFis0fVKiI=/0x0/filters:format(jpeg)/pic6854889.jpg",
   "img_jeu": "",
   "bgg_id": 331265,
   "poids": 1.76,
@@ -4213,7 +4213,7 @@
   "univers": [
    "pirates"
   ],
-  "img_mini": "https://cf.geekdo-images.com/T2czH3s3vbNV0pf1bZhhQQ__small/img/NXTT9UmuP8b6xTn0_6kSF7bcRB8=/fit-in/200x150/filters:strip_icc()/pic6265475.jpg"
+  "img_mini": "https://cf.geekdo-images.com/NtEHONZm6P8aZRG6hDBhXA__small/img/g3BTA9P5a7R6oC__2VnQHviITYI=/fit-in/200x150/filters:strip_icc()/pic6854889.jpg"
  },
  {
   "id": "presages",
@@ -4234,7 +4234,7 @@
   ],
   "resume": "Un jeu de cartes en équipes inspiré du tarot divinatoire : il faut se débarrasser de ses cartes avec l'aide de son partenaire, sans pouvoir se parler.",
   "tour": "À chaque tour, l'un pose une carte et les autres suivent. Celui qui a joué la plus forte la défausse, les autres reprennent la leur. Chaque carte (de 1 à 35) a un pouvoir qui se déclenche sous condition et peut changer les règles du pli. La première équipe dont un joueur n'a plus qu'une carte en main gagne.",
-  "img_boite": "https://cf.geekdo-images.com/WU7pL8cFTYx7iDVU_UtOzw__original/img/X24PD_1CpCqsmGBSgwPnTB6QhOY=/0x0/filters:format(png)/pic9504349.png",
+  "img_boite": "https://cf.geekdo-images.com/WngBXWndu_CCMCH9dU64Qg__original/img/PS8SvojuiHeJe6mtDl2q3xhbIJM=/0x0/filters:format(jpeg)/pic8642520.jpg",
   "img_jeu": "",
   "bgg_id": 428787,
   "poids": 1.83,
@@ -4245,7 +4245,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/WU7pL8cFTYx7iDVU_UtOzw__small/img/X8kd447bN17NIEmeU2GqkLeZ3ac=/fit-in/200x150/filters:strip_icc()/pic9504349.png"
+  "img_mini": "https://cf.geekdo-images.com/WngBXWndu_CCMCH9dU64Qg__small/img/Q3101xU5fikxR4yCsiiFv92WZJ4=/fit-in/200x150/filters:strip_icc()/pic8642520.jpg"
  },
  {
   "id": "q-e-quantitative-easing",
@@ -4270,7 +4270,7 @@
   ],
   "resume": "Chacun dirige une banque centrale et rachète des entreprises en faillite à coups d'enchères, sans aucune limite de montant. Mais celui qui a le plus dépensé perd d'office.",
   "tour": "À chaque tour, le commissaire-priseur met une entreprise aux enchères en annonçant une offre de départ, et les autres écrivent la leur en secret : n'importe quel montant, même astronomique. La meilleure offre l'emporte. Les entreprises rapportent des points selon les secteurs et les pays qu'on collectionne. Mais à la fin, le joueur qui a dépensé le plus est éliminé avant le décompte.",
-  "img_boite": "https://cf.geekdo-images.com/47o_swlkRbfpMH3hnFZgtA__original/img/V6-uacjfLFXQyOVHcLmEOVoZgf8=/0x0/filters:format(png)/pic4383594.png",
+  "img_boite": "https://cf.geekdo-images.com/681_bnsF5mL32S73Wrs4VA__original/img/FgSiiaSilxmD8c2gFDGw-DI9RHE=/0x0/filters:format(jpeg)/pic7678079.jpg",
   "img_jeu": "",
   "bgg_id": 266830,
   "poids": 1.55,
@@ -4282,7 +4282,7 @@
    "economie",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/47o_swlkRbfpMH3hnFZgtA__small/img/gT07BJ5Ynlopp-UIQRIySERKUmI=/fit-in/200x150/filters:strip_icc()/pic4383594.png"
+  "img_mini": "https://cf.geekdo-images.com/681_bnsF5mL32S73Wrs4VA__small/img/NCujfmQnkyejnTUW3hkGnrrYWcg=/fit-in/200x150/filters:strip_icc()/pic7678079.jpg"
  },
  {
   "id": "res-arcana",
@@ -4400,7 +4400,7 @@
   ],
   "resume": "Duel d'élémentaires sur une ligne de front : chacun compose son armée en choisissant quatre guildes aux pouvoirs différents.",
   "tour": "On choisit d'abord à tour de rôle 4 guildes d'élémentaires (feu, glace, ombre, foudre…) pour former son paquet. À ton tour, une seule action : poser jusqu'à 3 cartes de même couleur ou de même valeur sur les zones de front, activer jusqu'à 3 cartes de même couleur ou même valeur déjà en jeu (chaque guilde a son pouvoir), ou repiocher et marquer des points pour les zones que tu tiens seul. Premier à 12 points.",
-  "img_boite": "https://cf.geekdo-images.com/nq48jZJYZkp96pe1URln1w__original/img/PKVINbrGTn1-_Egxn2lukaSe5Lw=/0x0/filters:format(png)/pic6205691.png",
+  "img_boite": "https://cf.geekdo-images.com/1Uyjqr427F5uRjUaxQu9tQ__original/img/Us3JK8_8IhawWwVV2kAh_IMymSU=/0x0/filters:format(jpeg)/pic6111356.jpg",
   "img_jeu": "",
   "bgg_id": 291859,
   "poids": 2.12,
@@ -4412,7 +4412,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/nq48jZJYZkp96pe1URln1w__small/img/2P7n0MozONuD7pRMSzyUmZ-f44E=/fit-in/200x150/filters:strip_icc()/pic6205691.png"
+  "img_mini": "https://cf.geekdo-images.com/1Uyjqr427F5uRjUaxQu9tQ__small/img/kN1Lwbw7V_S_LE6Ai3moH2e9_Tg=/fit-in/200x150/filters:strip_icc()/pic6111356.jpg"
  },
  {
   "id": "romeo-et-juliette",
@@ -4502,7 +4502,7 @@
   ],
   "resume": "Un duel de cartes de Reiner Knizia : deux clans écossais se disputent neuf bornes avec des combinaisons dignes du poker.",
   "tour": "Neuf bornes séparent les deux joueurs. À ton tour, tu poses une carte de ton côté d'une borne (3 cartes maximum par côté), puis tu repioches. Une borne revient à celui qui y a la meilleure combinaison de 3 cartes (suite de même couleur, brelan, couleur, suite…). Cinq bornes, ou trois bornes voisines, et c'est gagné.",
-  "img_boite": "https://cf.geekdo-images.com/69mwXe7c6HNYmT6S35Y4zg__original/img/C5YBiD7Qhpkf5FO1GteEjo9KRVE=/0x0/filters:format(jpeg)/pic2932872.jpg",
+  "img_boite": "https://cf.geekdo-images.com/rP0B_sLGG2-fFP4y6yAsxw__original/img/tbqDQXueKnbbh_ebWi9JuQd2gLw=/0x0/filters:format(jpeg)/pic3052577.jpg",
   "img_jeu": "",
   "bgg_id": 372,
   "poids": 1.67,
@@ -4513,7 +4513,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/69mwXe7c6HNYmT6S35Y4zg__small/img/97DW-2XWDrSSkgy3XnUJ7f7tLiQ=/fit-in/200x150/filters:strip_icc()/pic2932872.jpg"
+  "img_mini": "https://cf.geekdo-images.com/rP0B_sLGG2-fFP4y6yAsxw__small/img/oScy2wt-P1XxiTiqJOVU5KM-6_s=/fit-in/200x150/filters:strip_icc()/pic3052577.jpg"
  },
  {
   "id": "scythe",
@@ -4538,7 +4538,7 @@
   ],
   "resume": "Une Europe alternative des années 1920, peuplée de méchas géants : chaque faction développe son économie, explore et défend son territoire.",
   "tour": "Ton plateau a quatre actions en haut (bouger, produire, commercer, renforcer) et quatre en bas (améliorer, déployer un mécha, construire, recruter). À ton tour, tu choisis une colonne différente de la précédente et tu fais son action du haut puis, si tu peux payer, celle du bas. Méchas et héros explorent la carte, des rencontres proposent des choix, et les combats se règlent avec un cadran de puissance choisi en secret. Dès qu'un joueur pose sa 6e étoile, la partie s'arrête et on compte l'argent.",
-  "img_boite": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__original/img/HlDb9F365w0tSP8uD1vf1pfniQE=/0x0/filters:format(jpeg)/pic3163924.jpg",
+  "img_boite": "https://cf.geekdo-images.com/aLZr3a_ZUogaPXj6219tPw__original/img/zITRQDJ3BXP9KR9BvnMvYW0nUBg=/0x0/filters:format(png)/pic9878040.png",
   "img_jeu": "",
   "bgg_id": 169786,
   "poids": 3.45,
@@ -4551,7 +4551,7 @@
    "sf",
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__small/img/eQ69OEDdjYjfKg6q5Navee87skU=/fit-in/200x150/filters:strip_icc()/pic3163924.jpg"
+  "img_mini": "https://cf.geekdo-images.com/aLZr3a_ZUogaPXj6219tPw__small/img/71KTWTybXto6TlQaKZMZG1X06Z0=/fit-in/200x150/filters:strip_icc()/pic9878040.png"
  },
  {
   "id": "sea-salt-paper",
@@ -4611,7 +4611,7 @@
   ],
   "resume": "Des sorciers s'affrontent pendant trois ans au fil des saisons, en invoquant familiers et objets magiques pour accumuler des cristaux.",
   "tour": "On drafte d'abord 9 cartes, qu'on répartit en trois paquets, un par année. Chaque tour, on lance les dés de la saison et chacun en choisit un : il donne des énergies, des cristaux, une carte ou augmente sa limite d'invocation, et fait avancer le temps. On invoque ensuite des cartes magiques dont les effets se combinent. Au bout de trois ans, le plus de cristaux l'emporte.",
-  "img_boite": "https://cf.geekdo-images.com/awmZ9rYy-hTgea6Vdp_OoQ__original/img/bQ_yFa_JI_B8y3N4nfXcXYU_tE0=/0x0/filters:format(jpeg)/pic1299390.jpg",
+  "img_boite": "https://cf.geekdo-images.com/kct0UF6Mqc6CKSAG9ghDNQ__original/img/VTeHFMYfd2L25zHqlw1zcybS3gs=/0x0/filters:format(jpeg)/pic5302567.jpg",
   "img_jeu": "",
   "bgg_id": 108745,
   "poids": 2.78,
@@ -4623,7 +4623,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/awmZ9rYy-hTgea6Vdp_OoQ__small/img/OBVCWq284XUhX2sKlMwoilFfuGk=/fit-in/200x150/filters:strip_icc()/pic1299390.jpg"
+  "img_mini": "https://cf.geekdo-images.com/kct0UF6Mqc6CKSAG9ghDNQ__small/img/qKWP2idVDHTyROqBfVrJwdW_Hz8=/fit-in/200x150/filters:strip_icc()/pic5302567.jpg"
  },
  {
   "id": "secret-hitler",
@@ -4717,7 +4717,7 @@
   ],
   "resume": "Deux équipes d'agents s'affrontent en temps réel dans Amsterdam, guidées uniquement par des images.",
   "tour": "Les deux équipes avancent sur la même grille de tuiles illustrées. Dans chaque équipe, le QG sait où sont les indices et guide ses agents uniquement en posant des cartes images, sans parler. Il faut récupérer trois indices et rejoindre le point d'extraction avant l'autre équipe, en évitant la police.",
-  "img_boite": "https://cf.geekdo-images.com/8Ng748hjEj51Ewz1dhMIrA__original/img/fs6akH_7usdwZ00qgQK0Ozwq_P8=/0x0/filters:format(jpeg)/pic4176830.jpg",
+  "img_boite": "https://cf.geekdo-images.com/77aGlHyFIgf_ere6-86jFA__original/img/EWZwxPkp90dwyjMOXIzLeBqkzbs=/0x0/filters:format(jpeg)/pic7297561.jpg",
   "img_jeu": "",
   "bgg_id": 246297,
   "poids": 1.31,
@@ -4728,7 +4728,7 @@
   "univers": [
    "polar"
   ],
-  "img_mini": "https://cf.geekdo-images.com/8Ng748hjEj51Ewz1dhMIrA__small/img/gNhk6GH8wnGhry6jr6J44FFgSjQ=/fit-in/200x150/filters:strip_icc()/pic4176830.jpg"
+  "img_mini": "https://cf.geekdo-images.com/77aGlHyFIgf_ere6-86jFA__small/img/WRMbOpdIYs2BMqorndoBfeoJCUg=/fit-in/200x150/filters:strip_icc()/pic7297561.jpg"
  },
  {
   "id": "similo-contes",
@@ -4751,7 +4751,7 @@
   ],
   "resume": "Un petit jeu coopératif de déduction avec des personnages de contes : il faut retrouver le personnage secret à partir de ressemblances.",
   "tour": "Douze personnages sont posés sur la table et un joueur connaît le personnage secret. À chaque tour, il pose une carte de sa main à la verticale (le secret lui ressemble) ou à l'horizontale (il ne lui ressemble pas). Les autres éliminent alors 1, puis 2, puis 3, puis 4 personnages. Il faut que le secret soit le dernier restant.",
-  "img_boite": "https://cf.geekdo-images.com/Xy1gnRdSifKUXwogrlS9gA__original/img/7bdgd7RnV1nUvcwlYNWIhQd-VlE=/0x0/filters:format(jpeg)/pic9916239.jpg",
+  "img_boite": "https://cf.geekdo-images.com/gbAmLYmzIK9Mj5T7e5fFzQ__original/img/2hjI5cFYVgCGQvFMnUEExy_wdfY=/0x0/filters:format(jpeg)/pic8412074.jpg",
   "img_jeu": "",
   "bgg_id": 268620,
   "poids": 1.05,
@@ -4762,7 +4762,7 @@
   "univers": [
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/Xy1gnRdSifKUXwogrlS9gA__small/img/ZARehxKjq6GJdBmY8Z9V0cAXbJY=/fit-in/200x150/filters:strip_icc()/pic9916239.jpg"
+  "img_mini": "https://cf.geekdo-images.com/gbAmLYmzIK9Mj5T7e5fFzQ__small/img/eaDmYN-LKd2iVEcY4mYNkd1zlWM=/fit-in/200x150/filters:strip_icc()/pic8412074.jpg"
  },
  {
   "id": "skull-king",
@@ -4784,7 +4784,7 @@
   ],
   "resume": "Un jeu de plis de pirates où tout se joue sur les paris : annoncer exactement combien de plis on va remporter. Les cartes spéciales (pirates, sirènes, Skull King) font basculer les manches.",
   "tour": "Chaque manche, on reçoit une carte de plus que la précédente. Tout le monde annonce en même temps le nombre de plis qu'il pense faire, puis on joue les plis. Pari réussi : points. Raté : malus.",
-  "img_boite": "https://cf.geekdo-images.com/1qvA21HdRaPYwrn4tGDNaQ__original/img/Vn6PK_Ue5TX14oQ5uau4XICHEJU=/0x0/filters:format(jpeg)/pic8689185.jpg",
+  "img_boite": "https://cf.geekdo-images.com/_3JDnA4Li7jcNrSWGD_IoA__original/img/Agf4O3rTNgCU91pVGllotls1hIs=/0x0/filters:format(jpeg)/pic6960387.jpg",
   "img_jeu": "",
   "bgg_id": 150145,
   "poids": 1.73,
@@ -4794,7 +4794,7 @@
   "univers": [
    "pirates"
   ],
-  "img_mini": "https://cf.geekdo-images.com/1qvA21HdRaPYwrn4tGDNaQ__small/img/3tBwuRBxhDuhcTvA1g-IjVuUXqY=/fit-in/200x150/filters:strip_icc()/pic8689185.jpg"
+  "img_mini": "https://cf.geekdo-images.com/_3JDnA4Li7jcNrSWGD_IoA__small/img/-bXJCbJVtOTkUZ1-W4kT3h_QFGw=/fit-in/200x150/filters:strip_icc()/pic6960387.jpg"
  },
  {
   "id": "sky-team",
@@ -4847,7 +4847,7 @@
   ],
   "resume": "Le petit jeu de cartes qui sort à chaque soirée : on cherche à finir avec le total le plus bas possible sur ses douze cartes.",
   "tour": "Tu pioches (dans la pioche ou la défausse) et tu remplaces une de tes cartes, ou tu défausses et retournes une carte cachée. Trois cartes identiques dans une colonne disparaissent. Quand quelqu'un a tout retourné, dernier tour pour les autres.",
-  "img_boite": "https://cf.geekdo-images.com/NMNeoJY6aU6C2EJz67YEfA__original/img/VR-7OxQlkuNRvSwYg9_M7aUn_zI=/0x0/filters:format(jpeg)/pic4559127.jpg",
+  "img_boite": "https://cf.geekdo-images.com/6XCOOWumNB7fvS_lOhciEg__original/img/vm4RqTwHAYuvYJM_x_z57NjDvTk=/0x0/filters:format(png)/pic8724205.png",
   "img_jeu": "",
   "bgg_id": 204135,
   "poids": 1.06,
@@ -4855,7 +4855,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/NMNeoJY6aU6C2EJz67YEfA__small/img/qUkEv5300qGWNc_dq9dcChMlaXQ=/fit-in/200x150/filters:strip_icc()/pic4559127.jpg"
+  "img_mini": "https://cf.geekdo-images.com/6XCOOWumNB7fvS_lOhciEg__small/img/8xw-m1acpdLm7SI6ZGbUHEje2AQ=/fit-in/200x150/filters:strip_icc()/pic8724205.png"
  },
  {
   "id": "small-world-of-warcraft",
@@ -4946,7 +4946,7 @@
   ],
   "resume": "Un petit jeu de bluff aux épices et aux chats gourmands : on annonce des cartes… et on ment quand il le faut.",
   "tour": "À ton tour, tu poses une carte face cachée en annonçant une épice et un chiffre, qui doivent suivre la carte précédente (même épice, chiffre plus élevé). Tu peux mentir. Le joueur suivant peut te défier sur l'épice ou sur le chiffre : celui qui a raison remporte la pile, celui qui a tort pioche des cartes.",
-  "img_boite": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__original/img/dH1wpQ36ZJDG-uur4JAAcoz8CY8=/0x0/filters:format(png)/pic5181748.png",
+  "img_boite": "https://cf.geekdo-images.com/nkGleLxacbTVWtWd9t7oaA__original/img/HVtszF0yy5vVsXzzxD1D8FabTtk=/0x0/filters:format(png)/pic8467488.png",
   "img_jeu": "",
   "bgg_id": 299169,
   "poids": 1.29,
@@ -4956,7 +4956,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__small/img/nyTH5PgSWie1DZMZVJ7tnzEL-hk=/fit-in/200x150/filters:strip_icc()/pic5181748.png"
+  "img_mini": "https://cf.geekdo-images.com/nkGleLxacbTVWtWd9t7oaA__small/img/Wif6ZTWTaAYziL7nAMqXMidc-ZU=/fit-in/200x150/filters:strip_icc()/pic8467488.png"
  },
  {
   "id": "splendor-marvel",
@@ -5012,7 +5012,7 @@
   ],
   "resume": "De jeunes détectives enquêtent ensemble sur des mystères de quartier, en collectionnant des indices avant que le suspect ne file. Jouable en campagne.",
   "tour": "Les joueurs coopèrent pour réunir des indices de même type (suspect, mobile, lieu, objet, crime) en échangeant et en déplaçant des cartes entre leur main et le centre. Chaque type complété fait avancer la résolution du mystère, à condition de finir avant que le suspect ne s'échappe. Un mode campagne enchaîne les affaires avec des événements qui évoluent.",
-  "img_boite": "https://cf.geekdo-images.com/xLnhOSVnyztbTCu4R2LpXA__original/img/JBnqWXJHHD_VT0xaTl4Qkq21m4Y=/0x0/filters:format(jpeg)/pic3730607.jpg",
+  "img_boite": "https://cf.geekdo-images.com/Pg55qNiBzDyFWbeDbZykqQ__original/img/wzqQ5VMthG09J4U_b4-U7Xcifb8=/0x0/filters:format(jpeg)/pic7266449.jpg",
   "img_jeu": "",
   "bgg_id": 227545,
   "poids": 2.17,
@@ -5024,7 +5024,7 @@
    "espionnage",
    "polar"
   ],
-  "img_mini": "https://cf.geekdo-images.com/xLnhOSVnyztbTCu4R2LpXA__small/img/7VjxauzgJ2yKessjrbcwWYHU1FA=/fit-in/200x150/filters:strip_icc()/pic3730607.jpg"
+  "img_mini": "https://cf.geekdo-images.com/Pg55qNiBzDyFWbeDbZykqQ__small/img/A8aPdKjfKomgcB-KsZ5iMacHv1A=/fit-in/200x150/filters:strip_icc()/pic7266449.jpg"
  },
  {
   "id": "star-realms",
@@ -5045,7 +5045,7 @@
   ],
   "resume": "Un deckbuilding de combat spatial en duel, rapide et nerveux : on achète des vaisseaux et des bases pour réduire l'influence adverse à zéro.",
   "tour": "Chacun part avec 10 cartes et 50 points d'influence. À ton tour, tu joues toute ta main : le commerce sert à acheter des vaisseaux et des bases dans la rangée commune, le combat à frapper l'adversaire ou ses bases. Les cartes d'une même faction se renforcent entre elles. Celui qui tombe à 0 a perdu.",
-  "img_boite": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__original/img/QXgamCDRuBoRJyU1PQjeh58Pvr8=/0x0/filters:format(jpeg)/pic1903816.jpg",
+  "img_boite": "https://cf.geekdo-images.com/4tReMJMQaHIpy3W_9fuxtQ__original/img/shrEOBcrRX8Gxinxk6MRwX_AfGk=/0x0/filters:format(jpeg)/pic2830687.jpg",
   "img_jeu": "",
   "bgg_id": 147020,
   "poids": 1.91,
@@ -5055,7 +5055,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__small/img/s_CE1b1XXUnYj9auTPhLrvkNsYA=/fit-in/200x150/filters:strip_icc()/pic1903816.jpg"
+  "img_mini": "https://cf.geekdo-images.com/4tReMJMQaHIpy3W_9fuxtQ__small/img/weRF7idlrGd5gzpt-3L07YZr9ak=/fit-in/200x150/filters:strip_icc()/pic2830687.jpg"
  },
  {
   "id": "stranger-things-attack-of-the-mind-flayer",
@@ -5079,7 +5079,7 @@
   ],
   "resume": "Un jeu de rôles cachés dans l'univers de Stranger Things : quelques joueurs sont secrètement possédés par le Flagelleur mental.",
   "tour": "Les habitants de Hawkins doivent démasquer les possédés en débattant et en observant ce que chacun joue, pendant que le mal se propage et que les possédés sabotent en douce. Votes et accusations rythment la partie, jusqu'à ce qu'un camp atteigne son objectif.",
-  "img_boite": "https://cf.geekdo-images.com/RzwBW2Fm-VOfaGzOxbvVrg__original/img/MtrejFfjuot6VmatNKQU-pRIvps=/0x0/filters:format(png)/pic6832156.png",
+  "img_boite": "https://cf.geekdo-images.com/er5KHiFh1znG5aLgA_xgcQ__original/img/ndTvJtyUlYAfUlWEqwuBUTI_omc=/0x0/filters:format(png)/pic7152506.png",
   "img_jeu": "",
   "bgg_id": 361457,
   "poids": 1.12,
@@ -5091,7 +5091,7 @@
    "licence",
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/RzwBW2Fm-VOfaGzOxbvVrg__small/img/KvEqiErN_YjiIDaMijuMkRTuoXA=/fit-in/200x150/filters:strip_icc()/pic6832156.png"
+  "img_mini": "https://cf.geekdo-images.com/er5KHiFh1znG5aLgA_xgcQ__small/img/QDkV4jvatNfX99I3UuTnbnbm8SI=/fit-in/200x150/filters:strip_icc()/pic7152506.png"
  },
  {
   "id": "sucre-ou-sale",
@@ -5115,7 +5115,7 @@
   ],
   "resume": "Un jeu d'ambiance coopératif : l'Extralucide connaît le mot secret et répond à des dilemmes absurdes pour mettre les autres sur la piste.",
   "tour": "Un joueur, l'Extralucide, connaît le mot mystère. Il ne peut pas le dire, mais répond à des dilemmes drôles ou surprenants (« sucré ou salé ? ») pour orienter les autres. Le groupe interprète ses choix et tente de trouver le mot ensemble.",
-  "img_boite": "https://cf.geekdo-images.com/QgJSL_n6tmyQjW9r86h2AA__original/img/IrVBWJ2kkvwz9PuJJEMaRX5v3g0=/0x0/filters:format(jpeg)/pic7078750.jpg",
+  "img_boite": "https://cf.geekdo-images.com/y9-OXCtczwBOLT46WdRBbg__original/img/8ex33Ajx52iqORVp5STeCTGdgTk=/0x0/filters:format(jpeg)/pic9165603.jpg",
   "img_jeu": "",
   "bgg_id": 370444,
   "poids": 1.14,
@@ -5126,7 +5126,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/QgJSL_n6tmyQjW9r86h2AA__small/img/RzvK7eqhNEEjKAtR1jZ0MQ1vQro=/fit-in/200x150/filters:strip_icc()/pic7078750.jpg"
+  "img_mini": "https://cf.geekdo-images.com/y9-OXCtczwBOLT46WdRBbg__small/img/iRUwRUJPudE4Kybc7FGG3CM55BE=/fit-in/200x150/filters:strip_icc()/pic9165603.jpg"
  },
  {
   "id": "sur-une-echelle-de-1-a-t-rex",
@@ -5148,7 +5148,7 @@
   ],
   "resume": "Un jeu de mime pour ceux qui sont nuls au mime : il ne faut pas faire deviner quoi, mais à quel point.",
   "tour": "Trois cartes consignes de couleurs différentes sont posées sur la table (« Fais le T-Rex », « gratte-toi là où tu n'atteins pas »…). Chacun reçoit une carte avec une couleur et un niveau de 1 à 10, et doit mimer la consigne de sa couleur à ce niveau d'intensité. Les autres devinent le niveau : plus on est proche, plus on marque.",
-  "img_boite": "https://cf.geekdo-images.com/9qbxsnp1CWpI6OUiV1cL2w__original/img/L_64t52CFZDFXOAgWeypRNu2SOY=/0x0/filters:format(jpeg)/pic4960288.jpg",
+  "img_boite": "https://cf.geekdo-images.com/GKpdqpc8jjd0RoyXTOqAEQ__original/img/HFliAp6c4T20YdUTnrQy6mElTCw=/0x0/filters:format(jpeg)/pic7285624.jpg",
   "img_jeu": "",
   "bgg_id": 289018,
   "poids": 1.0,
@@ -5158,7 +5158,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/9qbxsnp1CWpI6OUiV1cL2w__small/img/f9eYtnLr5ojiemZAefdT6qR10Xk=/fit-in/200x150/filters:strip_icc()/pic4960288.jpg"
+  "img_mini": "https://cf.geekdo-images.com/GKpdqpc8jjd0RoyXTOqAEQ__small/img/IcAou3vkSsyvKS8qamQwBeoWhaM=/fit-in/200x150/filters:strip_icc()/pic7285624.jpg"
  },
  {
   "id": "sushi-go",
@@ -5179,7 +5179,7 @@
   ],
   "resume": "Un petit jeu de draft tout mignon autour d'un tapis roulant de sushis : choisir le bon plat au bon moment.",
   "tour": "Tout le monde choisit en même temps une carte de sa main, la pose devant lui, puis passe le reste à son voisin, jusqu'à épuisement des mains. Chaque plat marque à sa façon : makis à la majorité, sashimis par trois, tempuras par deux, wasabi qui triple le nigiri suivant… Trois manches, et les puddings comptent à la toute fin.",
-  "img_boite": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__original/img/5vRsn2TT9eJmq27i9HtLWKpB_xs=/0x0/filters:format(jpeg)/pic1900075.jpg",
+  "img_boite": "https://cf.geekdo-images.com/aMyPKaJOISixkQoJmBHFbQ__original/img/evv0z_s_HQIVlBgOMWoaaeih7MQ=/0x0/filters:format(jpeg)/pic2634741.jpg",
   "img_jeu": "",
   "bgg_id": 133473,
   "poids": 1.16,
@@ -5190,7 +5190,7 @@
   "univers": [
    "cuisine"
   ],
-  "img_mini": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__small/img/6XF493O0tSyLyZP5ArlcZrOTMXQ=/fit-in/200x150/filters:strip_icc()/pic1900075.jpg"
+  "img_mini": "https://cf.geekdo-images.com/aMyPKaJOISixkQoJmBHFbQ__small/img/Bf6j7WLSxS0XBH75IOFnRu8yzBg=/fit-in/200x150/filters:strip_icc()/pic2634741.jpg"
  },
  {
   "id": "symbiose",
@@ -5211,7 +5211,7 @@
   ],
   "resume": "Un petit jeu de cartes malin : on compose sa mare idéale, dont les points dépendent aussi des mares de ses voisins.",
   "tour": "Ta Mare compte 8 cartes, face cachée au départ. À chaque tour, tu prends une carte dans la Rivière au centre et tu l'échanges contre une carte de ta Mare, qui part dans la Rivière ; il doit toujours y avoir une nouvelle carte révélée chez toi. Les cartes de gauche et de droite marquent selon les Mares voisines, celles du centre selon la tienne. Huit tours, avec un mode duel et un mode équipe.",
-  "img_boite": "https://cf.geekdo-images.com/iusdUDYDLwzbcqnauBOGBw__original/img/bZcNxnKXVyaFBs7MiolUyJGuCro=/0x0/filters:format(png)/pic9581741.png",
+  "img_boite": "https://cf.geekdo-images.com/0fIxyOAtv7yuNoDnCwcw3A__original/img/NCkC8ERp_ritpMfOV8iQsIgA9QY=/0x0/filters:format(jpeg)/pic8598031.jpg",
   "img_jeu": "",
   "bgg_id": 432451,
   "poids": 1.11,
@@ -5221,7 +5221,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/iusdUDYDLwzbcqnauBOGBw__small/img/5fD4-HrS1K5Ld7QIS658UHOHGLM=/fit-in/200x150/filters:strip_icc()/pic9581741.png"
+  "img_mini": "https://cf.geekdo-images.com/0fIxyOAtv7yuNoDnCwcw3A__small/img/he-9U4-JcRGQdUbEGDytByJa9vU=/fit-in/200x150/filters:strip_icc()/pic8598031.jpg"
  },
  {
   "id": "t-i-m-e-stories",
@@ -5296,7 +5296,7 @@
   ],
   "resume": "Un jeu de combat en duel façon arcade : chacun forme un duo de combattants et prépare son enchaînement de coups.",
   "tour": "Chacun choisit deux combattants et assemble leurs paquets en un seul, dans un ordre précis. Pendant le combat, les cartes se révèlent et se résolvent automatiquement, dans l'ordre, des deux côtés. Entre les rounds, tu ajoutes une carte à ton paquet en choisissant où l'insérer dans la séquence : c'est une chorégraphie de coups, de défenses et d'effets à préparer en anticipant celle d'en face.",
-  "img_boite": "https://cf.geekdo-images.com/sLSlzWRe8Ixnksqawkzb3Q__original/img/EylfRGx2qLzoQ3scqz19GPQYxo0=/0x0/filters:format(jpeg)/pic8805857.jpg",
+  "img_boite": "https://cf.geekdo-images.com/vAkmq2hlwjLThP3MMrUE6Q__original/img/yjUh4ZOHHclkacy12hle0-1D_3I=/0x0/filters:format(jpeg)/pic8897949.jpg",
   "img_jeu": "",
   "bgg_id": 434906,
   "poids": 2.12,
@@ -5307,7 +5307,7 @@
   "univers": [
    "fantasy"
   ],
-  "img_mini": "https://cf.geekdo-images.com/sLSlzWRe8Ixnksqawkzb3Q__small/img/O9Kg90i8kSi8N2ndrOKXaTTrQXE=/fit-in/200x150/filters:strip_icc()/pic8805857.jpg"
+  "img_mini": "https://cf.geekdo-images.com/vAkmq2hlwjLThP3MMrUE6Q__small/img/bEwT2kMHQvAXdR9jYz0ebE2PeVs=/fit-in/200x150/filters:strip_icc()/pic8897949.jpg"
  },
  {
   "id": "terraforming-mars",
@@ -5332,7 +5332,7 @@
   ],
   "resume": "Des corporations rivalisent pour rendre Mars habitable : température, oxygène et océans à faire grimper, à coups de centaines de projets différents.",
   "tour": "Chaque génération, tu achètes des cartes Projet, puis à tour de rôle tu fais une ou deux actions : jouer un projet en payant en mégacrédits, poser une tuile (forêt, océan, ville), utiliser l'action d'une carte ou faire un projet standard. Tes productions (argent, acier, titane, plantes, énergie, chaleur) tombent à chaque génération. Faire progresser la température, l'oxygène ou les océans augmente ton score. Quand les trois sont au maximum, la partie s'arrête.",
-  "img_boite": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__original/img/thIqWDnH9utKuoKVEUqveDixprI=/0x0/filters:format(jpeg)/pic3536616.jpg",
+  "img_boite": "https://cf.geekdo-images.com/mKTW70r0zUW0HF3YdUp7mA__original/img/enUTo_c0CVnBbgA-8pYBVCeY5Kc=/0x0/filters:format(jpeg)/pic3481967.jpg",
   "img_jeu": "",
   "bgg_id": 167791,
   "poids": 3.27,
@@ -5344,7 +5344,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__small/img/BTxqxgYay5tHJfVoJ2NF5g43_gA=/fit-in/200x150/filters:strip_icc()/pic3536616.jpg"
+  "img_mini": "https://cf.geekdo-images.com/mKTW70r0zUW0HF3YdUp7mA__small/img/AfAT8dRZv0QfMMkdRGulskBr6m0=/fit-in/200x150/filters:strip_icc()/pic3481967.jpg"
  },
  {
   "id": "the-crew-la-quete-de-la-planete-nine",
@@ -5366,7 +5366,7 @@
   ],
   "resume": "Un jeu de plis coopératif : toute l'équipe gagne ou perd ensemble, sur une campagne de 50 missions dans l'espace, avec une communication très limitée.",
   "tour": "Chaque mission attribue des tâches : tel joueur doit remporter le pli contenant telle carte. On joue les plis normalement, mais on n'a pas le droit de parler de ses cartes, sauf une fois par mission pour en montrer une.",
-  "img_boite": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__original/img/Q-ZkgnuBu9OTBr7J3qnqPjqamAE=/0x0/filters:format(jpeg)/pic5687013.jpg",
+  "img_boite": "https://cf.geekdo-images.com/axbpGrZIGP7X6tf0oMsSFw__original/img/fqw5sfe4HLb2VtQL0Yf26PdTh0M=/0x0/filters:format(jpeg)/pic7582924.jpg",
   "img_jeu": "",
   "bgg_id": 284083,
   "poids": 1.97,
@@ -5377,7 +5377,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__small/img/et-fnuozyOdBOVL-5kSS3_7I8fw=/fit-in/200x150/filters:strip_icc()/pic5687013.jpg"
+  "img_mini": "https://cf.geekdo-images.com/axbpGrZIGP7X6tf0oMsSFw__small/img/5NpQj3rGJAbQ4u1StWkHnA0S_nQ=/fit-in/200x150/filters:strip_icc()/pic7582924.jpg"
  },
  {
   "id": "the-gang",
@@ -5398,7 +5398,7 @@
   ],
   "resume": "Un poker coopératif : la bande doit réussir ses casses en devinant l'ordre de force de ses mains, sans jamais montrer ses cartes.",
   "tour": "Comme au Texas Hold'em, chacun a 2 cartes en main et 5 cartes communes se révèlent en plusieurs étapes. À chaque étape, chacun prend un jeton étoilé qui indique où il pense se classer (1 étoile pour la main la plus faible), sans rien dire de ses cartes. À la fin, on révèle : si l'ordre est juste, le casse réussit. Trois casses réussis et c'est gagné, trois ratés et c'est perdu.",
-  "img_boite": "https://cf.geekdo-images.com/ydwU0FMlRVa6wt8tOu1tgg__original/img/RT9ajRhK-eHlBJgsksL9rJQHIuk=/0x0/filters:format(jpeg)/pic7962719.jpg",
+  "img_boite": "https://cf.geekdo-images.com/AwIPNXkQjD_C2DubN9g5Ug__original/img/xmsqz3InFlCSjB0ec5Zt37TDa94=/0x0/filters:format(jpeg)/pic8294781.jpg",
   "img_jeu": "",
   "bgg_id": 411567,
   "poids": 1.56,
@@ -5409,7 +5409,7 @@
   "univers": [
    "polar"
   ],
-  "img_mini": "https://cf.geekdo-images.com/ydwU0FMlRVa6wt8tOu1tgg__small/img/9hYAUB4S9PHAVvUoPEcaRm7jHIg=/fit-in/200x150/filters:strip_icc()/pic7962719.jpg"
+  "img_mini": "https://cf.geekdo-images.com/AwIPNXkQjD_C2DubN9g5Ug__small/img/xUDt95PUod3VURvD3PLwYnclZP4=/fit-in/200x150/filters:strip_icc()/pic8294781.jpg"
  },
  {
   "id": "the-mind",
@@ -5430,7 +5430,7 @@
   ],
   "resume": "Un jeu coopératif presque télépathique : poser des cartes dans l'ordre sans jamais se parler.",
   "tour": "Chacun reçoit autant de cartes (de 1 à 100) que le numéro du niveau. Sans parler ni faire de signe, il faut poser toutes les cartes au centre dans l'ordre croissant : on attend, on sent le moment, et on pose. Une erreur coûte une vie, les shurikens permettent de défausser la plus petite carte de chacun. Il faut franchir tous les niveaux.",
-  "img_boite": "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__original/img/8VjZEG278faO9JZwzce3v3EKssI=/0x0/filters:format(png)/pic3979766.png",
+  "img_boite": "https://cf.geekdo-images.com/WcG-6h23TpL5ubtflW7m3A__original/img/chZ3adNVLfEw15cep8OWooJHmOM=/0x0/filters:format(jpeg)/pic4136354.jpg",
   "img_jeu": "",
   "bgg_id": 244992,
   "poids": 1.07,
@@ -5440,7 +5440,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__small/img/PUrzEmTo5kOcK5BOb4cbOOcH86I=/fit-in/200x150/filters:strip_icc()/pic3979766.png"
+  "img_mini": "https://cf.geekdo-images.com/WcG-6h23TpL5ubtflW7m3A__small/img/lUFvfAaHEHyPAA-ydd-pGXcX0E0=/fit-in/200x150/filters:strip_icc()/pic4136354.jpg"
  },
  {
   "id": "tichu",
@@ -5462,7 +5462,7 @@
   ],
   "resume": "Un grand classique de cartes en équipes, entre bridge et président : il faut se débarrasser de ses cartes en premier et annoncer ses ambitions.",
   "tour": "Deux équipes de deux. Chacun reçoit 14 cartes et en donne une à chacun des trois autres. On pose ensuite des combinaisons (simple, paire, suite, brelan, full…) plus fortes que la précédente, ou on passe ; les bombes peuvent interrompre à tout moment. Annoncer « Tichu » avant sa première carte, c'est parier qu'on finira premier : 100 points gagnés ou perdus. Le Dragon, le Phénix, le Chien et le Mah-jong pimentent tout. Première équipe à 1 000 points.",
-  "img_boite": "https://cf.geekdo-images.com/gz8_8iYP2SSGVAxpp7CwLg__original/img/9ULfNvkyu0k1m0d63-Mk0k5e0MA=/0x0/filters:format(png)/pic5854968.png",
+  "img_boite": "https://cf.geekdo-images.com/xNjgIMdpcTeZdV_AEk6gSA__original/img/WIqNglmUcUcNRP9xTvNLHDenDUQ=/0x0/filters:format(jpeg)/pic6222031.jpg",
   "img_jeu": "",
   "bgg_id": 215,
   "poids": 2.34,
@@ -5473,7 +5473,7 @@
   "univers": [
    "asie"
   ],
-  "img_mini": "https://cf.geekdo-images.com/gz8_8iYP2SSGVAxpp7CwLg__small/img/5jkPnPGk5LWNzuW5GANPDLa4ZRA=/fit-in/200x150/filters:strip_icc()/pic5854968.png"
+  "img_mini": "https://cf.geekdo-images.com/xNjgIMdpcTeZdV_AEk6gSA__small/img/2kZT-VVsZUTzeolV2EXdAVVxHHM=/fit-in/200x150/filters:strip_icc()/pic6222031.jpg"
  },
  {
   "id": "tiny-epic-dinosaurs",
@@ -5496,7 +5496,7 @@
   ],
   "resume": "Chacun gère son ranch de dinosaures dans une toute petite boîte bien remplie : enclos, nourriture et contrats.",
   "tour": "Chaque manche, tu places tes ouvriers sur le plateau pour récolter de la nourriture, acheter des enclos, des améliorations ou de nouveaux dinosaures, et remplir des contrats. Tu organises tes enclos pour que les dinosaures s'y reproduisent, à condition de pouvoir tous les nourrir en fin de manche.",
-  "img_boite": "https://cf.geekdo-images.com/iHH85cDgyfTdoM4BQddhKw__original/img/lVcNkceUfMA8pf1bLPnjJOp0mYE=/0x0/filters:format(jpeg)/pic4995784.jpg",
+  "img_boite": "https://cf.geekdo-images.com/kEsGffnUUyykn5ZUJZ8EqA__original/img/22nJ_fZ_tgS-m-OhNmxsC1dlmVo=/0x0/filters:format(jpeg)/pic6957346.jpg",
   "img_jeu": "",
   "bgg_id": 291508,
   "poids": 2.64,
@@ -5506,7 +5506,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/iHH85cDgyfTdoM4BQddhKw__small/img/3Gp_7vSRpXHkaZqJhNeUQthcOeQ=/fit-in/200x150/filters:strip_icc()/pic4995784.jpg"
+  "img_mini": "https://cf.geekdo-images.com/kEsGffnUUyykn5ZUJZ8EqA__small/img/DeyjTe3y5_9hXWO5X8V9zogkhbM=/fit-in/200x150/filters:strip_icc()/pic6957346.jpg"
  },
  {
   "id": "top-ten",
@@ -5528,7 +5528,7 @@
   ],
   "resume": "Un jeu d'ambiance coopératif où il faut classer les réponses des autres sur une échelle de 1 à 10.",
   "tour": "Chacun reçoit en secret un numéro de 1 à 10. Le capitaine lit un thème, par exemple « ce que tu crierais en marchant sur un Lego, du moins grave au plus grave ». Chacun répond à voix haute en fonction de son numéro, puis le capitaine doit retrouver l'ordre. Chaque erreur coûte des cœurs à toute l'équipe.",
-  "img_boite": "https://cf.geekdo-images.com/0LVOOyXtNNyFhyj7tFaKCQ__original/img/P8h6npX36CQrxXua-8UWYocpc44=/0x0/filters:format(jpeg)/pic5212719.jpg",
+  "img_boite": "https://cf.geekdo-images.com/_CcKyCeyzZ93iUNhYZQStQ__original/img/cm-oOgQ_UMOkUNTZA06utcd0URk=/0x0/filters:format(jpeg)/pic7076974.jpg",
   "img_jeu": "",
   "bgg_id": 300905,
   "poids": 1.08,
@@ -5538,7 +5538,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/0LVOOyXtNNyFhyj7tFaKCQ__small/img/a-klyIgrojswCIe3KKOmJrCOgOw=/fit-in/200x150/filters:strip_icc()/pic5212719.jpg"
+  "img_mini": "https://cf.geekdo-images.com/_CcKyCeyzZ93iUNhYZQStQ__small/img/X0GUFV3RPETdrEoTkMIkpv9ye0A=/fit-in/200x150/filters:strip_icc()/pic7076974.jpg"
  },
  {
   "id": "toy-battle",
@@ -5591,7 +5591,7 @@
   ],
   "resume": "Un roll & write de montagne : on trace son itinéraire en reliant des nombres pour atteindre les sommets.",
   "tour": "Tout le monde joue en même temps. On lance deux dés et chacun choisit un résultat possible (l'un ou l'autre dé, la somme, la différence, le produit…) pour l'écrire sur un emplacement de sa montagne. Il faut former des chaînes de nombres qui se suivent et des groupes de nombres identiques, sans se retrouver bloqué. Les sommets et les zones complétées rapportent des points.",
-  "img_boite": "https://cf.geekdo-images.com/Dk-J77g7K25I1uepIUbLCg__original/img/fAp_kut60aWFl1QIkehGBJiLLmk=/0x0/filters:format(png)/pic6671262.png",
+  "img_boite": "https://cf.geekdo-images.com/ijeyBr4Z1TWHP7tQEbcPtQ__original/img/vAL3PZfxJj4SdO6Va4l-wQ_Yn_k=/0x0/filters:format(jpeg)/pic5649188.jpg",
   "img_jeu": "",
   "bgg_id": 303672,
   "poids": 1.45,
@@ -5602,7 +5602,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/Dk-J77g7K25I1uepIUbLCg__small/img/SLsXvENZs0NL79-vcXHOKtqBJBY=/fit-in/200x150/filters:strip_icc()/pic6671262.png"
+  "img_mini": "https://cf.geekdo-images.com/ijeyBr4Z1TWHP7tQEbcPtQ__small/img/e56Zvt_EMTzJSmUHG9b5GX0V9Yw=/fit-in/200x150/filters:strip_icc()/pic5649188.jpg"
  },
  {
   "id": "tres-fute",
@@ -5623,7 +5623,7 @@
   ],
   "resume": "Le roll & write des combos : chaque case cochée peut déclencher un bonus, qui en déclenche un autre…",
   "tour": "Le joueur actif lance six dés de couleur, en garde un et l'inscrit dans la zone de sa couleur, puis relance les autres, trois fois au maximum. Les dés plus faibles que celui gardé vont sur le plateau d'argent, où les autres joueurs pourront en prendre un. Chaque zone de couleur a ses règles et ses bonus, qui s'enchaînent en cascade.",
-  "img_boite": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__original/img/e4QJiofBkd18ZffIURPyqNWrhxk=/0x0/filters:format(jpeg)/pic8014078.jpg",
+  "img_boite": "https://cf.geekdo-images.com/fNxsMDa4Ss5xe2_cxNSKyw__original/img/tDk3sIfUcWSdlVOueiFb8MZF_t4=/0x0/filters:format(jpeg)/pic4136365.jpg",
   "img_jeu": "",
   "bgg_id": 244522,
   "poids": 1.85,
@@ -5634,7 +5634,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__small/img/mOfaidSnvnq2gHEQuAsYTLyIQQQ=/fit-in/200x150/filters:strip_icc()/pic8014078.jpg"
+  "img_mini": "https://cf.geekdo-images.com/fNxsMDa4Ss5xe2_cxNSKyw__small/img/B_tHS7shT7VQ0rkdlOjCsygSE_k=/fit-in/200x150/filters:strip_icc()/pic4136365.jpg"
  },
  {
   "id": "trio",
@@ -5656,7 +5656,7 @@
   ],
   "resume": "Un petit jeu de mémoire et de déduction : trouver trois cartes identiques en fouillant les mains des autres.",
   "tour": "Des cartes de 1 à 12 sont réparties entre les mains des joueurs et le centre, face cachée. À ton tour, tu révèles des cartes : demander à un joueur sa plus petite ou sa plus grande carte, ou retourner une carte du centre. Tant que les cartes révélées sont identiques, tu continues ; sinon elles retournent à leur place. Trois cartes identiques font un trio. Trois trios, ou le trio de 7, et c'est gagné.",
-  "img_boite": "https://cf.geekdo-images.com/d9F0ZDqcN3J7J92WckyraQ__original/img/3OAIArHm3Z_j5bAJeJlU5LKQie0=/0x0/filters:format(jpeg)/pic7605785.jpg",
+  "img_boite": "https://cf.geekdo-images.com/f3fEwkZMt1HwZSLD1RK0lw__original/img/dLug55hhmyP8yHPuyZNjU5rPm8w=/0x0/filters:format(png)/pic7387323.png",
   "img_jeu": "",
   "bgg_id": 352515,
   "poids": 1.08,
@@ -5666,7 +5666,7 @@
   "univers": [
    "abstrait"
   ],
-  "img_mini": "https://cf.geekdo-images.com/d9F0ZDqcN3J7J92WckyraQ__small/img/8d663Cj-RQy8pA8gZOcO80xYI5I=/fit-in/200x150/filters:strip_icc()/pic7605785.jpg"
+  "img_mini": "https://cf.geekdo-images.com/f3fEwkZMt1HwZSLD1RK0lw__small/img/R3ZiDSE8W9KrG46dR0oSRhtnuco=/fit-in/200x150/filters:strip_icc()/pic7387323.png"
  },
  {
   "id": "ttmc-tu-te-mets-combien",
@@ -5726,7 +5726,7 @@
   ],
   "resume": "Un jeu de rôles cachés pour grands groupes, réparti dans deux pièces : les Bleus protègent le Président, les Rouges veulent le faire sauter.",
   "tour": "Les joueurs sont répartis dans deux pièces. Pendant chaque manche chronométrée, on discute, on montre sa couleur ou sa carte à qui on veut, et chaque pièce élit un chef. En fin de manche, les chefs échangent des otages entre les pièces. Après la dernière manche, si le Président et le Poseur de bombe sont dans la même pièce, les Rouges gagnent ; sinon, ce sont les Bleus.",
-  "img_boite": "https://cf.geekdo-images.com/jmf0M01DsReKLByori6OGg__original/img/GwiB4vBd89GU_aF57BGP-QBnQQc=/0x0/filters:format(png)/pic2335221.png",
+  "img_boite": "https://cf.geekdo-images.com/diInu7D-Ux0Qw2PAt3YpAw__original/img/iAB2PoSOVvcNanBdv284TkP0LMs=/0x0/filters:format(png)/pic7416691.png",
   "img_jeu": "",
   "bgg_id": 134352,
   "poids": 1.48,
@@ -5737,7 +5737,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/jmf0M01DsReKLByori6OGg__small/img/L5WTzC1_QyuIddhi248RG5hYVvc=/fit-in/200x150/filters:strip_icc()/pic2335221.png"
+  "img_mini": "https://cf.geekdo-images.com/diInu7D-Ux0Qw2PAt3YpAw__small/img/G2sXNvaX-ElYSfrkK01hjONNetU=/fit-in/200x150/filters:strip_icc()/pic7416691.png"
  },
  {
   "id": "under-falling-skies",
@@ -5758,7 +5758,7 @@
   ],
   "resume": "Un jeu solo : des vaisseaux extraterrestres descendent sur la ville, et il faut tenir assez longtemps pour trouver l'arme qui les arrêtera. Campagne incluse.",
   "tour": "Chaque manche, tu lances tes dés et tu les places dans les salles de ta base souterraine pour produire énergie, recherche et robots, ou pour tirer sur les vaisseaux. Plus la valeur d'un dé est haute, plus l'action est forte… mais plus les vaisseaux de sa colonne descendent vite. Il faut boucler la recherche avant que la ville ne soit détruite.",
-  "img_boite": "https://cf.geekdo-images.com/ecO5eAd3RkctQ0-Tbqv37Q__original/img/eVUBGX1Hjp91YAlj3XJtRQ3y444=/0x0/filters:format(jpeg)/pic5428723.jpg",
+  "img_boite": "https://cf.geekdo-images.com/IQhz1zTNbi3wSbuLUjMLLQ__original/img/FUpDaxlVtcX3RNS1aPcUJrer0yA=/0x0/filters:format(jpeg)/pic6115082.jpg",
   "img_jeu": "",
   "bgg_id": 306735,
   "poids": 2.4,
@@ -5769,7 +5769,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/ecO5eAd3RkctQ0-Tbqv37Q__small/img/uxrJLWxvi-f8CGbDpxQBStzvGes=/fit-in/200x150/filters:strip_icc()/pic5428723.jpg"
+  "img_mini": "https://cf.geekdo-images.com/IQhz1zTNbi3wSbuLUjMLLQ__small/img/px3923s3-FJhGOhNY1a0g9VDuqE=/fit-in/200x150/filters:strip_icc()/pic6115082.jpg"
  },
  {
   "id": "unlock",
@@ -5869,7 +5869,7 @@
   ],
   "resume": "Une course cycliste d'animaux signée Reiner Knizia, en plusieurs étapes, où il faut se débarrasser de ses cartes au bon moment.",
   "tour": "À ton tour, tu poses une combinaison de cartes plus forte que celle d'avant, ou tu passes. Le premier à vider sa main remporte l'étape. On enchaîne plusieurs étapes et on additionne les résultats.",
-  "img_boite": "https://cf.geekdo-images.com/7tlMeA9OW0mji7Zi1NgGBw__original/img/K577aAjVGlUmYrIOp4RP0c-uBy8=/0x0/filters:format(png)/pic6903022.png",
+  "img_boite": "https://cf.geekdo-images.com/45iCUFVZdZMqfKbDxGMNow__original/img/57C5smCk3AQYnb7CRlx29hsSfxs=/0x0/filters:format(jpeg)/pic8712689.jpg",
   "img_jeu": "",
   "bgg_id": 323262,
   "poids": 1.18,
@@ -5880,7 +5880,7 @@
    "nature",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/7tlMeA9OW0mji7Zi1NgGBw__small/img/DbmnH-L8xMtudu6IWhqxGxk4H28=/fit-in/200x150/filters:strip_icc()/pic6903022.png"
+  "img_mini": "https://cf.geekdo-images.com/45iCUFVZdZMqfKbDxGMNow__small/img/9n0xdMxc1Js6sziaccGM3-IE8Zw=/fit-in/200x150/filters:strip_icc()/pic8712689.jpg"
  },
  {
   "id": "villainous",
@@ -5911,7 +5911,7 @@
   ],
   "resume": "Chacun incarne un méchant Disney avec son propre objectif à accomplir, pendant que les autres lui envoient des héros dans les pattes.",
   "tour": "Chaque méchant a son objectif (Ursula doit récupérer la couronne, Jafar contrôler le Génie…). À ton tour, tu déplaces ton méchant dans un lieu de son royaume et tu fais les actions indiquées : gagner du pouvoir, jouer des cartes, déplacer des objets, vaincre un héros. Tu peux aussi piocher des cartes Destin pour placer un héros gênant chez un adversaire. Le premier à remplir son objectif gagne.",
-  "img_boite": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__original/img/XHykA7cqZ0F4tYiKXw095TvHRno=/0x0/filters:format(jpeg)/pic4216110.jpg",
+  "img_boite": "https://cf.geekdo-images.com/mrxk7aKgWx25hGTQMgbqqw__original/img/5EFCWpZlo3HZ5OZ2zdyBzrw9ivc=/0x0/filters:format(jpeg)/pic5242441.jpg",
   "img_jeu": "",
   "bgg_id": 256382,
   "poids": 2.48,
@@ -5922,7 +5922,7 @@
   "univers": [
    "licence"
   ],
-  "img_mini": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__small/img/8tU6KCVSI5dlcibYTT6mq3K9ljk=/fit-in/200x150/filters:strip_icc()/pic4216110.jpg"
+  "img_mini": "https://cf.geekdo-images.com/mrxk7aKgWx25hGTQMgbqqw__small/img/i46TbzgAcQ8vmAhDI_H05d_o2uo=/fit-in/200x150/filters:strip_icc()/pic5242441.jpg"
  },
  {
   "id": "visite-royale",
@@ -6006,7 +6006,7 @@
   ],
   "resume": "Un flip & write en campagne de 8 aventures sur la Lune, chacune avec sa propre feuille et ses règles, et une histoire qui continue d'une partie à l'autre.",
   "tour": "Chaque tour, on retourne trois paires de cartes (un nombre et une action) et chacun en choisit une : on inscrit le nombre sur sa feuille selon les règles de l'aventure en cours et on applique l'action. Chaque aventure renouvelle les contraintes et les façons de marquer.",
-  "img_boite": "https://cf.geekdo-images.com/eCdiHCB9OobumwaGl4dbOQ__original/img/U4DY7_OUE1XI1m1Fi0iubbf2sEI=/0x0/filters:format(png)/pic6204967.png",
+  "img_boite": "https://cf.geekdo-images.com/am4WEPCjZ_UCUrT3CTLkBg__original/img/jRpqN7jdWJiGlHr27dlFlNT2Hyg=/0x0/filters:format(png)/pic6205557.png",
   "img_jeu": "",
   "bgg_id": 339789,
   "poids": 2.46,
@@ -6017,7 +6017,7 @@
   "univers": [
    "sf"
   ],
-  "img_mini": "https://cf.geekdo-images.com/eCdiHCB9OobumwaGl4dbOQ__small/img/dyaAIesMyeQWUoLRA25Dj9MhruI=/fit-in/200x150/filters:strip_icc()/pic6204967.png"
+  "img_mini": "https://cf.geekdo-images.com/am4WEPCjZ_UCUrT3CTLkBg__small/img/VfW_IucsG197nIJV7hFxpAchSBE=/fit-in/200x150/filters:strip_icc()/pic6205557.png"
  },
  {
   "id": "welcome-to-your-perfect-home",
@@ -6038,7 +6038,7 @@
   ],
   "resume": "Un flip & write dans une banlieue américaine des années 50 : on numérote ses maisons et on aménage son quartier.",
   "tour": "On retourne trois paires de cartes (un numéro de maison et un effet). Tout le monde en choisit une et inscrit le numéro dans une maison de sa rue, en ordre croissant. L'effet permet d'ajouter une piscine, un parc, une clôture, ou de modifier un numéro… Il faut remplir les plans de lotissement avant les autres.",
-  "img_boite": "https://cf.geekdo-images.com/g4XmxyKhNVdhC3QPd1purQ__original/img/pb6XFQZFUNOr6OPysOHB3usVDFk=/0x0/filters:format(jpeg)/pic3761012.jpg",
+  "img_boite": "https://cf.geekdo-images.com/JmwnPcuDHyufoEpVtAY8Iw__original/img/nYyM7rr6ReG1ZNixNaL2r1J3-u8=/0x0/filters:format(jpeg)/pic8615386.jpg",
   "img_jeu": "",
   "bgg_id": 233867,
   "poids": 1.85,
@@ -6048,7 +6048,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/g4XmxyKhNVdhC3QPd1purQ__small/img/e3bCyIvM1IOGFYnKGj2jIn5mbKY=/fit-in/200x150/filters:strip_icc()/pic3761012.jpg"
+  "img_mini": "https://cf.geekdo-images.com/JmwnPcuDHyufoEpVtAY8Iw__small/img/qormHfjegCHDGSZMV8erQ9SwMFo=/fit-in/200x150/filters:strip_icc()/pic8615386.jpg"
  },
  {
   "id": "wonder-book",
