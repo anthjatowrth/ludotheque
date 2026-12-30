@@ -80,7 +80,9 @@ def match(titre, alias, pages):
             if not ptoks: continue
             hit = sum(1 for t in toks if t in ptoks) / len(toks)
             if hit < (1 if len(toks) <= 2 else 0.75): continue
-            extra = len([t for t in ptoks if t not in toks and t not in ("fr", "en", "jeu", "jeux", "game", "games", "produit", "product", "products", "boutique", "shop")])
+            segs = [x for x in urllib.parse.urlparse(p).path.split("/") if x]
+            dossier = set(norm(segs[-2]).split()) if len(segs) >= 2 else set()
+            extra = len([t for t in ptoks if t not in toks and not t.isdigit() and t not in dossier and t not in ("fr", "en", "jeu", "jeux", "game", "games", "produit", "product", "products", "boutique", "shop", "vf")])
             score = hit * 10 - extra * 0.8 - (3 if re.search(r"/(en|de|es|it|nl)/", p) else 0) + (1 if re.search(r"/(jeux?|games?|produits?|products?)/", p) else 0)
             if re.search(r"(extension|expansion|promo|news|actu|blog|regle|rule|faq|tutoriel|video|occasion|bargain|bundle|tapis|playmat|sleeve|insert|goodies|accessoire|protege|deluxe|kickstarter|collector)", path): score -= 4
             if score > bscore: best, bscore = p, score
@@ -96,9 +98,10 @@ def images(page_html, page_url):
     out, vus = [], set()
     for c in cands:
         u = urllib.parse.urljoin(page_url, html.unescape(c))
+        u = re.sub(r"-(small|medium|home|cart|thickbox|default|category)_default", "-large_default", u)
         if BAD.search(u): continue
         if re.search(r"-(\d{2,3})x(\d{2,3})\.(jpe?g|png|webp)", u): continue  # vignettes WordPress
-        cle = re.sub(r"(-\d+x\d+|-scaled|_\d+x\d+)", "", urllib.parse.urlparse(u).path.rsplit("/", 1)[-1].lower())
+        cle = re.sub(r"(-\d+x\d+|-scaled|_\d+x\d+)", "", urllib.parse.urlparse(u).path.lower())
         if cle in vus: continue
         vus.add(cle); out.append(u)
     return out
