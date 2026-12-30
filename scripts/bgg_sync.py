@@ -3,7 +3,8 @@
 Lit le token dans la variable d'environnement BGG_TOKEN (secret GitHub, jamais dans le dépôt).
 Écrit data/bgg.json (données BGG par jeu) et data/bgg_report.md (rapport à relire).
 Corrections manuelles : data/bgg_ids.json -> {"id-du-jeu": 12345} pour forcer une fiche,
-{"id-du-jeu": null} pour l'ignorer, ou {"id-du-jeu": "nom anglais"} pour changer la recherche.
+{"id-du-jeu": null} pour l'ignorer, ou {"id-du-jeu": "nom anglais"} pour changer la recherche,
+{"id-du-jeu": {"id": 12345, "version": 678}} pour imposer aussi l'édition (image de boîte).
 """
 import json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
@@ -79,7 +80,8 @@ def things(ids):
                 if not img:
                     continue
                 vn = v.find("name")
-                versions.append({"nom": vn.get("value") if vn is not None else "", "annee": val(v, "yearpublished"),
+                versions.append({"id": int(v.get("id")), "nom": vn.get("value") if vn is not None else "", "annee": val(v, "yearpublished"),
+                                 "editeurs": [l.get("value") for l in v.findall("link") if l.get("type") == "boardgamepublisher"],
                                  "langues": langs, "image": img, "miniature": (v.findtext("thumbnail") or "").strip() or None})
             names = [n.get("value") for n in it.findall("name")]
             primary = next((n.get("value") for n in it.findall("name") if n.get("type") == "primary"), names[0] if names else "")
@@ -101,7 +103,11 @@ def things(ids):
 def main():
     jeux = json.load(open("data/jeux.json", encoding="utf-8"))
     forced = json.load(open("data/bgg_ids.json", encoding="utf-8")) if os.path.exists("data/bgg_ids.json") else {}
-    cands = {}
+    cands, vforce = {}, {}
+    for k, v in list(forced.items()):
+        if isinstance(v, dict):
+            vforce[k] = v.get("version")
+            forced[k] = v["id"]
     for g in jeux:
         if g["id"] in forced and not isinstance(forced[g["id"]], str):
             cands[g["id"]] = [str(forced[g["id"]])] if forced[g["id"]] else []
@@ -137,8 +143,9 @@ def main():
         fr = best.pop("versions_fr", [])
         for o in opts: o.pop("versions_fr", None)
         if fr:
-            fr.sort(key=lambda v: (sim(g["titre"], v["nom"]) + (0.3 if v["langues"] == ["French"] else 0), v["annee"] or 0), reverse=True)
+            fr.sort(key=lambda v: (v["id"] == vforce.get(g["id"]), sim(g["titre"], v["nom"]) + (0.3 if v["langues"] == ["French"] else 0), v["annee"] or 0), reverse=True)
             best["image_fr"], best["miniature_fr"], best["version_fr"] = fr[0]["image"], fr[0]["miniature"], f"{fr[0]['nom']} ({fr[0]['annee']})"
+            best["editeurs_fr"] = fr[0]["editeurs"]
         res[g["id"]] = {**best, "confiance": conf, "autres": [{"bgg_id": o["bgg_id"], "nom": o["nom"], "annee": o["annee"], "votes": o["votes"]} for o in opts[1:7]]}
         ecarts = []
         if best["joueurs"] != g.get("joueurs"): ecarts.append(f"joueurs {g.get('joueurs')} → {best['joueurs']}")
