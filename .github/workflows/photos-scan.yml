@@ -8,6 +8,9 @@ on:
       candidats:
         description: "sites séparés par des virgules : liste les pages candidates sans rien télécharger"
         required: false
+      devine:
+        description: "1 = deviner les adresses des fiches Esprit Jeu"
+        required: false
       boutique:
         description: "site de boutique à utiliser à la place des éditeurs (ex. https://www.philibertnet.com)"
         required: false
@@ -26,6 +29,7 @@ jobs:
           JEUX: ${{ github.event.inputs.jeux }}
           BOUTIQUE: ${{ github.event.inputs.boutique }}
           CANDIDATS: ${{ github.event.inputs.candidats }}
+          DEVINE: ${{ github.event.inputs.devine }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"

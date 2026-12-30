@@ -110,6 +110,26 @@ def images(page_html, page_url):
         vus.add(cle); out.append(u)
     return out
 
+def deviner(g, base, prefixes):
+    """Essaie des adresses de fiche plausibles sur une boutique ; renvoie la première qui répond et parle du jeu."""
+    variantes = [g["titre"]] + list(g.get("alias") or [])
+    variantes += [re.split(r"\s[:(]", v)[0] for v in variantes]
+    slugs = list(dict.fromkeys(norm(v).replace(" ", "-") for v in variantes if norm(v)))
+    toks = [t for t in norm(g["titre"]).split() if len(t) >= 4 and t not in STOP] or norm(g["titre"]).split()
+    for sl in slugs:
+        for pre in prefixes:
+            u = f"{base}/{pre}{sl}.html"
+            if not allowed(u): continue
+            try:
+                data, fin = fetch(u, 20)
+            except Exception:
+                continue
+            titre = re.search(r"<title>(.*?)</title>", data.decode("utf-8", "ignore"), re.S | re.I)
+            if titre and any(t in norm(html.unescape(titre.group(1))) for t in toks):
+                return fin
+            time.sleep(0.3)
+    return None
+
 def candidats():
     jeux = json.load(open("data/jeux.json", encoding="utf-8"))
     sites = os.environ["CANDIDATS"].split(",")
@@ -138,10 +158,13 @@ def main():
     for g in jeux:
         if g.get("photos"): continue
         if cible and g["id"] not in cible: continue
-        if g["id"] in deja and g["id"] not in manuel and not boutique: continue
+        if g["id"] in deja and g["id"] not in manuel and not boutique and not os.environ.get("DEVINE"): continue
         eds = [e for e in (g.get("editeur") or "").split(", ") if e in sites]
         page = None
-        if boutique and g["id"] not in manuel:
+        if os.environ.get("DEVINE") and g["id"] not in manuel:
+            page = deviner(g, "https://www.espritjeu.com", ["", "jeux-de-strategie/", "jeux-d-ambiance/", "jeu-d-ambiance/", "jeux-ambiance/", "jeu-de-societe/", "jeux-de-societe/", "jeu-de-strategie/", "jeux-enfants/", "jeux-de-cartes/"])
+            credit, eds = "", []
+        elif boutique and g["id"] not in manuel:
             if boutique not in cache_pages:
                 cache_pages[boutique] = sitemap_urls(boutique)
                 print(boutique, len(cache_pages[boutique]), "pages", flush=True)
@@ -169,7 +192,7 @@ def main():
         n = 0
         toks = [t for t in norm(g["titre"] + " " + " ".join(g.get("alias") or [])).split() if len(t) >= 4 and t not in STOP]
         for u in images(data.decode("utf-8", "ignore"), finale):
-            if (boutique or re.search(r"(philibert|espritjeu|ludum|play-in)", page)) and toks and not any(t in norm(urllib.parse.unquote(u)) for t in toks): continue
+            if (boutique or os.environ.get("DEVINE") or re.search(r"(philibert|espritjeu|ludum|play-in)", page)) and toks and not any(t in norm(urllib.parse.unquote(u)) for t in toks): continue
             if n >= MAX_PAR_JEU: break
             if u in log: continue
             try:
