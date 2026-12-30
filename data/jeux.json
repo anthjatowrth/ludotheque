@@ -296,17 +296,17 @@
   ],
   "resume": "Le grand classique du placement d'ouvriers : on développe sa ferme au XVIIe siècle en labourant, semant, élevant des animaux et agrandissant sa maison, tout en nourrissant sa famille.",
   "tour": "La partie dure 14 manches, et chaque manche ajoute une nouvelle action au plateau. Chacun à son tour, on place un membre de sa famille sur une case libre : prendre du bois, de l'argile ou de la nourriture, labourer, semer, poser des clôtures, agrandir la maison, ou faire un enfant, qui deviendra un ouvrier de plus. Une case prise est bloquée pour les autres. À certaines manches, c'est la moisson : il faut nourrir toute la famille, sinon on prend des cartes Mendicité. À la fin, on marque des points pour une ferme variée et bien remplie.",
-  "img_boite": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__original/img/KSsKQCdlG81GGpkgyzYyHPCzAHc=/0x0/filters:format(jpeg)/pic4893612.jpg",
-  "bgg_id": null,
-  "poids": 3.64,
+  "img_boite": "https://cf.geekdo-images.com/ST4zJgwd90H6aiTe32L5Bg__original/img/EdFrixMA5cN0YJUlneY9Pstgi2k=/0x0/filters:format(jpeg)/pic3982380.jpg",
+  "bgg_id": 200680,
+  "poids": 3.45,
   "mecaniques": [
    "placement"
   ],
   "univers": [
    "historique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__small/img/t-LF9HLkpzgsxjnFnBJxjKZjf6Y=/fit-in/200x150/filters:strip_icc()/pic4893612.jpg",
-  "editeur": "Filosofia Éditions",
+  "img_mini": "https://cf.geekdo-images.com/ST4zJgwd90H6aiTe32L5Bg__small/img/1Os9CHftApB-EszPdDRqvDHje4w=/fit-in/200x150/filters:strip_icc()/pic3982380.jpg",
+  "editeur": "Funforge",
   "photos": [
    {
     "src": "img/jeux/agricola-2.jpg",
@@ -1440,7 +1440,7 @@
   ],
   "resume": "Un cousin de Dixit avec un intrus : un joueur ne connaît pas le mot et doit faire comme si.",
   "tour": "Le joueur actif choisit un mot et le donne à tout le monde, sauf à un joueur : le Conspirateur. Chacun pose deux cartes illustrées en lien avec le mot, le Conspirateur improvise. Puis chacun explique ses choix et on vote pour démasquer l'intrus.",
-  "img_boite": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__original/img/WpTZVK2UO2otI7CcmBlPh1S8T4A=/0x0/filters:format(jpeg)/pic8328767.jpg",
+  "img_boite": "https://cf.geekdo-images.com/0cgi6KzYEtENHa256yCbJQ__original/img/TKmIP9u1tPmdQi0avkNMb8YvnOc=/0x0/filters:format(jpeg)/pic4270132.jpg",
   "bgg_id": 256788,
   "poids": 1.23,
   "mecaniques": [
@@ -1450,8 +1450,8 @@
   "univers": [
    "art"
   ],
-  "img_mini": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__small/img/-nqX58NgJ_th5TM20xu6OLzsh90=/fit-in/200x150/filters:strip_icc()/pic8328767.jpg",
-  "editeur": "Blackrock Games, IGAMES",
+  "img_mini": "https://cf.geekdo-images.com/0cgi6KzYEtENHa256yCbJQ__small/img/D3sJ3NPBl0hM-B9j9YPoJ2QGfAw=/fit-in/200x150/filters:strip_icc()/pic4270132.jpg",
+  "editeur": "IGAMES",
   "photos": [
    {
     "src": "img/jeux/detective-club-2.jpg",
@@ -1757,7 +1757,7 @@
   ],
   "resume": "Le jeu qui a lancé le deckbuilding : tout le monde part du même petit paquet de cartes et l'améliore pour bâtir le royaume le plus riche.",
   "tour": "Ton tour suit toujours le même ordre : Action (tu joues une carte Action), Achat (tu dépenses l'or de tes Trésors pour acheter une carte, qui part dans ta défausse), puis Ajustement (tu défausses tout et tu repioches 5 cartes). Les cartes Action donnent des actions, des achats ou des cartes en plus. Le piège : les cartes Victoire rapportent des points mais encombrent ton paquet. Les 10 piles de cartes Royaume changent à chaque partie.",
-  "img_boite": "img/jeux/dominion-boite.jpg",
+  "img_boite": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__original/img/zeniBsnCPxVQmoPYZE2nKfVXBSA=/0x0/filters:format(jpeg)/pic9758723.jpg",
   "bgg_id": 209418,
   "poids": 2.18,
   "mecaniques": [
@@ -1767,7 +1767,7 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "img/jeux/dominion-boite.jpg",
+  "img_mini": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__small/img/N4mZgsxogKvdmr9zz0XJ4i_5jyY=/fit-in/200x150/filters:strip_icc()/pic9758723.jpg",
   "editeur": "Rio Grande Games",
   "photos": [
    {
@@ -2824,7 +2824,7 @@
   ],
   "resume": "Un stop ou encore de Reiner Knizia au Far West : on pioche pour accumuler du butin et on vole celui des autres.",
   "tour": "À ton tour, tu mets d'abord à l'abri les cartes encore devant toi : elles sont gagnées. Puis tu révèles des cartes une par une, et chaque carte te permet de voler chez les autres toutes les cartes visibles de même valeur. Mais si tu tires une valeur que tu as déjà devant toi, tu perds tout ce que tu viens de révéler. Quand la pioche est vide, on compte les points.",
-  "img_boite": "img/jeux/hit-boite.jpg",
+  "img_boite": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__original/img/wYBSeCkF_KgDJ_b6PkfdQGI_E0s=/0x0/filters:format(jpeg)/pic6558215.jpg",
   "bgg_id": 278903,
   "poids": 1.1,
   "mecaniques": [
@@ -2834,7 +2834,7 @@
    "western",
    "humour"
   ],
-  "img_mini": "img/jeux/hit-boite.jpg",
+  "img_mini": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__small/img/lEYkrVKIJK2Z3RvSsOIZznlItsI=/fit-in/200x150/filters:strip_icc()/pic6558215.jpg",
   "editeur": "",
   "photos": [
    {
@@ -4379,7 +4379,7 @@
   ],
   "resume": "Un jeu d'ambiance en équipes où il faut retrouver les suggestions automatiques des moteurs de recherche. Pour gagner, il faut penser comme Internet.",
   "tour": "Un arbitre lit le début d'une recherche internet, par exemple « Comment faire semblant de… », et les deux équipes ont 40 secondes pour retrouver les suggestions automatiques qu'affichent les moteurs de recherche. Chaque bonne réponse rapporte des points.",
-  "img_boite": "img/jeux/mes-amis-sont-boite.jpg",
+  "img_boite": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__original/img/oWuNfs24wHrpZE0x5G71oIhqvWA=/0x0/filters:format(jpeg)/pic6432311.jpg",
   "bgg_id": 348517,
   "poids": 1.0,
   "mecaniques": [
@@ -4388,7 +4388,7 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "img/jeux/mes-amis-sont-boite.jpg",
+  "img_mini": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__small/img/sPKcbFG6tGEuhackNWCzfU6Ltz8=/fit-in/200x150/filters:strip_icc()/pic6432311.jpg",
   "editeur": "",
   "photos": [
    {
@@ -5962,7 +5962,7 @@
   ],
   "resume": "Le vicomte Shadow est mort et le coupable est parmi vous… et ce rôle change de main en cours de partie. Entre Love Letter et Loups-Garous pour une nuit.",
   "tour": "À ton tour, tu joues une carte devant toi : Détective, Complice, Alibi, Shérif… Certaines cartes permettent de mentir, de faire défausser ou d'échanger des cartes, y compris celle du Coupable, qui passe ainsi de main en main. On n'appartient vraiment à un camp qu'une fois sa carte rôle posée. Le Coupable ne peut se jouer qu'en dernière carte, et sa révélation termine la manche. Premier à 5 points.",
-  "img_boite": "img/jeux/shadow-house-mascarade-boite.jpg",
+  "img_boite": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__original/img/1SZ3sy-TVdyIUVRbecpITUeBvYc=/0x0/filters:format(png)/pic8308469.png",
   "bgg_id": 400268,
   "poids": 1.8,
   "mecaniques": [
@@ -5973,7 +5973,7 @@
    "polar",
    "fantastique"
   ],
-  "img_mini": "img/jeux/shadow-house-mascarade-boite.jpg",
+  "img_mini": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__small/img/Cqlxjn5OaMp5sygkN3eWb0c7i5g=/fit-in/200x150/filters:strip_icc()/pic8308469.png",
   "editeur": "",
   "photos": [
    {
@@ -7677,7 +7677,7 @@
   ],
   "resume": "Tu hérites d'un petit vignoble en Toscane et tu le développes : planter, vendanger, presser, vieillir et vendre ton vin.",
   "tour": "L'année suit les saisons : au printemps on choisit l'ordre de réveil, puis en été et en hiver on place ses ouvriers pour planter des vignes, construire, recevoir des visiteurs, vendanger, presser le raisin et remplir des commandes de vin. Le vin vieillit d'année en année dans la cave. Premier à 20 points.",
-  "img_boite": "img/jeux/viticulture-boite.jpg",
+  "img_boite": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__original/img/cGg9S0AH41VxczdybvFsb81AKWw=/0x0/filters:format(jpeg)/pic2619743.jpg",
   "bgg_id": 128621,
   "poids": 2.95,
   "mecaniques": [
@@ -7686,7 +7686,7 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "img/jeux/viticulture-boite.jpg",
+  "img_mini": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__small/img/udscIXtuApQ6rFYHjfAM5zMKfFs=/fit-in/200x150/filters:strip_icc()/pic2619743.jpg",
   "editeur": "",
   "photos": [
    {
