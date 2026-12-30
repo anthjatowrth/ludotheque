@@ -3,7 +3,7 @@
 | Jeu | Fiche BGG retenue | Confiance | Écarts avec la fiche | Autres candidats |
 |---|---|---|---|---|
 | 50 Missions | Cahoots (2018, #246761) | sûr | âge 8 → 10 |  |
-| 6 qui surprend ! | 6 nimmt! 25 Jahre (2019, #268586) | sûr | durée [30, 45] → [45, 45]; âge 10 → 8 |  |
+| 6 qui surprend ! | 6 nimmt! 25 Jahre (2019, #268586) | forcé | durée [30, 45] → [45, 45]; âge 10 → 8 |  |
 | 7 Wonders Duel | 7 Wonders Duel (2015, #173346) | sûr |  |  |
 | A Fake Artist Goes to New York | A Fake Artist Goes to New York (2011, #135779) | sûr |  |  |
 | Abyss | Abyss (2014, #155987) | sûr | durée [45, 45] → [30, 60] |  |
@@ -12,8 +12,8 @@
 | Alice is Missing | ❌ introuvable | | |
 | Alma Mater | Alma Mater (2020, #299960) | sûr | durée [60, 120] → [90, 150]; âge 14 → 12 |  |
 | Ark Nova | Ark Nova (2021, #342942) | sûr |  |  |
-| Azul | Azul (2017, #230802) | sûr |  |  |
-| Betrayal at House on the Hill | Betrayal at House on the Hill (2004, #10547) | sûr |  |  |
+| Azul : Pavillon d'été | Azul: Summer Pavilion (2019, #287954) | forcé |  |  |
+| Betrayal at House on the Hill (3e édition) | Betrayal at House on the Hill: 3rd Edition (2022, #358504) | forcé |  |  |
 | Blanc Manger Coco | Blanc-Manger Coco (2015, #193328) | sûr | âge 18 → 16 |  |
 | Bomb Busters | Bomb Busters (2024, #413246) | sûr | âge 12 → 10 |  |
 | Brazil : Imperial | Brazil: Imperial (2021, #249277) | sûr | durée [60, 120] → [100, 100] |  |
@@ -23,7 +23,7 @@
 | Cartographers | Cartographers (2019, #263918) | sûr |  |  |
 | Cerbère | Cerberus (2018, #256918) | sûr | durée [45, 45] → [30, 45] |  |
 | Château Combo | Castle Combo (2024, #416851) | sûr | durée [25, 25] → [10, 25] |  |
-| Citadelles | Citadels (2000, #478) | sûr | durée [30, 60] → [20, 60] |  |
+| Citadelles (édition 2016) | Citadels (2016, #205398) | forcé |  |  |
 | Codex Naturalis | Codex Naturalis (2021, #314503) | sûr | joueurs [2, 4] → [1, 4]; durée [25, 25] → [20, 30] |  |
 | Comanautes | Comanauts (2019, #256883) | sûr |  |  |
 | Concept | Concept (2013, #147151) | sûr |  |  |
@@ -44,12 +44,12 @@
 | Dig Your Way Out | Dig Your Way Out (2019, #266504) | sûr | durée [40, 60] → [40, 45]; âge 16 → 14 |  |
 | Dix | TEN (2021, #335609) | sûr | durée [20, 40] → [15, 30] |  |
 | DJ Set | DJ Set (2025, #456055) | sûr | durée [20, 20] → [10, 20] |  |
-| Dominion | Dominion (2008, #36218) | sûr |  |  |
+| Dominion (2e édition) | Dominion: Second Edition (2016, #209418) | forcé | âge 13 → 14 |  |
 | Duck & Cover | Duck & Cover (2024, #422019) | sûr | durée [20, 30] → [15, 20]; âge 6 → 8 |  |
 | Enigma | ❌ introuvable | | |
 | Enquêtes à Los Angeles | Detective: City of Angels (2019, #218074) | sûr | joueurs [3, 9] → [1, 5]; durée [60, 90] → [30, 150] |  |
 | Escape Tales : The Awakening | Escape Tales: The Awakening (2018, #253214) | sûr | âge 12 → 16; pas de boîte FR sur BGG |  |
-| Esquissé ? 8 joueurs | Telestrations (2009, #46213) | requête | durée [30, 45] → [30, 30]; âge 8 → 12 |  |
+| Esquissé ? 8 joueurs | Telestrations (2009, #46213) | forcé | durée [30, 45] → [30, 30]; âge 8 → 12 |  |
 | Exploding Kittens : Party Pack | Exploding Kittens: Party Pack (2017, #256804) | sûr |  |  |
 | Fantasy Realms | Fantasy Realms (2017, #223040) | sûr |  |  |
 | Fiesta de los Muertos | Fiesta de los Muertos (2019, #285253) | sûr | durée [20, 20] → [15, 15] |  |
