@@ -191,7 +191,9 @@ def main():
             rapport.append(f"| {g['titre']} | {credit} | {page} ({ex}) | 0 |"); continue
         n = 0
         toks = [t for t in norm(g["titre"] + " " + " ".join(g.get("alias") or [])).split() if len(t) >= 4 and t not in STOP]
-        for u in images(data.decode("utf-8", "ignore"), finale):
+        imgs = images(data.decode("utf-8", "ignore"), finale)
+        debug = f"{len(data)} o, {len(imgs)} img : " + " ".join(imgs[:4])
+        for u in imgs:
             if (boutique or os.environ.get("DEVINE") or re.search(r"(philibert|espritjeu|ludum|play-in)", page)) and toks and not any(t in norm(urllib.parse.unquote(u)) for t in toks): continue
             if n >= MAX_PAR_JEU: break
             if u in log: continue
@@ -209,7 +211,7 @@ def main():
             im.save(dest, "JPEG", quality=80, optimize=True, progressive=True)
             log[u] = {"fichier": dest, "jeu": g["id"], "credit": credit, "page": page}
             nouveaux.append(dest); n += 1; time.sleep(0.3)
-        rapport.append(f"| {g['titre']} | {credit} | {page} | {n} |")
+        rapport.append(f"| {g['titre']} | {credit} | {page} | {n} | {debug} |")
         json.dump(log, open("data/photos_log.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.makedirs("pilote", exist_ok=True)
     with open("pilote/scan_rapport.md", "w", encoding="utf-8") as f:
