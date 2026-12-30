@@ -9,8 +9,9 @@ for g in jeux:
     if not b:
         continue
     g["bgg_id"] = b["bgg_id"]
-    g["img_boite"] = b.get("image_fr") or b["image"] or g.get("img_boite") or ""
-    g["img_mini"] = b.get("miniature_fr") or b["miniature"] or ""
+    if not (g.get("img_boite") or "").startswith("img/"):  # une boîte fournie à la main reste prioritaire
+        g["img_boite"] = b.get("image_fr") or b["image"] or g.get("img_boite") or ""
+        g["img_mini"] = b.get("miniature_fr") or b["miniature"] or ""
     e = {}
     for k in ("joueurs", "duree"):
         if all(b[k]) and b[k] != g.get(k): e[k] = (g.get(k), b[k])
