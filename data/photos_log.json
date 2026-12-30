@@ -5691,5 +5691,113 @@
   "jeu": "welcome-to-the-moon",
   "credit": "",
   "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/45428-large_default/le-roi-des-12.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-1.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/10819-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-2.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/8638-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-3.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/8639-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-4.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/8640-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-5.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/8641-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-6.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/8642-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-7.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/img/c/8643-0_thumb.jpg": {
+  "fichier": "img/jeux/le-roi-des-12-8.jpg",
+  "jeu": "le-roi-des-12",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/le-roi-des-12-1562"
+ },
+ "https://www.ludum.fr/47481-large_default/micro-macro-crime-city-2-full-house.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-1.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/47480-large_default/micro-macro-crime-city-2-full-house.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-2.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/47479-large_default/micro-macro-crime-city-2-full-house.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-3.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/50363-large_default/micro-macro-kids-week-end-de-dingue.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-4.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/50364-large_default/micro-macro-kids-week-end-de-dingue.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-5.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/47477-large_default/micro-macro-crime-city.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-6.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/47476-large_default/micro-macro-crime-city.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-7.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/47500-large_default/micro-macro-kids-le-parc-zinzin.jpg": {
+  "fichier": "img/jeux/micromacro-crime-city-2-full-house-8.jpg",
+  "jeu": "micromacro-crime-city-2-full-house",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/micro-macro-crime-city-full-house-1640"
+ },
+ "https://www.ludum.fr/5436-large_default/nouvelles-contrees.jpg": {
+  "fichier": "img/jeux/nouvelles-contrees-1.jpg",
+  "jeu": "nouvelles-contrees",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-famille/nouvelles-contrees-2011"
+ },
+ "https://www.ludum.fr/4953-large_default/nouvelles-contrees.jpg": {
+  "fichier": "img/jeux/nouvelles-contrees-2.jpg",
+  "jeu": "nouvelles-contrees",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-famille/nouvelles-contrees-2011"
  }
 }
