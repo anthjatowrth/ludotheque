@@ -8,7 +8,7 @@
 | A Fake Artist Goes to New York | A Fake Artist Goes to New York (2011, #135779) | sûr |  |  |
 | Abyss | Abyss (2014, #155987) | sûr | durée [45, 45] → [30, 60] |  |
 | Aftermath | Aftermath (2019, #281946) | sûr | durée [90, 90] → [60, 120] |  |
-| Agricola | Agricola (2007, #31260) | sûr | joueurs [1, 4] → [1, 5]; durée [30, 120] → [30, 150] |  |
+| Agricola (édition révisée) | Agricola (Revised Edition) (2016, #200680) | forcé |  |  |
 | Alice is Missing | ❌ introuvable | | |
 | Alma Mater | Alma Mater (2020, #299960) | sûr | durée [60, 120] → [90, 150]; âge 14 → 12 |  |
 | Ark Nova | Ark Nova (2021, #342942) | sûr |  |  |
@@ -36,7 +36,7 @@
 | Deep Blue | Deep Blue (2019, #283649) | sûr | pas de boîte FR sur BGG |  |
 | Délit de Faciès | ❌ introuvable | | |
 | Detective : A Modern Crime Board Game | Detective: A Modern Crime Board Game (2018, #223321) | sûr |  |  |
-| Detective Club | Detective Club (2018, #256788) | sûr |  |  |
+| Detective Club | Detective Club (2018, #256788) | forcé |  |  |
 | Dice Theme Park | Dice Theme Park (2022, #311725) | sûr | durée [60, 120] → [75, 90] |  |
 | Dice Throne Marvel : Black Panther, Captain Marvel, Black Widow, Doctor Strange | Marvel Dice Throne: Captain Marvel v. Black Panther v. Doctor Strange v. Black Widow (2024, #418801) | probable |  |  |
 | Dice Throne Marvel : Scarlet Witch, Thor, Loki, Spider-Man | Marvel Dice Throne: Scarlet Witch v. Thor v. Loki v. Spider-Man (2022, #360153) | probable |  |  |
