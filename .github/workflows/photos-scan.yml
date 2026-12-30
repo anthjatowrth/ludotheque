@@ -5,6 +5,9 @@ on:
       jeux:
         description: "ids séparés par des virgules (vide = tous les jeux sans photos)"
         required: false
+      candidats:
+        description: "sites séparés par des virgules : liste les pages candidates sans rien télécharger"
+        required: false
       boutique:
         description: "site de boutique à utiliser à la place des éditeurs (ex. https://www.philibertnet.com)"
         required: false
@@ -22,6 +25,7 @@ jobs:
         env:
           JEUX: ${{ github.event.inputs.jeux }}
           BOUTIQUE: ${{ github.event.inputs.boutique }}
+          CANDIDATS: ${{ github.event.inputs.candidats }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"

@@ -68,8 +68,9 @@ def sitemap_urls(site):
     return list(dict.fromkeys(pages))
 
 STOP = {"le", "la", "les", "de", "des", "du", "the", "of", "a", "et", "and", "un", "une", "jeu", "edition", "l", "d"}
-def match(titre, alias, pages):
+def match(titre, alias, pages, classement=False, seuil=None):
     best, bscore = None, 0
+    tous = {}
     variantes = [titre] + list(alias or [])
     for v in variantes:
         toks = [t for t in norm(v).split() if t not in STOP]
@@ -79,13 +80,16 @@ def match(titre, alias, pages):
             ptoks = path.split()
             if not ptoks: continue
             hit = sum(1 for t in toks if t in ptoks) / len(toks)
-            if hit < (1 if len(toks) <= 2 else 0.75): continue
+            if hit < (seuil if seuil is not None else (1 if len(toks) <= 2 else 0.75)): continue
             segs = [x for x in urllib.parse.urlparse(p).path.split("/") if x]
             dossier = set(norm(segs[-2]).split()) if len(segs) >= 2 else set()
             extra = len([t for t in ptoks if t not in toks and not t.isdigit() and t not in dossier and t not in ("fr", "en", "jeu", "jeux", "game", "games", "produit", "product", "products", "boutique", "shop", "vf")])
             score = hit * 10 - extra * 0.8 - (3 if re.search(r"/(en|de|es|it|nl)/", p) else 0) + (1 if re.search(r"/(jeux?|games?|produits?|products?)/", p) else 0)
             if re.search(r"(extension|expansion|promo|news|actu|blog|regle|rule|faq|tutoriel|video|occasion|bargain|bundle|tapis|playmat|sleeve|insert|goodies|accessoire|protege|deluxe|kickstarter|collector)", path): score -= 4
+            tous[p] = max(tous.get(p, -99), score)
             if score > bscore: best, bscore = p, score
+    if classement:
+        return sorted(tous.items(), key=lambda x: -x[1])[:6]
     return best if bscore >= 6 else None
 
 BAD = re.compile(r"(logo|icon|favicon|avatar|flag|drapeau|picto|button|btn|badge|award|prix|sprite|placeholder|loader|cookie|newsletter|social|facebook|instagram|youtube|tiktok|twitter|banner-?pub|payment|paiement|cb\.|visa|mastercard)", re.I)
@@ -106,7 +110,23 @@ def images(page_html, page_url):
         vus.add(cle); out.append(u)
     return out
 
+def candidats():
+    jeux = json.load(open("data/jeux.json", encoding="utf-8"))
+    sites = os.environ["CANDIDATS"].split(",")
+    pages = {s: sitemap_urls(s) for s in sites}
+    out = []
+    for g in jeux:
+        if g.get("photos"): continue
+        out.append(f"## {g['id']} | {g['titre']} | {g.get('editeur') or '?'}")
+        for s in sites:
+            for p, sc in match(g["titre"], g.get("alias"), pages[s], classement=True, seuil=0.5):
+                out.append(f"- {sc:.1f} {p}")
+    os.makedirs("pilote", exist_ok=True)
+    open("pilote/candidats.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
+
 def main():
+    if os.environ.get("CANDIDATS"):
+        return candidats()
     jeux = json.load(open("data/jeux.json", encoding="utf-8"))
     sites = json.load(open("data/editeurs_sites.json", encoding="utf-8"))
     log = json.load(open("data/photos_log.json", encoding="utf-8")) if os.path.exists("data/photos_log.json") else {}
@@ -149,7 +169,7 @@ def main():
         n = 0
         toks = [t for t in norm(g["titre"] + " " + " ".join(g.get("alias") or [])).split() if len(t) >= 4 and t not in STOP]
         for u in images(data.decode("utf-8", "ignore"), finale):
-            if boutique and toks and not any(t in norm(urllib.parse.unquote(u)) for t in toks): continue
+            if (boutique or re.search(r"(philibert|espritjeu|ludum|play-in)", page)) and toks and not any(t in norm(urllib.parse.unquote(u)) for t in toks): continue
             if n >= MAX_PAR_JEU: break
             if u in log: continue
             try:
