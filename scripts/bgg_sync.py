@@ -3,7 +3,7 @@
 Lit le token dans la variable d'environnement BGG_TOKEN (secret GitHub, jamais dans le dépôt).
 Écrit data/bgg.json (données BGG par jeu) et data/bgg_report.md (rapport à relire).
 Corrections manuelles : data/bgg_ids.json -> {"id-du-jeu": 12345} pour forcer une fiche,
-ou {"id-du-jeu": null} pour l'ignorer.
+{"id-du-jeu": null} pour l'ignorer, ou {"id-du-jeu": "nom anglais"} pour changer la recherche.
 """
 import json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
@@ -91,13 +91,14 @@ def main():
     forced = json.load(open("data/bgg_ids.json", encoding="utf-8")) if os.path.exists("data/bgg_ids.json") else {}
     cands = {}
     for g in jeux:
-        if g["id"] in forced:
+        if g["id"] in forced and not isinstance(forced[g["id"]], str):
             cands[g["id"]] = [str(forced[g["id"]])] if forced[g["id"]] else []
             continue
         if g.get("bgg_id"):
             cands[g["id"]] = [str(g["bgg_id"])]; continue
         found = []
-        for q in queries(g["titre"]):
+        qlist = [forced[g["id"]]] if isinstance(forced.get(g["id"]), str) else queries(g["titre"])
+        for q in qlist:
             found = search(q, True) or search(q, False)[:8]
             if found: break
         cands[g["id"]] = found[:8]
@@ -111,19 +112,21 @@ def main():
             lignes.append(f"| {g['titre']} | ❌ introuvable | | |")
             continue
         maxv = max(o["votes"] or 0 for o in opts)
+        ref = forced[g["id"]] if isinstance(forced.get(g["id"]), str) else g["titre"]
         def score(o):
-            s = max(sim(g["titre"], n) for n in o["noms"] or [o["nom"]])
-            return s * 3 + math.log10((o["votes"] or 0) + 1) / max(1, math.log10(maxv + 1))
+            s = max(sim(ref, n) for n in o["noms"] or [o["nom"]])
+            bonus = 0.5 if norm(o["nom"]) == norm(ref) else 0
+            return s * 3 + bonus + math.log10((o["votes"] or 0) + 1) / max(1, math.log10(maxv + 1))
         opts.sort(key=score, reverse=True)
         best = opts[0]
-        s = max(sim(g["titre"], n) for n in best["noms"] or [best["nom"]])
+        s = max(sim(ref, n) for n in best["noms"] or [best["nom"]])
         forced_here = g["id"] in forced
-        conf = "forcé" if forced_here else ("sûr" if s == 1 and (len(opts) == 1 or best["votes"] == maxv) else ("probable" if s >= 0.6 else "douteux"))
-        res[g["id"]] = {**best, "confiance": conf, "autres": [{"bgg_id": o["bgg_id"], "nom": o["nom"], "annee": o["annee"], "votes": o["votes"]} for o in opts[1:4]]}
+        conf = ("requête" if isinstance(forced[g["id"]], str) else "forcé") if forced_here else ("sûr" if s == 1 and (len(opts) == 1 or best["votes"] == maxv) else ("probable" if s >= 0.6 else "douteux"))
+        res[g["id"]] = {**best, "confiance": conf, "autres": [{"bgg_id": o["bgg_id"], "nom": o["nom"], "annee": o["annee"], "votes": o["votes"]} for o in opts[1:7]]}
         ecarts = []
         if best["joueurs"] != g.get("joueurs"): ecarts.append(f"joueurs {g.get('joueurs')} → {best['joueurs']}")
         if best["duree"] != g.get("duree"): ecarts.append(f"durée {g.get('duree')} → {best['duree']}")
-        if best["age"] != g.get("age"): ecarts.append(f"âge {g.get('age')} → {best['age']}")
+        if best["age"] and best["age"] != g.get("age"): ecarts.append(f"âge {g.get('age')} → {best['age']}")
         if best["poids"] and g.get("poids") and abs(best["poids"] - g["poids"]) >= 0.5: ecarts.append(f"poids {g['poids']} → {best['poids']}")
         alt = ", ".join(f"{a['nom']} ({a['annee']}, #{a['bgg_id']})" for a in res[g['id']]["autres"])
         lignes.append(f"| {g['titre']} | {best['nom']} ({best['annee']}, #{best['bgg_id']}) | {conf} | {'; '.join(ecarts)} | {alt} |")
