@@ -5457,5 +5457,239 @@
   "jeu": "esquisse-8-joueurs",
   "credit": "",
   "page": "https://www.ludum.fr/jeu-dambiance/esquisse-8-joueurs-549"
+ },
+ "https://www.ludum.fr/1230-large_default/gloomhaven.jpg": {
+  "fichier": "img/jeux/gloomhaven-1.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/1231-large_default/gloomhaven.jpg": {
+  "fichier": "img/jeux/gloomhaven-2.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/1232-large_default/gloomhaven.jpg": {
+  "fichier": "img/jeux/gloomhaven-3.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/1233-large_default/gloomhaven.jpg": {
+  "fichier": "img/jeux/gloomhaven-4.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/35002-large_default/gloomhaven-boutons-bestioles.jpg": {
+  "fichier": "img/jeux/gloomhaven-5.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/35003-large_default/gloomhaven-boutons-bestioles.jpg": {
+  "fichier": "img/jeux/gloomhaven-6.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/57669-large_default/gloomhaven-mercenaries-wanted-version-anglaise.jpg": {
+  "fichier": "img/jeux/gloomhaven-7.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/57671-large_default/gloomhaven-mercenaries-wanted-version-anglaise.jpg": {
+  "fichier": "img/jeux/gloomhaven-8.jpg",
+  "jeu": "gloomhaven",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/gloomhaven-458"
+ },
+ "https://www.ludum.fr/46519-large_default/kosmopoli-t.jpg": {
+  "fichier": "img/jeux/kosmopoli-t-1.jpg",
+  "jeu": "kosmopoli-t",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/kosmopoli-t-387"
+ },
+ "https://www.ludum.fr/46517-large_default/kosmopoli-t.jpg": {
+  "fichier": "img/jeux/kosmopoli-t-2.jpg",
+  "jeu": "kosmopoli-t",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/kosmopoli-t-387"
+ },
+ "https://www.ludum.fr/46518-large_default/kosmopoli-t.jpg": {
+  "fichier": "img/jeux/kosmopoli-t-3.jpg",
+  "jeu": "kosmopoli-t",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/kosmopoli-t-387"
+ },
+ "https://www.ludum.fr/46522-large_default/kosmopoli-t-deuxieme-service-extension.jpg": {
+  "fichier": "img/jeux/kosmopoli-t-4.jpg",
+  "jeu": "kosmopoli-t",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/kosmopoli-t-387"
+ },
+ "https://www.ludum.fr/46520-large_default/kosmopoli-t-deuxieme-service-extension.jpg": {
+  "fichier": "img/jeux/kosmopoli-t-5.jpg",
+  "jeu": "kosmopoli-t",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/kosmopoli-t-387"
+ },
+ "https://www.ludum.fr/42679-large_default/mafia-de-cuba.jpg": {
+  "fichier": "img/jeux/mafia-de-cuba-1.jpg",
+  "jeu": "mafia-de-cuba",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-inities/mafia-de-cuba-144"
+ },
+ "https://www.ludum.fr/331-large_default/mafia-de-cuba.jpg": {
+  "fichier": "img/jeux/mafia-de-cuba-2.jpg",
+  "jeu": "mafia-de-cuba",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-inities/mafia-de-cuba-144"
+ },
+ "https://www.ludum.fr/42966-large_default/similo-contes.jpg": {
+  "fichier": "img/jeux/similo-contes-1.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/42965-large_default/similo-contes.jpg": {
+  "fichier": "img/jeux/similo-contes-2.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/42964-large_default/similo-contes.jpg": {
+  "fichier": "img/jeux/similo-contes-3.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/51790-large_default/similo-merveilles.jpg": {
+  "fichier": "img/jeux/similo-contes-4.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/51789-large_default/similo-merveilles.jpg": {
+  "fichier": "img/jeux/similo-contes-5.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/45342-large_default/similo-harry-potter.jpg": {
+  "fichier": "img/jeux/similo-contes-6.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/45341-large_default/similo-harry-potter.jpg": {
+  "fichier": "img/jeux/similo-contes-7.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/42969-large_default/similo-histoire.jpg": {
+  "fichier": "img/jeux/similo-contes-8.jpg",
+  "jeu": "similo-contes",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/similo-contes-368"
+ },
+ "https://www.ludum.fr/46660-large_default/the-mind.jpg": {
+  "fichier": "img/jeux/the-mind-1.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/46663-large_default/the-mind.jpg": {
+  "fichier": "img/jeux/the-mind-2.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/46662-large_default/the-mind.jpg": {
+  "fichier": "img/jeux/the-mind-3.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/46661-large_default/the-mind.jpg": {
+  "fichier": "img/jeux/the-mind-4.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/15033-large_default/the-mind-le-devin.jpg": {
+  "fichier": "img/jeux/the-mind-5.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/15034-large_default/the-mind-le-devin.jpg": {
+  "fichier": "img/jeux/the-mind-6.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/1572-large_default/the-mind-extreme.jpg": {
+  "fichier": "img/jeux/the-mind-7.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/1573-large_default/the-mind-extreme.jpg": {
+  "fichier": "img/jeux/the-mind-8.jpg",
+  "jeu": "the-mind",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/the-mind-227"
+ },
+ "https://www.ludum.fr/48472-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-1.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48474-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-2.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48475-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-3.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48471-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-4.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48469-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-5.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48464-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-6.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48465-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-7.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
+ },
+ "https://www.ludum.fr/48466-large_default/welcome-to-the-moon.jpg": {
+  "fichier": "img/jeux/welcome-to-the-moon-8.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/welcome-to-the-moon-1642"
  }
 }
