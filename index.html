@@ -111,6 +111,11 @@ dialog::backdrop{background:rgba(36,30,28,.55)}
 .pics figcaption{font-size:12px;color:var(--text-muted);padding:6px 10px}
 .pics.solo{grid-template-columns:minmax(0,260px);justify-content:center}
 .pics.solo img{aspect-ratio:1/1;object-fit:contain}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px;scrollbar-width:thin}
+.gal a{flex:0 0 86%;scroll-snap-align:center;border-radius:12px;overflow:hidden;background:#f4f1ea;border:1px solid var(--border-subtle)}
+.gal img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
+.gal-cred{font-size:12px;color:var(--text-muted);margin:4px 0 0}
+@media(min-width:700px){.gal a{flex-basis:62%}}
 .body{padding:18px 20px 32px}
 .body h2{font-size:28px;line-height:1.15;letter-spacing:-.01em}
 .facts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
@@ -119,6 +124,7 @@ dialog::backdrop{background:rgba(36,30,28,.55)}
 .tag{display:inline-flex;align-items:center;gap:6px;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-pill);padding:4px 12px 4px 6px;font-size:13px;font-weight:600;cursor:pointer}
 .tag svg{width:24px;height:24px}
 .body h3{font-size:18px;margin:20px 0 6px}
+.body h3 small{font-family:var(--font-sans);font-size:12px;font-weight:400;color:var(--text-muted)}
 .body p{margin:0}
 .ext{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .ext li{background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:12px;padding:10px 12px}
@@ -321,13 +327,16 @@ function openGame(id, push=true){
   const pic = (src,cap) => `<figure>${src?`<img src="${esc(src)}" alt="${esc(cap+" : "+g.titre)}" loading="lazy" referrerpolicy="no-referrer">`:ph(g)}<figcaption>${cap}</figcaption></figure>`;
   $("#sheet").innerHTML = `
     <div class="close"><button type="button" aria-label="Fermer" onclick="closeGame()">×</button></div>
-    <div class="pics${g.img_jeu?"":" solo"}">${pic(g.img_boite,"La boîte")}${g.img_jeu?pic(g.img_jeu,"En place"):""}</div>
+    <div class="pics solo">${pic(g.img_boite,"La boîte")}</div>
     <div class="body">
       <h2>${esc(g.titre)}</h2>
       ${facts.length?`<div class="facts">${facts.map(f=>`<span class="fact">${f}</span>`).join("")}</div>`:""}
       ${tags.length?`<div class="tags">${tags.map(t=>`<button class="tag" onclick="pickTheme('${t.id}')">${icon(t.id)}${t.label}</button>`).join("")}</div>`:""}
       ${g.resume?`<h3>En bref</h3><p>${esc(g.resume)}</p>`:""}
       ${g.tour?`<h3>Comment on joue</h3><p>${esc(g.tour)}</p>`:""}
+      ${(g.photos||[]).length?`<h3>En images${g.photos.length>1?` <small>(${g.photos.length}, fais défiler)</small>`:""}</h3>
+        <div class="gal">${g.photos.map((f,i)=>`<a href="${esc(f.src)}" target="_blank" rel="noopener"><img src="${esc(f.src)}" alt="${esc(g.titre+" : photo "+(i+1))}" loading="lazy"></a>`).join("")}</div>
+        <p class="gal-cred">Visuels : ${esc([...new Set(g.photos.map(f=>f.credit).filter(Boolean))].join(", ")||"éditeur du jeu")}</p>`:""}
       ${(g.mecaniques||[]).length?`<h3>Mécaniques</h3>${kw("meca",g.mecaniques,MECA,"")}`:""}
       ${(g.univers||[]).length?`<h3>Univers</h3>${kw("univ",g.univers,UNIV,"u")}`:""}
       ${!g.resume?`<div class="todo">La fiche détaillée de ce jeu arrive bientôt.</div>`:""}

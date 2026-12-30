@@ -1,9 +1,0 @@
-bomb-busters_1 https://www.cocktailgames.com/wp-content/uploads/2023/10/dos_de_boite_partie_en_cours.jpg
-bomb-busters_2 https://www.cocktailgames.com/wp-content/uploads/2023/10/Bombbusters_eclate.jpg
-sky-team_1 https://www.scorpionmasque.com/sites/scorpionmasque.com/files/st_boxcontent_fr_1.png
-azul_1 https://cdn.svc.asmodee.net/production-nextmove/uploads/2024/04/azul_factories.jpg
-azul_2 https://cdn.svc.asmodee.net/production-nextmove/uploads/2024/04/azul_factories-450x450.jpg
-kot_1 https://iello.fr/wp-content/uploads/2020/03/01-scaled-1024x683.jpg
-kot_2 https://iello.fr/wp-content/uploads/2020/01/IMG_5474-scaled-1024x683.jpg
-kot_3 https://iello.fr/wp-content/uploads/2020/06/06.jpg
-kot_4 https://iello.fr/wp-content/uploads/2020/06/05_0.jpg

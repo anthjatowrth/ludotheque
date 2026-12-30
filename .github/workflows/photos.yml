@@ -1,0 +1,20 @@
+name: photos
+on:
+  workflow_dispatch:
+  push:
+    paths: [data/photos_src.json, scripts/photos_dl.py]
+permissions:
+  contents: write
+concurrency: photos
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python scripts/photos_dl.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add img data/photos_log.json pilote && git commit -m "Photos de jeu téléchargées" || exit 0
+          git pull --rebase -q && git push
