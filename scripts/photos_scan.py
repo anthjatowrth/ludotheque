@@ -47,7 +47,8 @@ def sitemap_urls(site):
         todo += re.findall(r"(?im)^sitemap:\s*(\S+)", txt.decode("utf-8", "ignore"))
     except Exception:
         pass
-    todo += [base + "/sitemap_index.xml", base + "/sitemap.xml", base + "/wp-sitemap.xml"]
+    todo += [base + x for x in ("/sitemap_index.xml", "/sitemap.xml", "/wp-sitemap.xml", "/1_index_sitemap.xml", "/1_fr_0_sitemap.xml",
+             "/sitemap/sitemap.xml", "/fr/sitemap.xml", "/sitemap_products_1.xml", "/product-sitemap.xml", "/page-sitemap.xml", "/jeux-sitemap.xml")]
     while todo and len(seen) < 60:
         u = todo.pop(0)
         if u in seen: continue
@@ -108,12 +109,18 @@ def main():
     log = json.load(open("data/photos_log.json", encoding="utf-8")) if os.path.exists("data/photos_log.json") else {}
     deja = {v["jeu"] for v in log.values()}
     cible = os.environ.get("JEUX", "").split(",") if os.environ.get("JEUX") else None
+    manuel = json.load(open("data/photos_pages.json", encoding="utf-8")) if os.path.exists("data/photos_pages.json") else {}
     cache_pages, rapport, nouveaux = {}, [], []
     for g in jeux:
-        if g.get("photos") or g["id"] in deja: continue
+        if g.get("photos"): continue
         if cible and g["id"] not in cible: continue
+        if g["id"] in deja and g["id"] not in manuel: continue
         eds = [e for e in (g.get("editeur") or "").split(", ") if e in sites]
         page = None
+        if g["id"] in manuel:
+            m = manuel[g["id"]]
+            page, credit = (m["page"], m.get("credit", "")) if isinstance(m, dict) else (m, (g.get("editeur") or "").split(", ")[0])
+            eds = []
         for e in eds:
             for s in sites[e]:
                 if s not in cache_pages:
