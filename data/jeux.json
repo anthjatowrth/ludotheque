@@ -413,7 +413,17 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/Qc0898I81-4Biw2PhxaMJw__small/img/emn_Tj4fQRrZkH6WK2lipKoTn1c=/fit-in/200x150/filters:strip_icc()/pic6921531.png",
-  "editeur": "Super Meeple"
+  "editeur": "Super Meeple",
+  "photos": [
+   {
+    "src": "img/jeux/ark-nova-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/ark-nova-7.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "azul",
@@ -448,7 +458,21 @@
    "abstrait"
   ],
   "img_mini": "https://cf.geekdo-images.com/5WdVa9UUrHe_mrFIQ7oIkQ__small/img/_FFtgkVpOd-ZBK4h7VID1ptc3FM=/fit-in/200x150/filters:strip_icc()/pic5715578.jpg",
-  "editeur": "Next Move Games"
+  "editeur": "Next Move Games",
+  "photos": [
+   {
+    "src": "img/jeux/azul-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/azul-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/azul-4.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "betrayal-at-house-on-the-hill",
@@ -518,7 +542,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/6p-ZaGXY54yskU9DGlErOg__small/img/BStKcEqNkdK4QavLNEp4Qs_2w5I=/fit-in/200x150/filters:strip_icc()/pic2984927.png",
-  "editeur": "Hiboutatillus"
+  "editeur": "Hiboutatillus",
+  "photos": [
+   {
+    "src": "img/jeux/blanc-manger-coco-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "bomb-busters",
@@ -1506,7 +1536,17 @@
    "licence"
   ],
   "img_mini": "https://cf.geekdo-images.com/y7tqtzOjrzoP4-M3Tb4v2w__small/img/wluY2ZNI5lST9S_yV7VPk-dRlhA=/fit-in/200x150/filters:strip_icc()/pic6937962.jpg",
-  "editeur": "Lucky Duck Games"
+  "editeur": "Lucky Duck Games",
+  "photos": [
+   {
+    "src": "img/jeux/dice-throne-marvel-scarlet-witch-thor-loki-spider-man-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dice-throne-marvel-scarlet-witch-thor-loki-spider-man-4.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "dice-throne-saison-1-moine-vs-paladin",
@@ -1648,7 +1688,13 @@
    "musique"
   ],
   "img_mini": "https://cf.geekdo-images.com/QVL5l0IUjRSxZUpic7xUaA__small/img/6IWWPZfTjiPXZ2LLumcu5Q8v4vY=/fit-in/200x150/filters:strip_icc()/pic9585224.jpg",
-  "editeur": "Olemains games"
+  "editeur": "Olemains games",
+  "photos": [
+   {
+    "src": "img/jeux/dj-set-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "dominion",
@@ -1671,7 +1717,7 @@
   ],
   "resume": "Le jeu qui a lancé le deckbuilding : tout le monde part du même petit paquet de cartes et l'améliore pour bâtir le royaume le plus riche.",
   "tour": "Ton tour suit toujours le même ordre : Action (tu joues une carte Action), Achat (tu dépenses l'or de tes Trésors pour acheter une carte, qui part dans ta défausse), puis Ajustement (tu défausses tout et tu repioches 5 cartes). Les cartes Action donnent des actions, des achats ou des cartes en plus. Le piège : les cartes Victoire rapportent des points mais encombrent ton paquet. Les 10 piles de cartes Royaume changent à chaque partie.",
-  "img_boite": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__original/img/zeniBsnCPxVQmoPYZE2nKfVXBSA=/0x0/filters:format(jpeg)/pic9758723.jpg",
+  "img_boite": "img/jeux/dominion-boite.jpg",
   "bgg_id": 209418,
   "poids": 2.18,
   "mecaniques": [
@@ -1681,8 +1727,18 @@
   "univers": [
    "medieval"
   ],
-  "img_mini": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__small/img/N4mZgsxogKvdmr9zz0XJ4i_5jyY=/fit-in/200x150/filters:strip_icc()/pic9758723.jpg",
-  "editeur": "Rio Grande Games"
+  "img_mini": "img/jeux/dominion-boite.jpg",
+  "editeur": "Rio Grande Games",
+  "photos": [
+   {
+    "src": "img/jeux/dominion-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dominion-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "duck-cover",
@@ -1939,7 +1995,21 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/E68plausQHXvnyGskQHnCA__small/img/fqM9WLLtxMtY3bvmmHYfR7Zn43o=/fit-in/200x150/filters:strip_icc()/pic8999251.jpg",
-  "editeur": "WizKids (I)"
+  "editeur": "WizKids (I)",
+  "photos": [
+   {
+    "src": "img/jeux/fantasy-realms-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/fantasy-realms-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/fantasy-realms-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "fiesta-de-los-muertos",
@@ -2015,7 +2085,25 @@
    "orient"
   ],
   "img_mini": "https://cf.geekdo-images.com/BDVuatpM6F63BgoJwWLymA__small/img/kGpLlLoly7sARSQXwIyLtsc8kGw=/fit-in/200x150/filters:strip_icc()/pic2433454.jpg",
-  "editeur": "Days of Wonder"
+  "editeur": "Days of Wonder",
+  "photos": [
+   {
+    "src": "img/jeux/five-tribes-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/five-tribes-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/five-tribes-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/five-tribes-6.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "flip-7",
@@ -2307,7 +2395,17 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/IYwYZ1ppyYkaEfc-G2kJQg__small/img/-4H-iR_OylY4sxBKFfGsspZHNl4=/fit-in/200x150/filters:strip_icc()/pic3738541.jpg",
-  "editeur": "Gigamic"
+  "editeur": "Gigamic",
+  "photos": [
+   {
+    "src": "img/jeux/galerapagos-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/galerapagos-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "glasgow",
@@ -2577,7 +2675,21 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/2ikj5dyFxd4_bCP9emz4Bg__small/img/U6Q48yBmPX1qbnafhcOusJLvWCA=/fit-in/200x150/filters:strip_icc()/pic5714257.jpg",
-  "editeur": "The Op Games"
+  "editeur": "The Op Games",
+  "photos": [
+   {
+    "src": "img/jeux/harry-potter-bataille-a-poudlard-1.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/harry-potter-bataille-a-poudlard-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/harry-potter-bataille-a-poudlard-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "hidden-leaders",
@@ -2868,7 +2980,13 @@
    "medieval"
   ],
   "img_mini": "https://cf.geekdo-images.com/Vjgq4ZG-veDJfk-IFoG76Q__small/img/WyXFigIcGid60_d7RIg28Hcd-tg=/fit-in/200x150/filters:strip_icc()/pic3029989.jpg",
-  "editeur": "Funforge"
+  "editeur": "Funforge",
+  "photos": [
+   {
+    "src": "img/jeux/isle-of-skye-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "it-s-a-wonderful-world",
@@ -3421,7 +3539,13 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/VIMChbjeZ_BXuUzxlBsPTA__small/img/gpw8hivdRESynbIa5d-4Ek7vMrQ=/fit-in/200x150/filters:strip_icc()/pic6614334.jpg",
-  "editeur": "Super Meeple"
+  "editeur": "Super Meeple",
+  "photos": [
+   {
+    "src": "img/jeux/la-baie-des-marchands-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "las-vegas",
@@ -3452,7 +3576,13 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/H7MQsY-rI_iW0mlA0K1v_w__small/img/Z9K33JSI8M7DrNthx_ttxE0MHh4=/fit-in/200x150/filters:strip_icc()/pic8563119.jpg",
-  "editeur": "Ravensburger AG"
+  "editeur": "Ravensburger AG",
+  "photos": [
+   {
+    "src": "img/jeux/las-vegas-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "le-dilemme-du-roi",
@@ -3776,7 +3906,13 @@
    "abstrait"
   ],
   "img_mini": "https://cf.geekdo-images.com/p7L9X7XiRcTYrgzdyjv0Lw__small/img/ID-AS3V7CM0D-vxqF3I0WNFRN7k=/fit-in/200x150/filters:strip_icc()/pic129423.jpg",
-  "editeur": "Schmidt Spiele"
+  "editeur": "Schmidt Spiele",
+  "photos": [
+   {
+    "src": "img/jeux/ligretto-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "little-town",
@@ -4312,7 +4448,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/WB607oX_invQ1zFIlkQV6A__small/img/ygqypeiymcO4yTqUpTJwbsMHq1I=/fit-in/200x150/filters:strip_icc()/pic9652903.jpg",
-  "editeur": "Rio Grande Games"
+  "editeur": "Rio Grande Games",
+  "photos": [
+   {
+    "src": "img/jeux/moon-colony-bloodbath-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "mot-malin",
@@ -4983,7 +5125,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/b83e8YY4kwg6YZ6nMYQqRA__small/img/64TZ_KOP9OZzIsbN7ko73Hb5oPE=/fit-in/200x150/filters:strip_icc()/pic575745.jpg",
-  "editeur": "asmodee"
+  "editeur": "asmodee",
+  "photos": [
+   {
+    "src": "img/jeux/petits-meurtres-faits-divers-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "pili-pili",
@@ -5696,7 +5844,7 @@
   ],
   "resume": "Le vicomte Shadow est mort et le coupable est parmi vous… et ce rôle change de main en cours de partie. Entre Love Letter et Loups-Garous pour une nuit.",
   "tour": "À ton tour, tu joues une carte devant toi : Détective, Complice, Alibi, Shérif… Certaines cartes permettent de mentir, de faire défausser ou d'échanger des cartes, y compris celle du Coupable, qui passe ainsi de main en main. On n'appartient vraiment à un camp qu'une fois sa carte rôle posée. Le Coupable ne peut se jouer qu'en dernière carte, et sa révélation termine la manche. Premier à 5 points.",
-  "img_boite": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__original/img/1SZ3sy-TVdyIUVRbecpITUeBvYc=/0x0/filters:format(png)/pic8308469.png",
+  "img_boite": "img/jeux/shadow-house-mascarade-boite.jpg",
   "bgg_id": 400268,
   "poids": 1.8,
   "mecaniques": [
@@ -5707,8 +5855,14 @@
    "polar",
    "fantastique"
   ],
-  "img_mini": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__small/img/Cqlxjn5OaMp5sygkN3eWb0c7i5g=/fit-in/200x150/filters:strip_icc()/pic8308469.png",
-  "editeur": ""
+  "img_mini": "img/jeux/shadow-house-mascarade-boite.jpg",
+  "editeur": "",
+  "photos": [
+   {
+    "src": "img/jeux/shadow-house-mascarade-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "shadows-amsterdam",
@@ -6186,7 +6340,13 @@
    "fantastique"
   ],
   "img_mini": "https://cf.geekdo-images.com/er5KHiFh1znG5aLgA_xgcQ__small/img/QDkV4jvatNfX99I3UuTnbnbm8SI=/fit-in/200x150/filters:strip_icc()/pic7152506.png",
-  "editeur": "Repos Production"
+  "editeur": "Repos Production",
+  "photos": [
+   {
+    "src": "img/jeux/stranger-things-attack-of-the-mind-flayer-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "sucre-ou-sale",
@@ -6705,7 +6865,13 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/kEsGffnUUyykn5ZUJZ8EqA__small/img/DeyjTe3y5_9hXWO5X8V9zogkhbM=/fit-in/200x150/filters:strip_icc()/pic6957346.jpg",
-  "editeur": "Pixie Games"
+  "editeur": "Pixie Games",
+  "photos": [
+   {
+    "src": "img/jeux/tiny-epic-dinosaurs-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "top-ten",
@@ -7177,7 +7343,13 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/I6MT3bz2s6QsS9MkdW4Ppg__small/img/DP7cqif1Gxa-2GzSfzzliv7JwKE=/fit-in/200x150/filters:strip_icc()/pic5965880.jpg",
-  "editeur": "Sorry We Are French"
+  "editeur": "Sorry We Are French",
+  "photos": [
+   {
+    "src": "img/jeux/varuna-demeter-2-1.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "velonimo",
