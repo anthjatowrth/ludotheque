@@ -1,34 +1,100 @@
 {
- "dominion2": [
+ "agricola": [
   {
-   "jeu": "Dominion: Second Edition",
-   "bgg_id": 209418,
-   "version_id": 783855,
+   "jeu": "Agricola (Revised Edition)",
+   "bgg_id": 200680,
+   "version_id": 332290,
    "nom": "French edition",
-   "annee": "2025",
+   "annee": "2016",
    "editeurs": [
-    "Rio Grande Games"
+    "Funforge"
    ],
    "langues": [
     "French"
    ],
-   "image": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__original/img/zeniBsnCPxVQmoPYZE2nKfVXBSA=/0x0/filters:format(jpeg)/pic9758723.jpg",
-   "miniature": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__small/img/N4mZgsxogKvdmr9zz0XJ4i_5jyY=/fit-in/200x150/filters:strip_icc()/pic9758723.jpg"
+   "image": "https://cf.geekdo-images.com/ST4zJgwd90H6aiTe32L5Bg__original/img/EdFrixMA5cN0YJUlneY9Pstgi2k=/0x0/filters:format(jpeg)/pic3982380.jpg",
+   "miniature": "https://cf.geekdo-images.com/ST4zJgwd90H6aiTe32L5Bg__small/img/1Os9CHftApB-EszPdDRqvDHje4w=/fit-in/200x150/filters:strip_icc()/pic3982380.jpg"
   },
   {
-   "jeu": "Dominion: Intrigue (Second Edition)",
-   "bgg_id": 209419,
-   "version_id": 783862,
-   "nom": "French edition",
-   "annee": "2025",
+   "jeu": "Agricola",
+   "bgg_id": 31260,
+   "version_id": 233951,
+   "nom": "Filosofia French edition 2013",
+   "annee": "2013",
    "editeurs": [
-    "Rio Grande Games"
+    "Filosofia Éditions"
    ],
    "langues": [
     "French"
    ],
-   "image": "",
-   "miniature": ""
+   "image": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__original/img/KSsKQCdlG81GGpkgyzYyHPCzAHc=/0x0/filters:format(jpeg)/pic4893612.jpg",
+   "miniature": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__small/img/t-LF9HLkpzgsxjnFnBJxjKZjf6Y=/fit-in/200x150/filters:strip_icc()/pic4893612.jpg"
+  },
+  {
+   "jeu": "Agricola",
+   "bgg_id": 31260,
+   "version_id": 27305,
+   "nom": "Ystari French edition 2008",
+   "annee": "2008",
+   "editeurs": [
+    "Ystari Games"
+   ],
+   "langues": [
+    "French"
+   ],
+   "image": "https://cf.geekdo-images.com/O9fG679e900C8qFqmSCzhg__original/img/0Mehl0G5bSeKsFKa6uxpQ3Gm76I=/0x0/filters:format(jpeg)/pic363468.jpg",
+   "miniature": "https://cf.geekdo-images.com/O9fG679e900C8qFqmSCzhg__small/img/cEGjWow4rpuhsv6cbcXaEOVVBc4=/fit-in/200x150/filters:strip_icc()/pic363468.jpg"
+  },
+  {
+   "jeu": "Agricola",
+   "bgg_id": 31260,
+   "version_id": 588548,
+   "nom": "Ystari French edition 2012",
+   "annee": "2012",
+   "editeurs": [
+    "Lookout Games",
+    "Ystari Games"
+   ],
+   "langues": [
+    "French"
+   ],
+   "image": "https://cf.geekdo-images.com/lEHwc5bP3HQdw8v6WZJ4zQ__original/img/lAp1PstFmoJxABoWcRJArG31HG8=/0x0/filters:format(jpeg)/pic6526510.jpg",
+   "miniature": "https://cf.geekdo-images.com/lEHwc5bP3HQdw8v6WZJ4zQ__small/img/cwOWksSp_28gNcIH_qX39Mplyx8=/fit-in/200x150/filters:strip_icc()/pic6526510.jpg"
+  }
+ ],
+ "detective-club": [
+  {
+   "jeu": "Detective Club",
+   "bgg_id": 256788,
+   "version_id": 413357,
+   "nom": "English/French/German edition",
+   "annee": "2018",
+   "editeurs": [
+    "IGAMES"
+   ],
+   "langues": [
+    "English",
+    "French",
+    "German"
+   ],
+   "image": "https://cf.geekdo-images.com/0cgi6KzYEtENHa256yCbJQ__original/img/TKmIP9u1tPmdQi0avkNMb8YvnOc=/0x0/filters:format(jpeg)/pic4270132.jpg",
+   "miniature": "https://cf.geekdo-images.com/0cgi6KzYEtENHa256yCbJQ__small/img/D3sJ3NPBl0hM-B9j9YPoJ2QGfAw=/fit-in/200x150/filters:strip_icc()/pic4270132.jpg"
+  },
+  {
+   "jeu": "Detective Club",
+   "bgg_id": 256788,
+   "version_id": 718726,
+   "nom": "French edition",
+   "annee": "0",
+   "editeurs": [
+    "Blackrock Games",
+    "IGAMES"
+   ],
+   "langues": [
+    "French"
+   ],
+   "image": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__original/img/WpTZVK2UO2otI7CcmBlPh1S8T4A=/0x0/filters:format(jpeg)/pic8328767.jpg",
+   "miniature": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__small/img/-nqX58NgJ_th5TM20xu6OLzsh90=/fit-in/200x150/filters:strip_icc()/pic8328767.jpg"
   }
  ]
 }
