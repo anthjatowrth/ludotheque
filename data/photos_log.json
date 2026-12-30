@@ -5235,5 +5235,41 @@
   "jeu": "the-crew-la-quete-de-la-planete-nine",
   "credit": "",
   "page": "https://www.espritjeu.com/jeu-d-ambiance/the-crew.html"
+ },
+ "https://www.ludum.fr/6112-large_default/gods-love-dinosaurs.jpg": {
+  "fichier": "img/jeux/gods-love-dinosaurs-1.jpg",
+  "jeu": "gods-love-dinosaurs",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
+ },
+ "https://www.ludum.fr/6112-product_default/gods-love-dinosaurs.jpg": {
+  "fichier": "img/jeux/gods-love-dinosaurs-2.jpg",
+  "jeu": "gods-love-dinosaurs",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
+ },
+ "https://www.ludum.fr/4571-large_default/gods-love-dinosaurs.jpg": {
+  "fichier": "img/jeux/gods-love-dinosaurs-3.jpg",
+  "jeu": "gods-love-dinosaurs",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
+ },
+ "https://www.ludum.fr/6115-large_default/gods-love-dinosaurs.jpg": {
+  "fichier": "img/jeux/gods-love-dinosaurs-4.jpg",
+  "jeu": "gods-love-dinosaurs",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
+ },
+ "https://www.ludum.fr/6114-large_default/gods-love-dinosaurs.jpg": {
+  "fichier": "img/jeux/gods-love-dinosaurs-5.jpg",
+  "jeu": "gods-love-dinosaurs",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
+ },
+ "https://www.ludum.fr/6113-large_default/gods-love-dinosaurs.jpg": {
+  "fichier": "img/jeux/gods-love-dinosaurs-6.jpg",
+  "jeu": "gods-love-dinosaurs",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
  }
 }
