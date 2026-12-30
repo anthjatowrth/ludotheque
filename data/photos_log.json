@@ -2337,5 +2337,47 @@
   "jeu": "velonimo",
   "credit": "Studio Stratosphères",
   "page": "https://www.studiostratospheres.com/jeu-velonimo/"
+ },
+ "https://www.matagot.com/324-large_default/paris-new-eden.jpg": {
+  "fichier": "img/jeux/paris-new-eden-1.jpg",
+  "jeu": "paris-new-eden",
+  "credit": "Matagot",
+  "page": "https://www.matagot.com/en/family-games/140-197-paris-new-eden.html"
+ },
+ "https://www.matagot.com/img/l/2.jpg": {
+  "fichier": "img/jeux/paris-new-eden-2.jpg",
+  "jeu": "paris-new-eden",
+  "credit": "Matagot",
+  "page": "https://www.matagot.com/en/family-games/140-197-paris-new-eden.html"
+ },
+ "https://www.matagot.com/img/l/3.jpg": {
+  "fichier": "img/jeux/paris-new-eden-3.jpg",
+  "jeu": "paris-new-eden",
+  "credit": "Matagot",
+  "page": "https://www.matagot.com/en/family-games/140-197-paris-new-eden.html"
+ },
+ "https://www.matagot.com/img/ets_megamenu/kyoto-no-neko-fr-en.jpg": {
+  "fichier": "img/jeux/paris-new-eden-4.jpg",
+  "jeu": "paris-new-eden",
+  "credit": "Matagot",
+  "page": "https://www.matagot.com/en/family-games/140-197-paris-new-eden.html"
+ },
+ "https://matagot.com/modules/modular/upload/img/6734a9d77c584.png": {
+  "fichier": "img/jeux/paris-new-eden-5.jpg",
+  "jeu": "paris-new-eden",
+  "credit": "Matagot",
+  "page": "https://www.matagot.com/en/family-games/140-197-paris-new-eden.html"
+ },
+ "https://bluecocker.com/wp-content/uploads/2021/09/Box-top.png": {
+  "fichier": "img/jeux/welcome-to-the-moon-1.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "Blue Cocker Games",
+  "page": "https://bluecocker.com/produit/welcome-to-the-moon/"
+ },
+ "https://bluecocker.com/wp-content/uploads/2021/03/Riptapis.png": {
+  "fichier": "img/jeux/welcome-to-the-moon-2.jpg",
+  "jeu": "welcome-to-the-moon",
+  "credit": "Blue Cocker Games",
+  "page": "https://bluecocker.com/produit/welcome-to-the-moon/"
  }
 }
