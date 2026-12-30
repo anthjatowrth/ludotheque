@@ -5271,5 +5271,101 @@
   "jeu": "gods-love-dinosaurs",
   "credit": "",
   "page": "https://www.ludum.fr/jeux-de-societe-strategie/gods-love-dinosaurs-1818"
+ },
+ "https://www.ludum.fr/43457-large_default/aftermath-le-cataclysme.jpg": {
+  "fichier": "img/jeux/aftermath-1.jpg",
+  "jeu": "aftermath",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/aftermath-le-cataclysme-635"
+ },
+ "https://www.ludum.fr/2472-large_default/aftermath-le-cataclysme.jpg": {
+  "fichier": "img/jeux/aftermath-2.jpg",
+  "jeu": "aftermath",
+  "credit": "",
+  "page": "https://www.ludum.fr/narratif-immersif/aftermath-le-cataclysme-635"
+ },
+ "https://www.ludum.fr/4865-large_default/brazil-imperial.jpg": {
+  "fichier": "img/jeux/brazil-imperial-1.jpg",
+  "jeu": "brazil-imperial",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-expert/brazil-imperial-1982"
+ },
+ "https://www.ludum.fr/4866-large_default/brazil-imperial.jpg": {
+  "fichier": "img/jeux/brazil-imperial-2.jpg",
+  "jeu": "brazil-imperial",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-societe-expert/brazil-imperial-1982"
+ },
+ "https://www.ludum.fr/44998-large_default/detective-club.jpg": {
+  "fichier": "img/jeux/detective-club-1.jpg",
+  "jeu": "detective-club",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/detective-club-1457"
+ },
+ "https://www.ludum.fr/44997-large_default/detective-club.jpg": {
+  "fichier": "img/jeux/detective-club-2.jpg",
+  "jeu": "detective-club",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeu-dambiance/detective-club-1457"
+ },
+ "https://www.ludum.fr/6930-large_default/dix.jpg": {
+  "fichier": "img/jeux/dix-1.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8599-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-2.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8600-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-3.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8737-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-4.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8601-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-5.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8602-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-6.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8624-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-7.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/img/c/8603-0_thumb.jpg": {
+  "fichier": "img/jeux/dix-8.jpg",
+  "jeu": "dix",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384"
+ },
+ "https://www.ludum.fr/1541-large_default/les-petites-bourgades.jpg": {
+  "fichier": "img/jeux/les-petites-bourgades-1.jpg",
+  "jeu": "les-petites-bourgades",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/les-petites-bourgades-524"
+ },
+ "https://www.ludum.fr/1542-large_default/les-petites-bourgades.jpg": {
+  "fichier": "img/jeux/les-petites-bourgades-2.jpg",
+  "jeu": "les-petites-bourgades",
+  "credit": "",
+  "page": "https://www.ludum.fr/jeux-de-strategie-en-famille/les-petites-bourgades-524"
  }
 }

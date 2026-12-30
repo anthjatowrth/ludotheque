@@ -1,52 +1,11 @@
 | Jeu | Éditeur | Page | Images |
 |---|---|---|---|
-| Aftermath | Plaid Hat Games | page introuvable | 0 |
-| Alma Mater | Plan B Games | page introuvable | 0 |
-| Betrayal at House on the Hill (3e édition) | Avalon Hill | page introuvable | 0 |
-| Brazil : Imperial | Super Meeple | page introuvable | 0 |
-| Carro Combo | Gigamic | page introuvable | 0 |
-| Cartographers | Intrafin Games, Thunderworks Games | page introuvable | 0 |
-| Citadelles (édition 2016) | Edge Entertainment | page introuvable | 0 |
-| Comanautes | Edge Entertainment, Plaid Hat Games | page introuvable | 0 |
-| Daimyo : La Renaissance de l'Empire | La Boîte de Jeu | page introuvable | 0 |
-| Dead of Winter : À la croisée des chemins | Filosofia Éditions | page introuvable | 0 |
-| Deep Blue | ? | page introuvable | 0 |
-| Délit de Faciès | ? | page introuvable | 0 |
-| Detective Club | Blackrock Games, IGAMES | page introuvable | 0 |
-| Dice Theme Park | Alley Cat Games, Super Meeple | page introuvable | 0 |
-| Dice Throne Saison 1 : Moine vs Paladin | Lucky Duck Games | page introuvable | 0 |
-| Dix | Alderac Entertainment Group, Flatout Games, Lucky Duck Games | page introuvable | 0 |
-| Enigma | ? | page introuvable | 0 |
-| Escape Tales : The Awakening | ? | page introuvable | 0 |
-| Esquissé ? 8 joueurs | Goliath Games | page introuvable | 0 |
-| Full Metal Planète | Ludodélire | page introuvable | 0 |
-| Glasgow | Funforge, Lookout Games | page introuvable | 0 |
-| Gloomhaven | Cephalofair Games | page introuvable | 0 |
-| Gods Love Dinosaurs | Catch Up Games | page introuvable | 0 |
-| Hit ! Extrême | Pixie Games | page introuvable | 0 |
-| Kosmopoli:t | Jeux Opla | page introuvable | 0 |
-| L'Insondable | Fantasy Flight Games | page introuvable | 0 |
-| Le Roi des 12 | Lucky Duck Games | page introuvable | 0 |
-| Le Trône de Fer : B'Twix | Fantasy Flight Games | page introuvable | 0 |
-| Les Châteaux de Bourgogne | alea, Ravensburger AG | page introuvable | 0 |
-| Les Petites Bourgades | Lucky Duck Games | page introuvable | 0 |
-| Llama Land | Funforge | page introuvable | 0 |
-| Loading | Lumberjacks Studio | page introuvable | 0 |
-| Loups-Garous pour une nuit | Ravensburger AG | page introuvable | 0 |
-| Mafia de Cuba | Lui-même | page introuvable | 0 |
-| MicroMacro : Crime City 2 (Full House) | Blackrock Games | page introuvable | 0 |
-| Nouvelles Contrées | Olibrius Editions | page introuvable | 0 |
-| Paris : New Eden | Matagot | page introuvable | 0 |
-| Port Royal : Big Box | Funforge, Pegasus Spiele | page introuvable | 0 |
-| Q.E. (Quantitative Easing) | Lucky Duck Games | page introuvable | 0 |
-| Ricochet : À la poursuite du Comte Courant | Flip Flap Editions | page introuvable | 0 |
-| Shadows : Amsterdam | Libellud | page introuvable | 0 |
-| Similo : Contes | Gigamic, Horrible Guild | page introuvable | 0 |
-| Small World of Warcraft | Blizzard Entertainment, Days of Wonder | page introuvable | 0 |
-| Spy Club | Foxtrot Games, Renegade Game Studios | page introuvable | 0 |
-| Sur une échelle de 1 à T-Rex | Exploding Kittens | page introuvable | 0 |
-| The Crew : La Quête de la Planète Nine | IELLO, KOSMOS | page introuvable | 0 |
-| The Mind | Oya | page introuvable | 0 |
-| Welcome to the Moon | Blue Cocker Games | page introuvable | 0 |
-| Welcome To… Your Perfect Home | Blue Cocker Games | page introuvable | 0 |
-| Wonder Book | ? | page introuvable | 0 |
+| Aftermath |  | https://www.ludum.fr/narratif-immersif/aftermath-le-cataclysme-635 | 2 | 615401 o, 55 img : https://www.ludum.fr/43457-large_default/aftermath-le-cataclysme.jpg https://www.ludum.fr/img/c/8599-0_thumb.jpg https://www.ludum.fr/img/c/8600-0_thumb.jpg https://www.ludum.fr/img/c/8737-0_thumb.jpg |
+| Alma Mater |  | https://www.ludum.fr/jeux-de-societe-expert/alma-mater-1208 | 0 | 730098 o, 98 img : https://www.ludum.fr/c/8616-large_default/gestion-optimisation.jpg https://www.ludum.fr/c/8617-large_default/conquete-affrontement.jpg https://www.ludum.fr/c/8618-large_default/narratif-immersif.jpg https://www.ludum.fr/49592-large_default/wondrous-creatures-winterfall-extension.jpg |
+| Brazil : Imperial |  | https://www.ludum.fr/jeux-de-societe-expert/brazil-imperial-1982 | 2 | 604330 o, 64 img : https://www.ludum.fr/4865-large_default/brazil-imperial.jpg https://www.ludum.fr/img/c/8599-0_thumb.jpg https://www.ludum.fr/img/c/8600-0_thumb.jpg https://www.ludum.fr/img/c/8737-0_thumb.jpg |
+| Carro Combo |  | https://www.philibertnet.com/fr/gigamic/86037-carro-combo-3421272422913.html | 0 | 1391296 o, 95 img : https://cdn1.philibertnet.com/935894-large_default/cataclysme-3770043646004.jpg https://cdn1.philibertnet.com/935895-large_default/cataclysme-3770043646004.jpg https://cdn1.philibertnet.com/933500-large_default/quarto-35-ans-3421276274914.jpg https://cdn1.philibertnet.com/933501-large_default/quarto-35-ans-3421276274914.jpg |
+| Comanautes |  | https://www.philibertnet.com/fr/plaid-hat-games/73412-comanautes-8435407625211.html (HTTP Error 500: Internal Server Error) | 0 |
+| Detective Club |  | https://www.ludum.fr/jeu-dambiance/detective-club-1457 | 2 | 621042 o, 61 img : https://www.ludum.fr/44998-large_default/detective-club.jpg https://www.ludum.fr/img/c/8599-0_thumb.jpg https://www.ludum.fr/img/c/8600-0_thumb.jpg https://www.ludum.fr/img/c/8737-0_thumb.jpg |
+| Dice Theme Park |  | https://www.philibertnet.com/fr/super-meeple/110383-dice-theme-park-3770023051156.html | 0 | 1379723 o, 93 img : https://cdn1.philibertnet.com/919737-large_default/la-baie-des-marchands-eleveur-de-dragons-3665361046929.jpg https://cdn1.philibertnet.com/907737-large_default/itheria-3760426550493.jpg https://cdn1.philibertnet.com/907738-large_default/itheria-3760426550493.jpg https://cdn1.philibertnet.com/906595-large_default/pagan-chemins-de-lillusion-3760426550455.jpg |
+| Dix |  | https://www.ludum.fr/jeux-d-ambiance-en-famille/dix-2384 | 8 | 652229 o, 67 img : https://www.ludum.fr/6930-large_default/dix.jpg https://www.ludum.fr/img/c/8599-0_thumb.jpg https://www.ludum.fr/img/c/8600-0_thumb.jpg https://www.ludum.fr/img/c/8737-0_thumb.jpg |
+| Les Petites Bourgades |  | https://www.ludum.fr/jeux-de-strategie-en-famille/les-petites-bourgades-524 | 2 | 665228 o, 72 img : https://www.ludum.fr/1541-large_default/les-petites-bourgades.jpg https://www.ludum.fr/img/c/8599-0_thumb.jpg https://www.ludum.fr/img/c/8600-0_thumb.jpg https://www.ludum.fr/img/c/8737-0_thumb.jpg |
