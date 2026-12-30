@@ -1,0 +1,32 @@
+name: pilote-photos
+on:
+  workflow_dispatch:
+  push:
+    paths: [pilote/urls.txt]
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger les candidats
+        run: |
+          cd pilote
+          while read -r nom url; do
+            [ -z "$nom" ] && continue
+            ext="${url##*.}"; ext="${ext%%\?*}"
+            code=$(curl -sL -A "Mozilla/5.0 (ludotheque perso)" -o "$nom.$ext" -w '%{http_code}' --max-time 30 "$url")
+            echo "$nom $code $(stat -c%s "$nom.$ext" 2>/dev/null)" | tee -a rapport.txt
+            [ "$code" = "200" ] || rm -f "$nom.$ext"
+          done < urls.txt
+          # vignettes 800px pour vérification
+          sudo apt-get -qq install -y imagemagick >/dev/null 2>&1 || true
+          for f in *.jpg *.png; do [ -f "$f" ] && mogrify -resize '800x800>' -quality 82 "$f"; done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add pilote
+          git commit -m "Pilote photos : téléchargement des candidats" || exit 0
+          git push
