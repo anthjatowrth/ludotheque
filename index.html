@@ -157,6 +157,7 @@ dialog::backdrop{background:rgba(36,30,28,.55)}
 .reco-item .ph{font-size:30px}
 .reco-item h3{font-size:1.05rem}
 .reco-item .why{font-size:13px;color:var(--text-muted);margin-top:4px}
+.alt-title{font-size:17px;margin:22px 0 2px}
 .reco-item .rank{font-family:var(--font-display);color:var(--accent-terracotta);font-weight:700}
 .note{font-size:13px;color:var(--text-muted);margin-top:14px}
 
@@ -353,92 +354,134 @@ window.addEventListener("popstate",()=>{ const id=location.hash.slice(1); if(id 
 $("#dlg").addEventListener("close",()=>{ if(location.hash) history.replaceState(null,"",location.pathname+location.search); if(fromQuiz){ fromQuiz=false; $("#quiz").showModal(); } });
 $("#dlg").addEventListener("click",e=>{ if(e.target.id==="dlg") closeGame(); });
 
-/* ---------- Quiz ---------- */
-const QUESTIONS = [
-  {key:"n", title:"Vous êtes combien autour de la table ?", cols:true,
-   options:[1,2,3,4,5,6,7,8].map(n=>({v:n,label:n===8?"8+":String(n)}))},
-  {key:"duree", title:"Plutôt une partie…",
-   options:[{v:"rapide",label:"Rapide",sub:"30 minutes max",ic:"rapide"},{v:"moyenne",label:"Moyenne",sub:"entre 30 min et 1 h",ic:"moyen"},{v:"longue",label:"Longue",sub:"on a la soirée devant nous",ic:"strategie"},{v:"any",label:"Peu importe",ic:"any"}]},
-  {key:"tete", title:"Côté prise de tête ?",
-   options:[{v:"simple",label:"Simple à prendre en main",sub:"règles en 5 minutes",ic:"simple"},{v:"moyen",label:"Un peu de réflexion",sub:"sans y laisser de neurones",ic:"moyen"},{v:"costaud",label:"On veut se creuser la tête",sub:"stratégie, optimisation",ic:"costaud"},{v:"any",label:"Peu importe",ic:"any"}]},
-  {key:"style", title:"Tu aimes plutôt…",
-   options:[{v:"histoire",label:"Vivre une histoire",sub:"scénario, aventure, cartes à lire",ic:"narratif"},{v:"optim",label:"Optimiser et calculer",sub:"bien jouer ses coups, construire",ic:"strategie"},{v:"deduire",label:"Déduire et résoudre",sub:"enquête, énigmes, escape game",ic:"deduction"},{v:"rire",label:"Rigoler ensemble",sub:"bluff, ambiance, chambrage",ic:"ambiance"},{v:"any",label:"Un peu de tout",ic:"any"}]},
-  {key:"ambiance", title:"En équipe ou chacun pour soi ?",
-   options:[{v:"coop",label:"Tous ensemble",sub:"on gagne ou on perd ensemble",ic:"coop"},{v:"semicoop",label:"Ensemble… jusqu'à la trahison",sub:"semi-coopératif, traître",ic:"semicoop"},{v:"versus",label:"Chacun pour soi",sub:"que le meilleur gagne",ic:"versus"},{v:"any",label:"Peu importe",ic:"any"}]},
-  {key:"envie", title:"Une envie en particulier ?", multi:true,
-   options:[{v:"aventure",label:"Une campagne à suivre",ic:"aventure"},{v:"escape",label:"Un escape game",ic:"escape"},{v:"horreur",label:"Se faire peur",ic:"horreur"},{v:"plis",label:"Un jeu de plis",ic:"plis"},{v:"famille",label:"Un jeu familial",ic:"famille"}]},
+/* ---------- Quiz adaptatif ----------
+   Chaque réponse filtre les jeux. La question suivante est celle qui départage le mieux les jeux restants
+   (on saute celles qui ne trancheraient rien) ; les choix qui ne mènent à aucun jeu ne sont pas proposés,
+   et le quiz s'arrête dès qu'il reste 5 jeux ou moins, ou qu'aucune question ne permet plus de trancher. */
+const Q_DUREE = {
+  rapide:{label:"Rapide",sub:"30 minutes max",ic:"rapide",t:g=>g.duree&&g.duree[0]<=30},
+  moyenne:{label:"Moyenne",sub:"entre 30 min et 1 h 15",ic:"moyen",t:g=>g.duree&&g.duree[0]<=75&&g.duree[1]>=30},
+  longue:{label:"Longue",sub:"on a la soirée devant nous",ic:"strategie",t:g=>g.duree&&g.duree[1]>=75}};
+const TETE = {
+  simple:{label:"Simple à prendre en main",sub:"règles en 5 minutes",ic:"simple"},
+  moyen:{label:"Un peu de réflexion",sub:"sans y laisser de neurones",ic:"moyen"},
+  costaud:{label:"On veut se creuser la tête",sub:"stratégie, optimisation",ic:"costaud"}};
+const STYLE = {
+  histoire:{label:"Vivre une histoire",sub:"scénario, aventure, cartes à lire",ic:"narratif",t:g=>hasTheme(g,"narratif")||hasTheme(g,"aventure")},
+  optim:{label:"Optimiser et calculer",sub:"bien jouer ses coups, construire",ic:"strategie",t:g=>hasTheme(g,"strategie")||(g.poids||0)>=2.2},
+  deduire:{label:"Déduire et résoudre",sub:"enquête, énigmes, escape game",ic:"deduction",t:g=>hasTheme(g,"deduction")||hasTheme(g,"escape")},
+  rire:{label:"Rigoler ensemble",sub:"bluff, ambiance, chambrage",ic:"ambiance",t:g=>hasTheme(g,"ambiance")||hasTheme(g,"bluff")}};
+const INTER = {
+  coop:{label:"Tous ensemble",sub:"on gagne ou on perd ensemble",ic:"coop",t:g=>hasTheme(g,"coop")},
+  semicoop:{label:"Ensemble… jusqu'à la trahison",sub:"semi-coopératif, traître",ic:"semicoop",t:g=>hasTheme(g,"semicoop")},
+  versus:{label:"Chacun pour soi",sub:"que le meilleur gagne",ic:"versus",t:g=>!hasTheme(g,"coop")&&!hasTheme(g,"semicoop")}};
+const ENVIES = ["aventure","narratif","escape","deduction","horreur","plis","bluff","famille","ambiance"];
+const fromDict = d => Object.entries(d).map(([v,o])=>({v,...o}));
+const QBANK = [
+  {key:"n", title:"Vous êtes combien autour de la table ?", cols:true, first:true,
+   opts:()=>[1,2,3,4,5,6,7,8].map(n=>({v:n,label:n===8?"8+":String(n),t:g=>fits(g,n)}))},
+  {key:"duree", title:"Plutôt une partie…", opts:()=>fromDict(Q_DUREE)},
+  {key:"tete", title:"Côté prise de tête ?", opts:()=>fromDict(TETE).map(o=>({...o,t:g=>!g.poids||poidsCat(g.poids)===o.v}))},
+  {key:"inter", title:"En équipe ou chacun pour soi ?", opts:()=>fromDict(INTER)},
+  {key:"style", title:"Tu aimes plutôt…", opts:()=>fromDict(STYLE)},
+  {key:"envie", title:"Une envie en particulier ?", dyn:true,
+   opts:()=>ENVIES.map(id=>{const t=THEMES.find(x=>x.id===id); return {v:id,label:t.label,ic:id,t:g=>hasTheme(g,id)};})},
+  {key:"univ", title:"Un univers qui vous tente ?", dyn:true,
+   opts:()=>Object.entries(UNIV).map(([v,label])=>({v,label,t:g=>(g.univers||[]).includes(v)}))},
+  {key:"meca", title:"Une façon de jouer qui vous plaît ?", dyn:true,
+   opts:()=>Object.entries(MECA).map(([v,label])=>({v,label,t:g=>(g.mecaniques||[]).includes(v)}))},
 ];
-let qStep=0, qAns={};
+const QMAX = 7;
+let qHist = [];   // [{key, v}] dans l'ordre des réponses
 
-function recommend(a){
-  const pool = JEUX.filter(g=>g.joueurs && fits(g,a.n));
-  const scored = pool.map(g=>{
-    let s=0; const why=[];
-    const dmax=g.duree?g.duree[1]:null;
-    if(a.duree!=="any" && dmax!=null){
-      const cat = dmax<=30?"rapide":dmax<=60?"moyenne":"longue";
-      if(cat===a.duree){ s+=3; why.push(fmtD(g)); }
-      else if((a.duree==="rapide"&&dmax<=45)||(a.duree==="longue"&&dmax>=50)||(a.duree==="moyenne"&&dmax>=25&&dmax<=75)) s+=1;
-      else s-=2;
-    }
-    const pc = poidsCat(g.poids);
-    if(a.tete!=="any" && pc){
-      if(pc===a.tete){ s+=3; why.push({simple:"facile à expliquer",moyen:"un peu de réflexion",costaud:"de quoi se creuser la tête"}[pc]); }
-      else if(!(pc==="moyen"||a.tete==="moyen")) s-=2;
-    }
-    const coop=hasTheme(g,"coop"), semi=hasTheme(g,"semicoop");
-    const st={histoire:["narratif","aventure"],deduire:["deduction","escape"],rire:["ambiance","bluff"]}[a.style];
-    if(st){ if(st.some(t=>hasTheme(g,t))){ s+=3; why.push({histoire:"une vraie histoire",deduire:"de quoi se creuser les méninges",rire:"ambiance garantie"}[a.style]); } else s-=1; }
-    if(a.style==="optim"){ if(hasTheme(g,"strategie")||(g.poids||0)>=2.2){ s+=3; why.push("des choix à optimiser"); } else s-=1; }
-    if(a.ambiance==="coop"){ if(coop){ s+=3; why.push("coopératif"); } else s-=2; }
-    if(a.ambiance==="semicoop"){ if(semi){ s+=3; why.push("avec un traître possible"); } else if(coop) s+=1; else s-=1; }
-    if(a.ambiance==="versus"){ if(!coop&&!semi){ s+=2; why.push("chacun pour soi"); } else s-=2; }
-    for(const e of (a.envie||[])) if(hasTheme(g,e)){ s+=2; why.push(THEMES.find(t=>t.id===e).label.toLowerCase()); }
-    return {g,s,why};
-  }).sort((x,y)=>y.s-x.s || x.g._sort.localeCompare(y.g._sort));
-  return {list:scored.slice(0,5), filled:JEUX.filter(g=>g.joueurs).length};
+const qOpt = (key,v) => QBANK.find(q=>q.key===key).opts().find(o=>String(o.v)===String(v));
+function poolFrom(hist, skip=-1){
+  let p = JEUX.filter(g=>g.joueurs);
+  hist.forEach((h,i)=>{ if(i!==skip && h.v!=="any"){ const o=qOpt(h.key,h.v); p=p.filter(o.t); } });
+  return p;
+}
+// options proposées pour une question, avec le nombre de jeux restants pour chacune
+function optionsFor(Q, pool){
+  let o = Q.opts().map(x=>({...x,c:pool.filter(x.t).length})).filter(x=>x.c>0);
+  if(Q.dyn) o = o.filter(x=>x.c<pool.length).sort((a,b)=>b.c-a.c).slice(0,6);
+  return o;
+}
+// questions dans un ordre naturel (du plus général au plus précis), en sautant celles qui ne départagent rien
+function nextQuestion(pool){
+  const asked = new Set(qHist.map(h=>h.key));
+  if(!asked.has("n")) return QBANK[0];
+  if(qHist.some(h=>h.key==="stop") || pool.length<=5 || qHist.length>QMAX) return null;
+  for(const Q of QBANK){
+    if(asked.has(Q.key)) continue;
+    const o = optionsFor(Q,pool);
+    if(o.length>=2 && o.some(x=>x.c<=pool.length*.75)) return Q;   // une réponse doit vraiment réduire la liste
+  }
+  return null;
+}
+// qualité de l'accord, pour classer les jeux qui restent
+function fitScore(g){
+  let s=0;
+  for(const h of qHist){
+    if(h.v==="any") continue;
+    if(h.key==="tete" && g.poids){ const target={simple:1.3,moyen:2.15,costaud:3.2}[h.v]; s+=1-Math.min(1,Math.abs(g.poids-target)/1.5); }
+    else if(h.key==="duree" && g.duree){ const m=(g.duree[0]+g.duree[1])/2, target={rapide:20,moyenne:50,longue:120}[h.v]; s+=1-Math.min(1,Math.abs(m-target)/target); }
+    else if(h.key==="n" && g.joueurs){ s+= (g.joueurs[0]<h.v && g.joueurs[1]>h.v) ? .5 : .3; }
+    else s+=1;
+  }
+  return s + (g.resume?.1:0) + ((g.photos||[]).length?.1:0);
+}
+const whyOf = g => qHist.filter(h=>h.v!=="any"&&h.key!=="n").map(h=>qOpt(h.key,h.v).label.toLowerCase());
+
+function recoCard(g,i,extra){
+  return `<button class="reco-item" data-id="${g.id}"><div class="thumb">${thumb(g)}</div>
+    <div>${i!=null?`<div class="rank">${i+1}.</div>`:""}<h3>${esc(g.titre)}</h3>
+    <div class="why">${[fmtP(g),fmtD(g),...(extra||whyOf(g))].filter((v,k,a)=>v&&a.indexOf(v)===k).join(" · ")}</div></div></button>`;
+}
+function renderResults(pool){
+  const list = pool.map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s||x.g._rnd-y.g._rnd).slice(0,5);
+  // pistes voisines : les jeux qu'on aurait en lâchant UN seul critère
+  const ids = new Set(pool.map(g=>g.id)), alt=[];
+  if(pool.length<5) qHist.forEach((h,i)=>{
+    if(h.v==="any"||h.key==="n") return;
+    const lab = qOpt(h.key,h.v).label.toLowerCase();
+    poolFrom(qHist,i).filter(g=>!ids.has(g.id)).map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s).slice(0,2)
+      .forEach(x=>{ if(!alt.some(a=>a.g.id===x.g.id)){ alt.push({...x,lab}); ids.add(x.g.id);} });
+  });
+  const altShown = alt.sort((x,y)=>y.s-x.s).slice(0,4);
+  return `<h2>${list.length===1?"Le jeu qu'il vous faut":"On vous conseille…"}</h2>
+    <p class="step">${pool.length} jeu${pool.length>1?"x":""} coche${pool.length>1?"nt":""} toutes vos cases${pool.length>5?" (voici les 5 qui collent le mieux)":""}.</p>
+    <div class="reco">${list.map((x,i)=>recoCard(x.g,i)).join("")}</div>
+    ${altShown.length?`<h3 class="alt-title">Et si vous êtes un peu souples…</h3>
+      <div class="reco">${altShown.map(x=>recoCard(x.g,null,[`pas « ${x.lab} », mais tout le reste colle`])).join("")}</div>`:""}`;
 }
 
 function renderQuiz(){
   const body=$("#quizBody");
   const close=`<div class="close"><button type="button" aria-label="Fermer" onclick="document.getElementById('quiz').close()">×</button></div>`;
-  if(qStep>=QUESTIONS.length){
-    const {list,filled}=recommend(qAns);
-    const best=list.filter(x=>x.s>0);
-    const shown=best.length?best:list.slice(0,3);
-    body.innerHTML = `${close}<div class="quiz">
-      <h2>${shown.length?"On vous conseille…":"Aucun jeu pour ce nombre de joueurs"}</h2>
-      ${shown.length&&!best.length?`<p class="step">Rien ne colle parfaitement, mais voici ce qui s'en approche le plus.</p>`:""}
-      <div class="reco">${shown.map((x,i)=>`<button class="reco-item" data-id="${x.g.id}">
-        <div class="thumb">${thumb(x.g)}</div>
-        <div><div class="rank">${i+1}.</div><h3>${esc(x.g.titre)}</h3>
-        <div class="why">${[fmtP(x.g),...x.why].filter((v,k,arr)=>v&&arr.indexOf(v)===k).join(" · ")}</div></div></button>`).join("")}</div>
-      ${filled<JEUX.length?`<p class="note">Le quiz se base pour l'instant sur les ${filled} jeux dont la fiche est complète. Les autres arrivent bientôt.</p>`:""}
-      <div class="quiz-nav"><button class="back" type="button" onclick="qStep--;renderQuiz()">← Modifier</button><button class="btn-random" type="button" onclick="startQuiz()">Recommencer</button></div>
-    </div>`;
+  const pool = poolFrom(qHist), Q = nextQuestion(pool);
+  const back = qHist.length?`<button class="back" type="button" onclick="qHist.pop();renderQuiz()">← Retour</button>`:"<span></span>";
+  if(!Q){
+    body.innerHTML = `${close}<div class="quiz">${renderResults(pool)}
+      <div class="quiz-nav">${back}<button class="btn-random" type="button" onclick="startQuiz()">Recommencer</button></div></div>`;
     body.querySelectorAll(".reco-item").forEach(b=>b.onclick=()=>openGame(b.dataset.id));
-    return;
+    $("#quiz").scrollTop=0; return;
   }
-  const Q=QUESTIONS[qStep], cur=qAns[Q.key];
+  const opts = optionsFor(Q,pool), num = qHist.length+1;
   body.innerHTML = `${close}<div class="quiz">
-    <div class="progress">${QUESTIONS.map((_,i)=>`<i class="${i<=qStep?"on":""}"></i>`).join("")}</div>
-    <div class="step">Question ${qStep+1} sur ${QUESTIONS.length}${Q.multi?" · plusieurs choix possibles":""}</div>
+    <div class="step">Question ${num}${qHist.length?` · <b>${pool.length}</b> jeu${pool.length>1?"x":""} en lice`:""}</div>
     <h2>${Q.title}</h2>
-    <div class="answers ${Q.cols?"cols":""}">${Q.options.map(o=>{
-      const on = Q.multi ? (cur||[]).includes(o.v) : cur===o.v;
-      return `<button class="answer" type="button" data-v="${o.v}" aria-pressed="${on}">${o.ic?icon(o.ic):""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`;
-    }).join("")}</div>
-    <div class="quiz-nav">${qStep?`<button class="back" type="button" onclick="qStep--;renderQuiz()">← Retour</button>`:"<span></span>"}
-      ${Q.multi?`<button class="btn-forest" type="button" onclick="qStep++;renderQuiz()">${(cur||[]).length?"Voir mes jeux":"Pas d'envie précise, voir mes jeux"}</button>`:""}</div>
+    <div class="answers ${Q.cols?"cols":""}">${opts.map(o=>
+      `<button class="answer" type="button" data-v="${o.v}">${o.ic?icon(o.ic):""}<span><b>${o.label}</b>${Q.cols?"":`<small>${o.sub?o.sub+" · ":""}${o.c} jeu${o.c>1?"x":""}</small>`}</span></button>`).join("")}
+      ${Q.first?"":`<button class="answer" type="button" data-v="any">${icon("any")}<span><b>${Q.dyn?"Pas spécialement":"Peu importe"}</b></span></button>`}</div>
+    <div class="quiz-nav">${back}${qHist.length&&pool.length<=15?`<button class="btn-forest" type="button" onclick="qHist.push({key:'stop',v:'any'});renderQuiz()">Voir les ${pool.length} jeux</button>`:""}</div>
   </div>`;
   body.querySelectorAll(".answer").forEach(b=>b.onclick=()=>{
-    const raw=b.dataset.v, v = Q.key==="n" ? +raw : raw;
-    if(Q.multi){ const s=new Set(qAns[Q.key]||[]); s.has(v)?s.delete(v):s.add(v); qAns[Q.key]=[...s]; renderQuiz(); }
-    else { qAns[Q.key]=v; qStep++; renderQuiz(); }
+    const v = b.dataset.v==="any" ? "any" : (Q.key==="n" ? +b.dataset.v : b.dataset.v);
+    qHist.push({key:Q.key,v}); renderQuiz();
   });
   $("#quiz").scrollTop=0;
 }
-function startQuiz(){ fromQuiz=false; qStep=0; qAns={}; renderQuiz(); if(!$("#quiz").open) $("#quiz").showModal(); }
+function startQuiz(){ fromQuiz=false; qHist=[]; JEUX.forEach(g=>g._rnd=Math.random()); renderQuiz(); if(!$("#quiz").open) $("#quiz").showModal(); }
 $("#quizBtn").addEventListener("click",startQuiz);
 $("#quiz").addEventListener("click",e=>{ if(e.target.id==="quiz") $("#quiz").close(); });
 
