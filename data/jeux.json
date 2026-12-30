@@ -22,7 +22,6 @@
   "resume": "Un petit jeu de cartes coopératif : ensemble, on essaie d'accomplir un maximum de missions imposées, sans jamais montrer ni annoncer ses cartes.",
   "tour": "Tu poses une de tes cartes sur l'une des piles du centre, à condition qu'elle partage la valeur ou le symbole avec la carte du dessus. Dès que les cartes visibles remplissent une mission, elle est validée et remplacée. On peut parler, mais pas dire ce qu'on a en main.",
   "img_boite": "https://cf.geekdo-images.com/VBZX2XOUgHa1JP3by5nerw__original/img/eBgeL0gdcMxJiyGpf8uf3DN1JYo=/0x0/filters:format(jpeg)/pic6705052.jpg",
-  "img_jeu": "",
   "bgg_id": 246761,
   "poids": 1.1,
   "mecaniques": [
@@ -58,7 +57,6 @@
   "resume": "La version anniversaire du 6 qui prend, avec des cartes spéciales en plus. Le but : ramasser le moins de têtes de bœuf possible.",
   "tour": "Tout le monde choisit une carte en secret et on les révèle ensemble. Dans l'ordre croissant, chaque carte va au bout de la rangée qui lui correspond. Celui qui pose la sixième carte d'une rangée ramasse les cinq autres et leurs têtes de bœuf.",
   "img_boite": "https://cf.geekdo-images.com/o2thwkhRAm49a4y8ggHJzA__original/img/AMJ3jIjHrKgGOOiw7p-kUQB71GM=/0x0/filters:format(png)/pic4923766.png",
-  "img_jeu": "",
   "bgg_id": 268586,
   "poids": 1.21,
   "mecaniques": [
@@ -99,7 +97,6 @@
   "resume": "La version à deux de 7 Wonders : on développe sa civilisation sur trois âges, avec trois façons de gagner (militaire, science ou points). Un des meilleurs jeux en duel.",
   "tour": "La partie dure trois âges. À chaque âge, les cartes sont disposées en pyramide, certaines face cachée. À ton tour, tu prends une carte accessible et tu la construis (en payant les ressources qui te manquent, plus cher si l'adversaire les produit), tu la défausses contre des pièces, ou tu t'en sers pour bâtir une de tes merveilles. Trois façons de gagner : repousser l'adversaire jusqu'au bout de la piste militaire, réunir six symboles scientifiques différents, ou avoir le plus de points à la fin du troisième âge.",
   "img_boite": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__original/img/Ju836WNSaW7Mab9Vjq2TJ_FqhWQ=/0x0/filters:format(jpeg)/pic2576399.jpg",
-  "img_jeu": "",
   "bgg_id": 173346,
   "poids": 2.23,
   "mecaniques": [
@@ -133,7 +130,6 @@
   "resume": "Tout le monde dessine la même chose sur une seule feuille, un trait chacun. Tout le monde sauf un : le faux artiste, qui ne connaît pas le mot et doit faire semblant.",
   "tour": "Chacun ajoute un seul trait au dessin commun, deux tours de table. Puis on vote pour démasquer le faux artiste. S'il est démasqué, il peut encore gagner en devinant le mot.",
   "img_boite": "https://cf.geekdo-images.com/5Q5YHxJeVp6PAhfv5Ct0-g__original/img/yRNioltDOtjrTRXa0HHoTTCWNf8=/0x0/filters:format(png)/pic3678404.png",
-  "img_jeu": "",
   "bgg_id": 135779,
   "poids": 1.09,
   "mecaniques": [
@@ -166,7 +162,6 @@
   "resume": "Intrigues dans un royaume sous-marin : on rassemble des alliés pour recruter des seigneurs puissants et prendre le contrôle de territoires. Le matériel est superbe.",
   "tour": "À ton tour, trois choix. Explorer : tu retournes les cartes Allié une à une, et chaque adversaire peut acheter celle qui vient d'apparaître ; si personne ne l'achète, tu peux la garder ou continuer. Demander le soutien du Conseil : tu récupères une pile d'alliés d'une même race. Ou recruter un seigneur en payant avec des alliés de races différentes. Les seigneurs donnent des pouvoirs permanents et permettent de contrôler des territoires. La partie se termine quand quelqu'un recrute son septième seigneur.",
   "img_boite": "https://cf.geekdo-images.com/D6es1xRTLkIn8D-c0K-pnQ__original/img/Eeqri4AOnk2xBGsqb-IfCt-jc2Y=/0x0/filters:format(jpeg)/pic5060602.jpg",
-  "img_jeu": "",
   "bgg_id": 155987,
   "poids": 2.32,
   "mecaniques": [
@@ -201,7 +196,6 @@
   "resume": "Une aventure coopérative et narrative : l'humanité a disparu et de petits animaux tentent de faire vivre leur colonie dans les ruines. Le plateau est un grand livre dont les pages forment les lieux visités.",
   "tour": "Une partie, c'est une mission tirée du Livre d'aventure, qui sert aussi de plateau. À ton tour, tu pioches 5 cartes Action : ce sont elles qui te font bouger, fouiller ou combattre. Pour réussir un test, tu poses une carte avec le bon symbole et tu peux en ajouter d'autres pour atteindre la difficulté. Pendant ce temps, une carte Calamité est révélée et des cartes Menace remplissent une piste : quand elle déborde, les ennemis passent à l'attaque. Entre deux missions, on rentre gérer la colonie, et c'est elle qu'il faut garder à flot pour gagner la campagne.",
   "img_boite": "https://cf.geekdo-images.com/opT6XgMnqBAFwoCgCvtdqg__original/img/M6mGBgfFOp1fN3LiwFDnfsCBQAI=/0x0/filters:format(png)/pic6013552.png",
-  "img_jeu": "",
   "bgg_id": 281946,
   "poids": 2.89,
   "mecaniques": [
@@ -237,7 +231,6 @@
   "resume": "Le grand classique du placement d'ouvriers : on développe sa ferme au XVIIe siècle en labourant, semant, élevant des animaux et agrandissant sa maison, tout en nourrissant sa famille.",
   "tour": "La partie dure 14 manches, et chaque manche ajoute une nouvelle action au plateau. Chacun à son tour, on place un membre de sa famille sur une case libre : prendre du bois, de l'argile ou de la nourriture, labourer, semer, poser des clôtures, agrandir la maison, ou faire un enfant, qui deviendra un ouvrier de plus. Une case prise est bloquée pour les autres. À certaines manches, c'est la moisson : il faut nourrir toute la famille, sinon on prend des cartes Mendicité. À la fin, on marque des points pour une ferme variée et bien remplie.",
   "img_boite": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__original/img/KSsKQCdlG81GGpkgyzYyHPCzAHc=/0x0/filters:format(jpeg)/pic4893612.jpg",
-  "img_jeu": "",
   "bgg_id": 31260,
   "poids": 3.64,
   "mecaniques": [
@@ -270,7 +263,6 @@
   "resume": "Un jeu de rôle silencieux : Alice a disparu, et ses proches enquêtent pendant 90 minutes en ne communiquant que par SMS sur leurs téléphones, avec une bande-son en fond.",
   "tour": "Pas de vrais tours : pendant que le chrono tourne, chacun écrit en personnage dans la conversation de groupe ou en privé. À certains moments, on révèle des cartes indices qu'il faut intégrer à l'histoire. À la fin, on découvre ce qui est arrivé à Alice.",
   "img_boite": "",
-  "img_jeu": "",
   "bgg_id": null,
   "poids": 1.6,
   "mecaniques": [
@@ -302,7 +294,6 @@
   "resume": "On dirige une université à la Renaissance : attirer étudiants et professeurs, acheter des livres et faire rayonner son établissement. Un jeu de placement exigeant.",
   "tour": "La partie dure six manches. À chaque manche, tu envoies tes maîtres (4 à 6) sur le plateau pour recruter des étudiants, embaucher des professeurs, faire de la recherche ou acheter des livres. Les livres sont la monnaie du savoir : un étudiant en coûte, un professeur encore plus, et il faut des ducats pour en acheter, ce qui pousse à commercer avec les autres joueurs. Le but est d'accumuler le plus de prestige en fin de partie.",
   "img_boite": "https://cf.geekdo-images.com/Cg1rHNyTZGeD3NFrbSpI_w__original/img/_RA5WM4Rp50AscWRZ0IVBvDj-lE=/0x0/filters:format(jpeg)/pic9182605.jpg",
-  "img_jeu": "",
   "bgg_id": 299960,
   "poids": 3.75,
   "mecaniques": [
@@ -334,7 +325,6 @@
   "resume": "On conçoit un zoo moderne : enclos, animaux, mécènes et programmes de conservation. Un des jeux experts les mieux notés de ces dernières années.",
   "tour": "Tu as cinq cartes Action en ligne : Cartes (piocher), Construction (enclos et bâtiments sur ton plateau), Animaux (installer des animaux dans les enclos), Association (projets de conservation, partenariats avec d'autres zoos) et Sponsors. Plus une carte est loin dans la ligne, plus son action est forte. Une fois jouée, elle revient en première position et les autres glissent. Deux pistes, l'attrait et la conservation, avancent l'une vers l'autre : la partie se termine quand elles se croisent chez un joueur.",
   "img_boite": "https://cf.geekdo-images.com/Qc0898I81-4Biw2PhxaMJw__original/img/XTet_MmbeIX9twGTS8IHPOdgf8c=/0x0/filters:format(png)/pic6921531.png",
-  "img_jeu": "",
   "bgg_id": 342942,
   "poids": 3.8,
   "mecaniques": [
@@ -371,7 +361,6 @@
   "resume": "La suite d'Azul : cette fois on pose ses carreaux sur les étoiles du pavillon d'été du roi du Portugal. Même plaisir de draft qu'Azul, avec plus de calcul : une couleur joker change à chaque manche et chaque case coûte plus ou moins de tuiles.",
   "tour": "La manche se joue en deux temps. D'abord on récupère des tuiles comme dans Azul : à ton tour, tu prends toutes les tuiles d'une couleur sur un présentoir (le reste part au centre) ou au centre, plus une tuile de la couleur joker de la manche s'il y en a. Ensuite, chacun à son tour pose une tuile sur une étoile de son plateau en payant autant de tuiles de cette couleur que le chiffre de la case (les jokers complètent). Une tuile marque des points selon les tuiles reliées, et entourer les statues, piliers ou fenêtres fait gagner des tuiles bonus. La partie dure 6 manches.",
   "img_boite": "https://cf.geekdo-images.com/5WdVa9UUrHe_mrFIQ7oIkQ__original/img/ZVyS7fkwOAriuNnxuinwg9LCcCo=/0x0/filters:format(jpeg)/pic5715578.jpg",
-  "img_jeu": "",
   "bgg_id": 287954,
   "poids": 2.08,
   "mecaniques": [
@@ -409,7 +398,6 @@
   "resume": "Une équipe explore une maison hantée qui se construit pièce par pièce. À un moment, la Hantise se déclenche : un des joueurs devient le traître et tout bascule dans l'un des 50 scénarios.",
   "tour": "Dans la première partie, on explore la maison ensemble : on se déplace, on découvre de nouvelles pièces en posant des tuiles, et on pioche des cartes Événement, Objet ou Présage. Les Présages obligent à lancer des dés, et à un moment la Hantise se déclenche. On consulte alors les livrets : en général, un joueur devient le traître et lit son objectif en secret, pendant que les autres lisent le leur. La suite est un affrontement propre au scénario, réglé par des jets de dés sur les caractéristiques des personnages.",
   "img_boite": "https://cf.geekdo-images.com/cUx9hCTNFSLvTETLAK3GxA__original/img/Pr-AnBRJpyztj0KCaB86TC5jrMk=/0x0/filters:format(jpeg)/pic6732554.jpg",
-  "img_jeu": "",
   "bgg_id": 358504,
   "poids": 2.34,
   "mecaniques": [
@@ -443,7 +431,6 @@
   "resume": "Le jeu d'apéro à l'humour noir et volontairement pas politiquement correct : on complète des phrases à trous avec la réponse la plus drôle ou la plus trash.",
   "tour": "Un joueur lit une carte Question avec un trou. Les autres posent en secret la carte Réponse de leur main qui leur semble la plus drôle. Le lecteur choisit sa préférée, et son auteur marque le point.",
   "img_boite": "https://cf.geekdo-images.com/6p-ZaGXY54yskU9DGlErOg__original/img/MMJOWgiVDDd7_f48iihn9BP8uoA=/0x0/filters:format(png)/pic2984927.png",
-  "img_jeu": "",
   "bgg_id": 193328,
   "poids": 1.04,
   "mecaniques": [
@@ -476,7 +463,6 @@
   "resume": "Une équipe de démineurs doit désamorcer une bombe, mais les fils sont répartis entre les joueurs et chacun ne voit que les siens. Coopératif, avec 66 missions de plus en plus corsées. Spiel des Jahres 2025.",
   "tour": "Tu désignes un fil caché chez un coéquipier en annonçant sa valeur, qui doit être celle d'un de tes fils. Si c'est bon, les deux sont coupés. Sinon, le détonateur avance, et si c'était un fil rouge, tout explose.",
   "img_boite": "https://cf.geekdo-images.com/rvxRk7wjnAjiDoisMWKfOw__original/img/GiobTS_kWNZtwBE3JrkjQx5WdoI=/0x0/filters:format(jpeg)/pic8213519.jpg",
-  "img_jeu": "",
   "bgg_id": 413246,
   "poids": 2.01,
   "mecaniques": [
@@ -485,7 +471,17 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/rvxRk7wjnAjiDoisMWKfOw__small/img/R4fuBKVm85DFZu5CFaItkVtWoHg=/fit-in/200x150/filters:strip_icc()/pic8213519.jpg",
-  "editeur": "Cocktail Games"
+  "editeur": "Cocktail Games",
+  "photos": [
+   {
+    "src": "img/jeux/bomb-busters-1.jpg",
+    "credit": "Cocktail Games"
+   },
+   {
+    "src": "img/jeux/bomb-busters-2.jpg",
+    "credit": "Cocktail Games"
+   }
+  ]
  },
  {
   "id": "brazil-imperial",
@@ -507,7 +503,6 @@
   "resume": "Chacun développe son empire dans le Brésil du XIXe siècle : explorer, fonder des villes, construire, et affronter les voisins quand il le faut.",
   "tour": "Chacun incarne un monarque avec ses propres pouvoirs. À ton tour, tu choisis d'abord une action sur ton plateau personnel parmi sept : déployer une unité militaire, acquérir des personnages historiques (pouvoirs et points), construire des fermes, des mines ou des villes, rénover un bâtiment, produire des ressources (bois, canne à sucre, coton, café), aller au port ou commercer. Puis vient le mouvement : explorer des lieux cachés ou attaquer un voisin, le combat se réglant en comparant la force des troupes, modifiée par des cartes. Remplir ses missions fait passer à l'ère suivante, et la partie s'arrête quand un joueur boucle la troisième.",
   "img_boite": "https://cf.geekdo-images.com/5DY9C5Yg6qZA8-Jwiu60Iw__original/img/gPQbVkrl-SfmICVnSuZN7tfQzfE=/0x0/filters:format(png)/pic6919860.png",
-  "img_jeu": "",
   "bgg_id": 249277,
   "poids": 3.02,
   "mecaniques": [
@@ -540,7 +535,6 @@
   "resume": "On compose des tableaux en superposant des cartes transparentes. Très beau, simple, et chaque peinture doit répondre aux critères de score du moment.",
   "tour": "Tu prends une carte Art dans la rangée du milieu (en payant pour celles qui sont loin), ou tu termines un tableau en superposant trois cartes. Le tableau fini rapporte selon les symboles visibles et les objectifs en jeu.",
   "img_boite": "https://cf.geekdo-images.com/xGCBbh8myoyflZKCFVCXsg__original/img/BH01ReeLa2Yz4WxnyLVCNpFnbRA=/0x0/filters:format(jpeg)/pic8485858.jpg",
-  "img_jeu": "",
   "bgg_id": 290236,
   "poids": 1.73,
   "mecaniques": [
@@ -584,7 +578,6 @@
   "resume": "Le grand classique : on construit ensemble une carte du sud de la France, tuile après tuile, en plaçant ses meeples sur des villes, des routes et des abbayes.",
   "tour": "Tu pioches une tuile et tu la poses en continuité du paysage. Tu peux ensuite y poser un de tes meeples. Quand une ville, une route ou une abbaye est terminée, elle rapporte des points et tu récupères ton meeple.",
   "img_boite": "https://cf.geekdo-images.com/7wZCKLzo4G460TnesTfaew__original/img/KWc1nFSrc2kaD1D6rdIxltk5dnU=/0x0/filters:format(png)/pic7178287.png",
-  "img_jeu": "",
   "bgg_id": 822,
   "poids": 1.88,
   "mecaniques": [
@@ -617,7 +610,6 @@
   "resume": "Un jeu de cartes où il faut se débarrasser de sa main avant les autres. Particularité : on ne peut jamais réorganiser l'ordre de ses cartes.",
   "tour": "Tu joues une ou plusieurs cartes qui se suivent dans ta main pour battre la combinaison posée, ou tu passes. Le premier à vider sa main fait rendre des jetons aux autres. Celui qui doit rendre un jeton alors qu'il n'en a plus perd la partie, et tous les autres gagnent.",
   "img_boite": "https://cf.geekdo-images.com/y44zMx8YVQ7FYiiPL4A3oA__original/img/wmA6B9TPjOHJWjRb7dEB3mGICj4=/0x0/filters:format(jpeg)/pic8427626.jpg",
-  "img_jeu": "",
   "bgg_id": 243430,
   "poids": 1.43,
   "mecaniques": [
@@ -649,7 +641,6 @@
   "resume": "Un « flip and write » : chacun dessine sa carte d'un royaume sur sa propre feuille, avec les mêmes formes de terrain pour tout le monde, en essayant de remplir les objectifs de la saison.",
   "tour": "On révèle une carte Exploration qui indique un terrain et une forme. Tout le monde la dessine en même temps où il veut sur sa carte. Parfois, une embuscade de monstres : c'est le voisin qui dessine sur ta carte.",
   "img_boite": "https://cf.geekdo-images.com/TcKvqwCXFYWwHCPZdM4qRg__original/img/Ie9oihccmNIXWXbT3ZKkfpbfa_0=/0x0/filters:format(jpeg)/pic5454942.jpg",
-  "img_jeu": "",
   "bgg_id": 263918,
   "poids": 1.89,
   "mecaniques": [
@@ -685,7 +676,6 @@
   "resume": "On fuit les Enfers avec Cerbère aux trousses. Au début on s'entraide, mais la barque n'a pas assez de places pour tout le monde. Les joueurs rattrapés changent de camp et aident Cerbère.",
   "tour": "Tu joues une carte de ta main pour avancer, faire avancer d'autres joueurs ou piocher. Chaque action a un coût qui rapproche Cerbère. Si Cerbère te rattrape, tu passes de son côté et tu gagnes si les autres échouent.",
   "img_boite": "https://cf.geekdo-images.com/6MkOolOGJt7b_YHeTvBN7g__original/img/p93wipA9ci8Brv3d5nwxxriyUMg=/0x0/filters:format(jpeg)/pic8394423.jpg",
-  "img_jeu": "",
   "bgg_id": 256918,
   "poids": 1.74,
   "mecaniques": [
@@ -718,7 +708,6 @@
   "resume": "Chacun construit une grille de 3 × 3 personnages, venus du château ou du village. Les effets et les combos entre cartes font tout le sel du jeu.",
   "tour": "Tu prends une des cartes de la rangée où se trouve le messager, tu la paies en or et tu la places dans ta grille pour appliquer son effet. Si tu ne veux pas payer, tu la poses face cachée contre de l'or et des clés. Après 9 cartes, on compte les points.",
   "img_boite": "https://cf.geekdo-images.com/SJVYH7JJvpUtVp97X883ew__original/img/ezbRIaglNlhLzi4SyRgjV4INhEI=/0x0/filters:format(png)/pic8147308.png",
-  "img_jeu": "",
   "bgg_id": 416851,
   "poids": 1.74,
   "mecaniques": [
@@ -755,7 +744,6 @@
   "resume": "Un classique du bluff : chaque tour, on choisit secrètement un personnage (assassin, voleur, roi, architecte…) pour construire sa cité au plus vite. Cette édition propose plusieurs personnages pour chaque rang et des quartiers violets en plus, pour varier les parties.",
   "tour": "Les personnages sont choisis en secret, puis appelés dans l'ordre. Quand le tien est appelé, tu prends de l'or ou des cartes, tu peux construire un quartier et tu utilises le pouvoir de ton personnage. Fin quand une cité est complète.",
   "img_boite": "https://cf.geekdo-images.com/xEgp7R9Yo7ICvio8lXK_zQ__original/img/zNiJu90jaCq4B1frDZftDsKu3nI=/0x0/filters:format(jpeg)/pic4895664.jpg",
-  "img_jeu": "",
   "bgg_id": 205398,
   "poids": 2.05,
   "mecaniques": [
@@ -790,7 +778,6 @@
   "resume": "On construit un manuscrit enluminé en posant des cartes sur les coins des précédentes, pour collecter des ressources et remplir des objectifs.",
   "tour": "Tu poses une carte de ta main en recouvrant au moins un coin d'une carte déjà posée. Elle peut rapporter des points selon les ressources visibles. Puis tu pioches pour revenir à trois cartes.",
   "img_boite": "https://cf.geekdo-images.com/0I7U0tz-RgpIFWWco5FKLA__original/img/BeNJf5TlpTDS56qdhL1lpjiyMmc=/0x0/filters:format(png)/pic5612161.png",
-  "img_jeu": "",
   "bgg_id": 314503,
   "poids": 1.76,
   "mecaniques": [
@@ -826,7 +813,6 @@
   "resume": "Une aventure coopérative dans l'esprit d'un savant plongé dans le coma. Comme Aftermath, le plateau est un grand livre dont les pages sont les lieux de l'histoire.",
   "tour": "On plonge dans le subconscient du patient, page après page d'un Livre d'aventure qui sert de plateau. À ton tour, tu tires 5 dés d'un sac : chaque couleur correspond à un type d'action (jaune pour fouiller, rouge pour attaquer au corps à corps…). Les dés noirs vont sur une piste de menace et finissent par réveiller les ennemis. Tu peux garder des dés pour plus tard ou en donner à un coéquipier. En campagne, il faut vaincre plusieurs démons intérieurs pour réveiller le docteur.",
   "img_boite": "https://cf.geekdo-images.com/J2pwgNblt5nEz-04xuostg__original/img/zeE_6jDy3wu32D8T7d1C5CylQD8=/0x0/filters:format(png)/pic4610595.png",
-  "img_jeu": "",
   "bgg_id": 256883,
   "poids": 2.68,
   "mecaniques": [
@@ -860,7 +846,6 @@
   "resume": "Un jeu de devinettes : il faut faire deviner un mot ou une expression en posant des pions sur un plateau rempli d'icônes, sans parler.",
   "tour": "Une équipe de deux choisit un mot à faire deviner et place des pions sur les icônes qui le décrivent (couleur, forme, « animal », « grand »…). Les autres proposent des réponses à voix haute. Le premier qui trouve marque des points avec l'équipe qui fait deviner.",
   "img_boite": "https://cf.geekdo-images.com/WomPP-YQnpnsKO439hSCxA__original/img/CWl3UP6eV8AqGi3OewRyTicYZs0=/0x0/filters:format(jpeg)/pic1761597.jpg",
-  "img_jeu": "",
   "bgg_id": 147151,
   "poids": 1.37,
   "mecaniques": [
@@ -890,7 +875,6 @@
   "resume": "Un jeu coopératif ferroviaire : ensemble, on gère un réseau de trains pour livrer toutes les marchandises à temps.",
   "tour": "À ton tour, tu révèles d'abord une carte Départ : elle fait entrer de nouveaux trains ou en fait avancer certains, de la valeur du dé de leur couleur (lents, moyens ou express). Ensuite, tu joues autant de cartes Action que tu veux pour passer des signaux au vert, changer des aiguillages ou déplacer un train, et tu recomplètes ta main à 5 cartes. Il faut livrer toutes les marchandises au port avant d'avoir épuisé les cartes Départ.",
   "img_boite": "https://cf.geekdo-images.com/tYqp8s3mpcGVSGb5NnE-6g__original/img/Stg9-x8seKAA_5OCJZY8in3w2mE=/0x0/filters:format(jpeg)/pic6623416.jpg",
-  "img_jeu": "",
   "bgg_id": 317311,
   "poids": 2.09,
   "mecaniques": [
@@ -902,7 +886,25 @@
    "trains"
   ],
   "img_mini": "https://cf.geekdo-images.com/tYqp8s3mpcGVSGb5NnE-6g__small/img/MsY3WDtWtMlldu_Cz3fYKW8SOOY=/fit-in/200x150/filters:strip_icc()/pic6623416.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/convoi-express-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/convoi-express-4.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/convoi-express-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/convoi-express-5.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "cryptide",
@@ -924,7 +926,6 @@
   "resume": "Chaque joueur détient un indice sur le repaire d'une créature mystérieuse. En combinant les indices des autres sans qu'ils les révèlent, il faut trouver la seule case qui les respecte tous.",
   "tour": "Tu interroges un joueur sur une case : il pose un disque si son indice l'autorise, un cube sinon. Ou tu tentes de trouver la créature. Si tu poses un cube, tu dois aussi révéler une case où elle ne peut pas être.",
   "img_boite": "https://cf.geekdo-images.com/6E7-fUP0UK7dH6q_5Wkz0w__original/img/KwQmJEZWvLydnAiT2e9UZdnKCCI=/0x0/filters:format(jpeg)/pic5251699.jpg",
-  "img_jeu": "",
   "bgg_id": 246784,
   "poids": 2.27,
   "mecaniques": [
@@ -956,7 +957,6 @@
   "resume": "Après un grand cataclysme, le Japon se reconstruit et chaque clan veut devenir le nouveau Daimyo. Un gros jeu de développement, réservé aux joueurs aguerris.",
   "tour": "Le jeu mélange beaucoup de mécaniques : tu améliores ton paquet de cartes au fil de la partie (deckbuilding), tu utilises des dés pour déclencher des actions, tu gères tes ressources et tu déploies tes troupes sur la carte pour y prendre des majorités. La popularité, qui fait gagner, vient de ces majorités, d'objectifs et de plusieurs pistes de progression.",
   "img_boite": "https://cf.geekdo-images.com/CJ9pR6Bl3vlkgeaq5inmOA__original/img/ZMbA-4N067ECIcEDO5GN89238Xc=/0x0/filters:format(png)/pic5210499.png",
-  "img_jeu": "",
   "bgg_id": 237145,
   "poids": 3.23,
   "mecaniques": [
@@ -994,7 +994,6 @@
   "resume": "Tout se passe dans la tête de Dany. Chaque joueur y incarne en secret une personnalité… sauf un, qui est Dany lui-même et veut faire taire toutes ces voix.",
   "tour": "La personnalité active reçoit une idée parmi cinq et doit la faire deviner en composant une scène avec des cartes Souvenir illustrées, sans parler ni mimer. Après discussion, un joueur donne la réponse et toute la table marque un succès ou un échec. Dany, caché parmi vous, brouille les pistes pour faire échouer le groupe, sans se faire griller. À la fin, on vote pour l'éliminer.",
   "img_boite": "https://cf.geekdo-images.com/SxMf_0VPPftgbgP3-snHJQ__original/img/Wb7t1R3W00prHBdQtv7G75oEdh8=/0x0/filters:format(jpeg)/pic7423771.jpg",
-  "img_jeu": "",
   "bgg_id": 265381,
   "poids": 1.21,
   "mecaniques": [
@@ -1026,7 +1025,6 @@
   "resume": "Un roll & write tout doux, ambiance lo-fi et boisson chaude : on remplit une grille de nuages pour dessiner des objets sur une étagère.",
   "tour": "Tout le monde joue en même temps. On lance deux dés et chacun inscrit les deux chiffres dans deux nuages de sa grille, à côté d'un nuage déjà rempli. Quand une ligne est complète avec des chiffres tous différents, tu dessines un objet sur l'étagère. Le plateau se plie et se déplie : 8 décors, chacun avec ses petites règles, plus ou moins longs.",
   "img_boite": "https://cf.geekdo-images.com/pd3lkFX2HSjDWAQV9OlpPw__original/img/6ZoD4Ps_P9wIWtRQX2xApugz_1E=/0x0/filters:format(jpeg)/pic8572999.jpg",
-  "img_jeu": "",
   "bgg_id": 433283,
   "poids": 1.58,
   "mecaniques": [
@@ -1062,7 +1060,6 @@
   "resume": "Un hiver sans fin, des zombies dehors et une colonie de survivants à faire tenir. On gagne ensemble… sauf que chacun a un objectif secret, et qu'il y a peut-être un traître à table.",
   "tour": "Chaque manche, chacun lance ses dés d'action (un par survivant, plus un). Les dés servent à fouiller les lieux, tuer des zombies, barricader ou nettoyer la colonie ; chaque déplacement fait lancer le dé d'exposition, qui peut blesser ou contaminer. Pendant ton tour, ton voisin tire une carte Croisée des chemins et la lit si sa condition se déclenche : un petit moment d'histoire avec un choix à faire. En fin de manche, il faut nourrir tout le monde et régler la crise en cours, sinon le moral chute. On peut voter l'exil d'un joueur suspect.",
   "img_boite": "https://cf.geekdo-images.com/jrv_FTmh5rI7r3oWi1yg5A__original/img/Xgc18dxASPX9DxVGSK6qYwTl990=/0x0/filters:format(jpeg)/pic2432912.jpg",
-  "img_jeu": "",
   "bgg_id": 150376,
   "poids": 3.01,
   "mecaniques": [
@@ -1097,7 +1094,6 @@
   "resume": "Des plongeurs partent explorer des épaves et des récifs à la recherche de trésors. Plus on reste au fond, plus on risque de tout perdre.",
   "tour": "À ton tour, tu joues des cartes Équipage pour déplacer ton bateau, recruter de nouveaux équipiers (ton paquet s'améliore au fil de la partie) ou lancer une plongée. En plongée, on révèle des cartes Danger une par une et chaque bateau présent sur le site choisit de continuer ou de remonter. Trop de dangers et ceux qui sont restés repartent les mains vides.",
   "img_boite": "https://cf.geekdo-images.com/mdXQ2BjAbUPnAB3jRuK4rw__original/img/5MF-GUWvP__YP5DmErrRq6Sl8u4=/0x0/filters:format(png)/pic4822910.png",
-  "img_jeu": "",
   "bgg_id": 283649,
   "poids": 1.93,
   "mecaniques": [
@@ -1131,7 +1127,6 @@
   "resume": "Un Qui est-ce ? politiquement incorrect, pour adultes : il faut retrouver le personnage mystère en ne posant que des questions subjectives. Bref, on juge à la tête du client.",
   "tour": "On étale 25 cartes visages et le maître du jeu en choisit un en secret. Chacun son tour, on lui pose une question sur la personnalité, les habitudes ou les goûts du personnage tel qu'on l'imagine (« Est-il abonné à Auto Moto ? »), jamais sur son physique, son âge ou son genre. Selon la réponse, on élimine des visages ; chaque personnage éliminé rapporte 1 point.",
   "img_boite": "",
-  "img_jeu": "",
   "bgg_id": null,
   "poids": 1.0,
   "mecaniques": [
@@ -1164,7 +1159,6 @@
   "resume": "Une vraie enquête de police moderne : on suit des pistes, on interroge des témoins et on fouille une base de données en ligne pour reconstituer l'affaire. Un scénario occupe une soirée.",
   "tour": "Les enquêteurs disposent d'un nombre d'heures limité. Chaque piste suivie (aller sur un lieu, interroger quelqu'un, demander une analyse) coûte du temps et fait lire une carte. Certaines infos se vérifient sur la base de données Antares, sur internet. On prend des notes, on débat, on choisit quoi creuser, et quand le temps est écoulé on remplit le rapport final.",
   "img_boite": "https://cf.geekdo-images.com/flb3aUqlUGXeZkQTjUnt-Q__original/img/e0iz_rdNxRDuhnSbRJi9Vnb-x9I=/0x0/filters:format(jpeg)/pic4273769.jpg",
-  "img_jeu": "",
   "bgg_id": 223321,
   "poids": 2.74,
   "mecaniques": [
@@ -1175,7 +1169,13 @@
    "polar"
   ],
   "img_mini": "https://cf.geekdo-images.com/flb3aUqlUGXeZkQTjUnt-Q__small/img/nqrE5DOD8LPnclP9MxrTX9CkpaY=/fit-in/200x150/filters:strip_icc()/pic4273769.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/detective-a-modern-crime-board-game-1.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "detective-club",
@@ -1199,7 +1199,6 @@
   "resume": "Un cousin de Dixit avec un intrus : un joueur ne connaît pas le mot et doit faire comme si.",
   "tour": "Le joueur actif choisit un mot et le donne à tout le monde, sauf à un joueur : le Conspirateur. Chacun pose deux cartes illustrées en lien avec le mot, le Conspirateur improvise. Puis chacun explique ses choix et on vote pour démasquer l'intrus.",
   "img_boite": "https://cf.geekdo-images.com/t7c9DjeBzt6mZabJ8RUYBQ__original/img/WpTZVK2UO2otI7CcmBlPh1S8T4A=/0x0/filters:format(jpeg)/pic8328767.jpg",
-  "img_jeu": "",
   "bgg_id": 256788,
   "poids": 1.23,
   "mecaniques": [
@@ -1232,7 +1231,6 @@
   "resume": "Tu diriges un parc d'attractions forain, et tes visiteurs sont des dés : le but est de leur faire faire un maximum de manèges avant qu'ils rentrent chez eux.",
   "tour": "Chaque manche, chacun choisit deux cartes de rôle numérotées de 1 à 6 : elles fixent l'ordre du tour et les actions (prendre des visiteurs, construire ou améliorer une attraction, recruter une mascotte…). À l'ouverture du parc, une attraction fonctionne si elle reçoit les bons dés : chaque passage fait baisser la valeur du dé, qui continue vers l'attraction voisine jusqu'à tomber à 1 et quitter le parc. Chaque tour de manège rapporte étoiles et argent.",
   "img_boite": "https://cf.geekdo-images.com/_eVpBmYGYxf5haxqCQL8YA__original/img/BjGCjzBINQ8J-SoOPZW98VlTOOQ=/0x0/filters:format(jpeg)/pic7327692.jpg",
-  "img_jeu": "",
   "bgg_id": 311725,
   "poids": 3.06,
   "mecaniques": [
@@ -1262,7 +1260,6 @@
   "resume": "Duel de super-héros à coups de dés : chaque perso a son plateau, ses dés et son paquet de cartes. Cette boîte contient Black Panther, Captain Marvel, Black Widow et Doctor Strange.",
   "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
   "img_boite": "https://cf.geekdo-images.com/0CAdIt5YKivGJge0JflhGA__original/img/6ltQWgetKSbhLFwTRB95oIZF1Ok=/0x0/filters:format(png)/pic8223468.png",
-  "img_jeu": "",
   "bgg_id": 418801,
   "poids": 2.62,
   "mecaniques": [
@@ -1293,7 +1290,6 @@
   "resume": "Duel de super-héros à coups de dés : chaque perso a son plateau, ses dés et son paquet de cartes. Cette boîte contient Scarlet Witch, Thor, Loki et Spider-Man.",
   "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
   "img_boite": "https://cf.geekdo-images.com/y7tqtzOjrzoP4-M3Tb4v2w__original/img/AVFhrBbSZjD9nWn1ToNsHBLrqDk=/0x0/filters:format(jpeg)/pic6937962.jpg",
-  "img_jeu": "",
   "bgg_id": 360153,
   "poids": 2.43,
   "mecaniques": [
@@ -1327,7 +1323,6 @@
   "resume": "Duel à coups de dés entre le Moine et le Paladin, chacun avec son plateau, ses dés et son paquet de cartes. Compatible avec les boîtes Marvel pour varier les affrontements.",
   "tour": "À ton tour, tu lances tes 5 dés jusqu'à trois fois, comme au Yahtzee, pour sortir une combinaison qui déclenche une attaque de ton plateau. Les cartes, payées avec tes points de combat, modifient les dés ou posent des effets (soin, poison, contre-attaque…). Le défenseur lance ensuite ses dés de défense. Le premier qui tombe à 0 point de vie a perdu.",
   "img_boite": "https://cf.geekdo-images.com/qzmv4rDai8kDR-lbyTZz2g__original/img/alcnF10bzFaDKiVOHjhNV09-GpA=/0x0/filters:format(jpeg)/pic6674579.jpg",
-  "img_jeu": "",
   "bgg_id": 322562,
   "poids": 2.0,
   "mecaniques": [
@@ -1360,7 +1355,6 @@
   "resume": "Des détenus de la prison de Blackgate creusent chacun leur tunnel : le premier dehors gagne. Racket, coups bas et bagarres au programme.",
   "tour": "Chaque tour, tu envoies ton détenu dans un lieu de la prison et chaque lieu a son action : récupérer des objets, fabriquer un outil, acheter avec des cigarettes, se faire soigner à l'infirmerie. On peut aussi racketter les autres, et les coups reçus t'empêchent de fabriquer ou de creuser tant que tu n'es pas soigné. Il faut surveiller la main des autres pour savoir qui menace qui. Avec tes outils, tu creuses ton trou.",
   "img_boite": "https://cf.geekdo-images.com/m8RjZOpdSRKCaiZkf7_w2g__original/img/V2yWPI3cdRnuknA3I2O_kgVMYcM=/0x0/filters:format(jpeg)/pic5194214.jpg",
-  "img_jeu": "",
   "bgg_id": 266504,
   "poids": 2.08,
   "mecaniques": [
@@ -1396,7 +1390,6 @@
   "resume": "Un stop ou encore avec des enchères : tire des cartes sans jamais dépasser dix.",
   "tour": "Les joueurs tirent des cartes une par une en essayant d'en aligner le plus possible sans dépasser un total de 10, sinon ils sont grillés. Des jetons, à utiliser au bon moment, ajoutent une part d'enchères.",
   "img_boite": "https://cf.geekdo-images.com/qHPgicigsqqgxcicgeQZsQ__original/img/R8XwPI8jJzVffdHkkkN0HbSlhHY=/0x0/filters:format(jpeg)/pic6666081.jpg",
-  "img_jeu": "",
   "bgg_id": 335609,
   "poids": 1.45,
   "mecaniques": [
@@ -1429,7 +1422,6 @@
   "resume": "Un blind test où il ne faut trouver ni le titre ni l'artiste, mais le lien avec un thème.",
   "tour": "Le DJ choisit une carte Set parmi cinq, scanne son QR code et lance la playlist. Le thème est annoncé (couleurs, prénoms, villes…) : pour chaque extrait, les équipes cherchent le mot qui relie la chanson au thème, qu'il soit dans les paroles, le titre ou le nom du groupe. Un Set compte 7 chansons, l'équipe qui en trouve le plus gagne la carte. Deux Sets gagnés et c'est fini.",
   "img_boite": "https://cf.geekdo-images.com/QVL5l0IUjRSxZUpic7xUaA__original/img/tHJCpKnr6C3nN3_HFrqdyJYbWCw=/0x0/filters:format(jpeg)/pic9585224.jpg",
-  "img_jeu": "",
   "bgg_id": 456055,
   "poids": 1.0,
   "mecaniques": [
@@ -1464,7 +1456,6 @@
   "resume": "Le jeu qui a lancé le deckbuilding : tout le monde part du même petit paquet de cartes et l'améliore pour bâtir le royaume le plus riche.",
   "tour": "Ton tour suit toujours le même ordre : Action (tu joues une carte Action), Achat (tu dépenses l'or de tes Trésors pour acheter une carte, qui part dans ta défausse), puis Ajustement (tu défausses tout et tu repioches 5 cartes). Les cartes Action donnent des actions, des achats ou des cartes en plus. Le piège : les cartes Victoire rapportent des points mais encombrent ton paquet. Les 10 piles de cartes Royaume changent à chaque partie.",
   "img_boite": "https://cf.geekdo-images.com/jUTcw7qAen8qiL79keVaSw__original/img/zeniBsnCPxVQmoPYZE2nKfVXBSA=/0x0/filters:format(jpeg)/pic9758723.jpg",
-  "img_jeu": "",
   "bgg_id": 209418,
   "poids": 2.18,
   "mecaniques": [
@@ -1499,7 +1490,6 @@
   "resume": "Une baignoire pleine de canards en plastique : il faut les empiler pour finir avec le score le plus bas, un peu dans l'esprit de Skyjo.",
   "tour": "Chacun a 12 canards en grille de 4 sur 3. Le Captain révèle une carte et annonce un numéro : tout le monde en même temps déplace ce canard, soit vers une case vide, soit pour recouvrir un canard voisin. S'il est déjà recouvert, on fait « Coin ! ». La manche s'arrête quand quelqu'un a tout empilé ou quand assez de cartes sont défaussées. Le plus petit score après trois manches gagne.",
   "img_boite": "https://cf.geekdo-images.com/u6FSdD7Whz3YO0D4R96jKQ__original/img/fW93d24U5Rknba53QIlryN2rCbc=/0x0/filters:format(png)/pic8403387.png",
-  "img_jeu": "",
   "bgg_id": 422019,
   "poids": 1.04,
   "mecaniques": [
@@ -1531,7 +1521,6 @@
   "resume": "Un jeu de mots en pièces détachées : les lettres se construisent avec des segments, et il faut deviner le mot secret de celui qui code.",
   "tour": "Le Codeur compose en secret, derrière un paravent, un mot de 3 à 6 lettres en assemblant des segments. Les autres reçoivent ces segments petit à petit et tentent de reconstituer les lettres puis le mot, un peu comme au pendu. Plus on trouve vite, plus on marque.",
   "img_boite": "",
-  "img_jeu": "",
   "bgg_id": null,
   "poids": 1.6,
   "mecaniques": [
@@ -1565,7 +1554,6 @@
   "resume": "Polar noir dans le Los Angeles des années 40 : des inspecteurs rivaux veulent boucler l'affaire les premiers, pendant qu'un joueur, le Marionnettiste, manipule l'enquête.",
   "tour": "Les inspecteurs parcourent la ville pour fouiller les lieux et interroger témoins et suspects, ce qui fait apparaître de nouvelles preuves. Ils peuvent aussi intimider, cacher des preuves ou recruter des indics pour garder une longueur d'avance sur leurs collègues. En face, le Marionnettiste tire les ficelles pour faire accuser le mauvais suspect. Le premier inspecteur à monter un dossier solide contre le vrai coupable gagne.",
   "img_boite": "https://cf.geekdo-images.com/pTlj89s2fG09mz6wMVpouw__original/img/Tk6pV_s-Q4SE2JGtxzRZUh7HxZs=/0x0/filters:format(jpeg)/pic6111362.jpg",
-  "img_jeu": "",
   "bgg_id": 218074,
   "poids": 2.35,
   "mecaniques": [
@@ -1601,7 +1589,6 @@
   "resume": "Un escape game narratif qui se lit comme un livre dont vous êtes le héros : un père tente de sauver sa fille plongée dans un coma mystérieux, et tout bascule dans l'étrange. Compter 3 à 6 heures pour l'histoire complète, d'une traite ou en reprenant plus tard.",
   "tour": "Chaque lieu est un grand plan découpé en zones numérotées. Fouiller une zone fait lire un paragraphe du livre, qui donne des objets, des indices ou des énigmes à résoudre ensemble. Les choix faits en route changent la suite et la fin de l'histoire.",
   "img_boite": "https://cf.geekdo-images.com/EaijNcf2ENk7n7IOmCm6EA__original/img/jS9_6knUc_3jdBRUXylVmKDsQB8=/0x0/filters:format(jpeg)/pic4263295.jpg",
-  "img_jeu": "",
   "bgg_id": 253214,
   "poids": 2.16,
   "mecaniques": [
@@ -1635,7 +1622,6 @@
   "resume": "Le téléphone arabe en dessins : un mot devient un gribouillis, puis un autre mot, puis un autre gribouillis… Moins on sait dessiner, plus on rit.",
   "tour": "Chacun reçoit un mot secret et le dessine dans son carnet effaçable, puis passe le carnet à son voisin, qui écrit ce qu'il croit voir. Le suivant dessine ce nouveau mot, et ainsi de suite. Quand les carnets reviennent, on découvre comment tout a dérapé. On donne un point à son dessin préféré ; trois manches en tout.",
   "img_boite": "https://cf.geekdo-images.com/bHNvr5733ZZYj17ySfYkMQ__original/img/M0Iqia6YoXX2Mwxe83dhbZNlcOg=/0x0/filters:format(png)/pic9739009.png",
-  "img_jeu": "",
   "bgg_id": 46213,
   "poids": 1.07,
   "mecaniques": [
@@ -1669,7 +1655,6 @@
   "resume": "La roulette russe des chatons explosifs, en version grand groupe jusqu'à 10.",
   "tour": "Tu joues autant de cartes que tu veux (voir le dessus de la pioche, passer ton tour, faire piocher un autre…), puis tu termines en piochant une carte. Si c'est un Chaton explosif, tu es éliminé, sauf si tu as un Désamorçage pour le remettre où tu veux dans la pioche. Le dernier survivant gagne.",
   "img_boite": "https://cf.geekdo-images.com/3A_CU5w4wkDGkFGt5wYqKQ__original/img/ZwafUQCca-N2sdEOPhky4oQi8js=/0x0/filters:format(jpeg)/pic9352668.jpg",
-  "img_jeu": "",
   "bgg_id": 256804,
   "poids": 1.06,
   "mecaniques": [
@@ -1701,7 +1686,6 @@
   "resume": "Un petit jeu de cartes à combos : avec 7 cartes en main à la fin, il faut composer la main qui rapporte le plus, entre armées, sorciers, dragons et inondations.",
   "tour": "À ton tour, tu pioches une carte (dans la pioche ou parmi les cartes défaussées, visibles au centre) puis tu en défausses une. Chaque carte a une force et des bonus ou malus selon les autres cartes de ta main. Quand la défausse atteint 10 cartes, la partie s'arrête et on compte les mains.",
   "img_boite": "https://cf.geekdo-images.com/E68plausQHXvnyGskQHnCA__original/img/bxZK9oHVJpPqtuPrRe33PMYZ6Hw=/0x0/filters:format(jpeg)/pic8999251.jpg",
-  "img_jeu": "",
   "bgg_id": 223040,
   "poids": 1.83,
   "mecaniques": [
@@ -1735,7 +1719,6 @@
   "resume": "Un jeu d'association d'idées coopératif sur le jour des morts mexicain : chaque crâne cache un personnage, et il faut le retrouver à partir de mots qui se transforment de main en main.",
   "tour": "Chacun tire un personnage (réel ou fictif) et écrit sur son ardoise crâne un mot qui l'évoque. On passe l'ardoise au voisin, qui efface le mot et en écrit un autre inspiré du précédent, et ainsi de suite. À la fin, on mélange les personnages avec des intrus et il faut retrouver ensemble qui se cache derrière chaque crâne.",
   "img_boite": "https://cf.geekdo-images.com/cbcG9UP9T430LZqV3aVVEg__original/img/Ya4qle3r-Sr2ZV3RS0tyPwpLcf4=/0x0/filters:format(png)/pic4868417.png",
-  "img_jeu": "",
   "bgg_id": 285253,
   "poids": 1.09,
   "mecaniques": [
@@ -1768,7 +1751,6 @@
   "resume": "Au pays des Mille et une nuits, on déplace des tribus de meeples sur un plateau de tuiles pour prendre le contrôle du sultanat.",
   "tour": "On enchérit d'abord pour l'ordre du tour. À ton tour, tu ramasses tous les meeples d'une tuile et tu les égrènes un par un sur les tuiles suivantes, comme au mancala. Le dernier meeple doit tomber sur une tuile où sa couleur est déjà présente : tu retires alors tous les meeples de cette couleur et tu déclenches leur pouvoir (assassins, marchands, bâtisseurs…), puis l'action de la tuile. Vider une tuile te la fait gagner.",
   "img_boite": "https://cf.geekdo-images.com/BDVuatpM6F63BgoJwWLymA__original/img/EslfhOu6axZ8WxBWPC6-BLA04p0=/0x0/filters:format(jpeg)/pic2433454.jpg",
-  "img_jeu": "",
   "bgg_id": 157354,
   "poids": 2.84,
   "mecaniques": [
@@ -1803,7 +1785,6 @@
   "resume": "Un stop ou encore ultra simple qui marche aussi avec beaucoup de monde.",
   "tour": "À ton tour, tu prends une carte de plus ou tu t'arrêtes pour garder tes points. Si tu reçois un nombre que tu as déjà, tu perds tout pour la manche. Aligner 7 nombres différents rapporte un bonus et arrête la manche. Des cartes Action (geler, piocher 3, seconde chance) pimentent le tout. Premier à 200 points.",
   "img_boite": "https://cf.geekdo-images.com/hI-W0Em8DVxfeBVEKHgoRQ__original/img/_zdBoEpey8sPrbdYmXx4EUAty8M=/0x0/filters:format(png)/pic8432492.png",
-  "img_jeu": "",
   "bgg_id": 420087,
   "poids": 1.04,
   "mecaniques": [
@@ -1835,7 +1816,6 @@
   "resume": "Du post-apo maritime : après la catastrophe, ce qu'il reste de l'humanité vit sur une flottille. On développe sa faction à la surface et dans les profondeurs. Un gros jeu, riche et exigeant.",
   "tour": "Le jeu se joue sur deux zones, la surface et le fond, avec des mécaniques proches mais quelques différences. On y envoie ses équipages et ses plongeurs pour récolter des ressources, faire des recherches avec des dés spéciaux et améliorer sa flotte. Les personnages et cartes obtenus se retournent plus tard sur leur autre face, ce qui fait évoluer ta faction. La partie s'arrête quand tous les points de victoire préparés au départ ont été raflés.",
   "img_boite": "https://cf.geekdo-images.com/68mXL8lay4exEqm3etJwvw__original/img/UyzWIk8tF-w1nEwFnYQgN2trfZg=/0x0/filters:format(jpeg)/pic9559548.jpg",
-  "img_jeu": "",
   "bgg_id": 275969,
   "poids": 3.83,
   "mecaniques": [
@@ -1868,7 +1848,6 @@
   "resume": "Une comédie romantique en jeu : deux personnages se rencontrent, et la partie raconte leur histoire, avec ses hauts et ses bas.",
   "tour": "Chacun crée son personnage (traits, métier, petits travers) et reçoit une destinée secrète. À ton tour, tu joues une carte Scène qui pose une situation de couple ; souvent, chacun choisit sa réponse en secret et on révèle ensemble. Selon les choix, les personnalités évoluent et la satisfaction monte ou baisse. À la fin, chacun regarde si l'histoire l'a mené à sa destinée : rester ensemble, partir, ou se perdre dans l'autre.",
   "img_boite": "https://cf.geekdo-images.com/_j4QIZKrJ_1NNKzLQXE1Eg__original/img/nPlw_hKZbYFtxFx76_WRRg-XnMU=/0x0/filters:format(jpeg)/pic5147089.jpg",
-  "img_jeu": "",
   "bgg_id": 175324,
   "poids": 2.25,
   "mecaniques": [
@@ -1901,7 +1880,6 @@
   "resume": "Des gamins construisent la cabane de leurs rêves avec leurs copains… qui changent de camp si on les néglige.",
   "tour": "Ton paquet, ce sont tes copains. À ton tour, tu en joues un pour faire son action principale, que les autres peuvent copier en jouant une carte du même type. Les copains que tu n'as pas joués finissent dans ta cour, où les autres peuvent venir les recruter. Avec les jouets et les parts de pizza ramassés, tu agrandis ton fort et tu marques des points.",
   "img_boite": "https://cf.geekdo-images.com/4oVMsbdLxWPEbzwdxYPFsQ__original/img/o5QfoFukNWnUBAmbGUi_qjxt2FM=/0x0/filters:format(png)/pic6618624.png",
-  "img_jeu": "",
   "bgg_id": 296912,
   "poids": 2.44,
   "mecaniques": [
@@ -1933,7 +1911,6 @@
   "resume": "Un classique français de 1988 : des compagnies minières débarquent sur une planète hostile pour rafler le plus de minerai possible avant de redécoller.",
   "tour": "Chaque tour, tu dépenses des points d'action pour déplacer tes engins (crabes, barges, chars…), ramasser du minerai et tirer sur les unités adverses ou les capturer. Les marées changent le terrain et ouvrent ou ferment des passages. Les tours sont chronométrés, et à la fin il faut avoir ramené son butin dans son astronef et redécoller.",
   "img_boite": "https://cf.geekdo-images.com/X6ExuMeF_c5xjPQrbEo0Cw__original/img/LlXcdIPs6kgoOpArORy2ymYU02M=/0x0/filters:format(jpeg)/pic451783.jpg",
-  "img_jeu": "",
   "bgg_id": 20,
   "poids": 3.14,
   "mecaniques": [
@@ -1966,7 +1943,6 @@
   "resume": "On construit en vitesse un vaisseau en bric et en broc, puis on le regarde partir en morceaux dans l'espace.",
   "tour": "Chaque manche se joue en deux temps. D'abord tout le monde construit en même temps, en piochant des tuiles face cachée au centre (tuyaux, moteurs, canons, cabines, soutes) et en les fixant sur son plan, sablier en marche. Ensuite on vole : on révèle des cartes Aventure (météores, pirates, planètes à piller, épidémies) qui abîment ou récompensent les vaisseaux selon leur construction. Trois manches, avec des vaisseaux de plus en plus gros.",
   "img_boite": "https://cf.geekdo-images.com/-CTO_wPt8u2lIgLf4A2t9Q__original/img/d_k83eEIhxGUuocQnXaR3ANtq2Y=/0x0/filters:format(jpeg)/pic3921785.jpg",
-  "img_jeu": "",
   "bgg_id": 31481,
   "poids": 2.33,
   "mecaniques": [
@@ -1978,7 +1954,25 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/-CTO_wPt8u2lIgLf4A2t9Q__small/img/PgJvSwtT15HDyDg-qXMyNeuQN_Q=/fit-in/200x150/filters:strip_icc()/pic3921785.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/galaxy-trucker-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/galaxy-trucker-4.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/galaxy-trucker-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/galaxy-trucker-5.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "galerapagos",
@@ -2002,7 +1996,6 @@
   "resume": "Naufragés sur une île, il faut construire un radeau ensemble avant l'ouragan. Mais quand l'eau et la nourriture manquent, on vote pour savoir qui ne mangera pas.",
   "tour": "À ton tour, tu choisis une action : pêcher, ramasser de l'eau, couper du bois pour le radeau (au risque de te faire mordre par un serpent) ou fouiller l'épave pour trouver des objets. En fin de tour, il faut une ration d'eau et de nourriture par survivant ; s'il en manque, on vote pour éliminer quelqu'un. Seuls ceux qui embarquent sur le radeau gagnent.",
   "img_boite": "https://cf.geekdo-images.com/IYwYZ1ppyYkaEfc-G2kJQg__original/img/gmZvcH_bAfszXUHAoX_FTXWFvmM=/0x0/filters:format(jpeg)/pic3738541.jpg",
-  "img_jeu": "",
   "bgg_id": 224272,
   "poids": 1.33,
   "mecaniques": [
@@ -2035,7 +2028,6 @@
   "resume": "Un petit jeu à deux où deux marchands bâtissent la ville de Glasgow : contrats sur les docks, achat de bâtiments et gestion de ressources.",
   "tour": "Les tuiles Contrat et Bâtiment forment un circuit au centre de la table. C'est toujours le joueur le plus en retard qui joue : aller loin pour prendre la tuile qu'on veut, c'est laisser à l'autre plusieurs coups gratuits. Les contrats rapportent des ressources, qui servent à construire des bâtiments dans la ville commune ; les points dépendent des combinaisons et de l'emplacement. La partie s'arrête au 20e bâtiment.",
   "img_boite": "https://cf.geekdo-images.com/dfVhHKKQ_hvipL5iGFaUWw__original/img/4lMPtekdZabeadihUg4cL7byV3k=/0x0/filters:format(jpeg)/pic6429328.jpg",
-  "img_jeu": "",
   "bgg_id": 301716,
   "poids": 2.02,
   "mecaniques": [
@@ -2071,7 +2063,6 @@
   "resume": "La grosse campagne de donjons : une bande de mercenaires enchaîne des scénarios tactiques, et l'histoire évolue selon leurs choix sur des dizaines de parties.",
   "tour": "Pas de dés : chaque round, tu choisis secrètement 2 cartes de ta main. Chaque carte a une action en haut et une en bas, tu prends le haut de l'une et le bas de l'autre. L'initiative de la carte fixe ton ordre de jeu face aux monstres, qui suivent leur propre IA. Ta main sert aussi de chrono : quand tu n'as plus de cartes, ton personnage est épuisé. Entre les scénarios, la ville, les quêtes perso et les choix narratifs font avancer la campagne.",
   "img_boite": "https://cf.geekdo-images.com/41SoSCaCuoeqqhgykO5DgA__original/img/BrCgCuA--pRnG4aKP2fpof597kE=/0x0/filters:format(jpeg)/pic7236698.jpg",
-  "img_jeu": "",
   "bgg_id": 174430,
   "poids": 3.92,
   "mecaniques": [
@@ -2107,7 +2098,6 @@
   "resume": "Tu joues un dieu qui façonne un écosystème : proies, prédateurs et dinosaures doivent trouver de quoi manger pour prospérer.",
   "tour": "Chaque tour, tout le monde ajoute une tuile à son monde, ce qui fait naître des animaux (rats, grenouilles, lapins…). Vient ensuite la chaîne alimentaire : les prédateurs mangent les proies, puis les dinosaures mangent les prédateurs. Ceux qui n'ont rien à manger disparaissent, les dinosaures bien nourris pondent des œufs. Les dinosaures servent ensuite à dominer les territoires et à marquer des points.",
   "img_boite": "https://cf.geekdo-images.com/Rz-SHB3C9Xl8Uwr79jM9_w__original/img/6pUtior9uXYVkdRsixVrheuXxEg=/0x0/filters:format(png)/pic6162445.png",
-  "img_jeu": "",
   "bgg_id": 316622,
   "poids": 2.26,
   "mecaniques": [
@@ -2144,7 +2134,6 @@
   "resume": "Été 1989, une bande d'ados américains bascule dans un cauchemar. Un jeu coopératif de narration et d'interprétation d'images, déconseillé aux moins de 16 ans.",
   "tour": "Chacun observe la carte illustrée devant son personnage et raconte ce qu'il y vit et ce qu'il compte faire. Le Guide tire de nouvelles cartes (une de plus que de joueurs), les dispose autour du plateau et place secrètement le jeton de chaque personnage sur la carte qui correspond, selon lui, à son récit. Chacun pose ensuite son propre jeton sur la carte qu'il pense être la bonne. Si ça colle, il garde la carte ; sinon son personnage s'enfonce dans l'horreur. On gagne si chacun réunit 4 cartes. Le rôle de Guide tourne.",
   "img_boite": "https://cf.geekdo-images.com/7pjsBh-zmj6Ut-Z46GXh9w__original/img/_RJBX5VgASkLPuA3SiFs3otDJgQ=/0x0/filters:format(jpeg)/pic4412089.jpg",
-  "img_jeu": "",
   "bgg_id": 265249,
   "poids": 1.67,
   "mecaniques": [
@@ -2177,7 +2166,6 @@
   "resume": "Au XVe siècle, chacun dirige un atelier d'imprimerie : honorer des commandes, améliorer ses presses et gagner l'appui de mécènes.",
   "tour": "Le jeu mélange placement d'ouvriers et enchères : à chaque manche, on se dispute l'ordre dans lequel on accédera aux différentes actions. Ces actions permettent de récupérer des caractères, d'améliorer ses ateliers, de recruter des mécènes et surtout d'imprimer pour honorer des commandes. Au bout de six manches, l'imprimeur le plus riche et le plus renommé gagne.",
   "img_boite": "https://cf.geekdo-images.com/40EOLVqn-Gufn6QutfLJvQ__original/img/lXj1p6hlr2NmpphSflc-EZK_V30=/0x0/filters:format(jpeg)/pic6326239.jpg",
-  "img_jeu": "",
   "bgg_id": 339958,
   "poids": 2.72,
   "mecaniques": [
@@ -2210,7 +2198,6 @@
   "resume": "Un petit jeu de cartes où l'on construit sa ville : il faut des habitants, mais surtout des habitants heureux.",
   "tour": "À ton tour, tu touches l'argent que rapporte ta ville, puis tu peux acheter un bâtiment parmi ceux proposés au centre. Certains rapportent de l'argent, d'autres des habitants ou du bonheur. À la fin, ton score, c'est ton nombre d'habitants multiplié par ton bonheur. La partie s'arrête quand quelqu'un a 10 bâtiments.",
   "img_boite": "https://cf.geekdo-images.com/Q9KaMyT2Tl0DjhmJKU3AyQ__original/img/9QWqQUeUFm6UhsF7zvMexS095ww=/0x0/filters:format(jpeg)/pic5665568.jpg",
-  "img_jeu": "",
   "bgg_id": 319793,
   "poids": 1.26,
   "mecaniques": [
@@ -2244,7 +2231,6 @@
   "resume": "Un deckbuilding coopératif dans l'univers de Harry Potter : on joue Harry, Ron, Hermione ou Neville et on repousse les méchants à travers 7 années de plus en plus dures.",
   "tour": "Ton tour commence par un événement des Forces du Mal et les effets des méchants en jeu. Ensuite tu joues tes cartes : l'influence sert à acheter de nouvelles cartes (sorts, objets, alliés), les attaques à combattre les méchants. Si les méchants prennent trop de lieux, tout le monde perd. Chaque année ouvre une nouvelle boîte avec de nouvelles cartes et règles.",
   "img_boite": "https://cf.geekdo-images.com/2ikj5dyFxd4_bCP9emz4Bg__original/img/b0oLGr0zO-J9AkZlrnTjOZ-kBLg=/0x0/filters:format(jpeg)/pic5714257.jpg",
-  "img_jeu": "",
   "bgg_id": 199042,
   "poids": 2.08,
   "mecaniques": [
@@ -2279,7 +2265,6 @@
   "resume": "Chacun incarne en secret un des six héritiers de l'Empereur, allié à deux des quatre factions de l'île d'Oshra, et pousse le conflit dans le sens qui l'arrange, sans se dévoiler.",
   "tour": "À ton tour, tu joues une carte Héros dans ton équipe (parfois face cachée) ou tu défausses. La plupart des héros font avancer ou reculer les deux jetons de puissance (Tribus des Collines et Armée Impériale), d'autres ont des effets spéciaux. À la fin, la position des deux jetons désigne la faction gagnante parmi les quatre. Les leaders alliés à cette faction sont prétendants, et celui qui a le plus de héros de cette faction l'emporte.",
   "img_boite": "https://cf.geekdo-images.com/Z87o4J-gafdIJGB-149TtQ__original/img/SSnHnK8clR9dWapnwESfD0J3O38=/0x0/filters:format(jpeg)/pic6981825.jpg",
-  "img_jeu": "",
   "bgg_id": 320718,
   "poids": 1.84,
   "mecaniques": [
@@ -2313,7 +2298,6 @@
   "resume": "Un stop ou encore de Reiner Knizia au Far West : on pioche pour accumuler du butin et on vole celui des autres.",
   "tour": "À ton tour, tu mets d'abord à l'abri les cartes encore devant toi : elles sont gagnées. Puis tu révèles des cartes une par une, et chaque carte te permet de voler chez les autres toutes les cartes visibles de même valeur. Mais si tu tires une valeur que tu as déjà devant toi, tu perds tout ce que tu viens de révéler. Quand la pioche est vide, on compte les points.",
   "img_boite": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__original/img/wYBSeCkF_KgDJ_b6PkfdQGI_E0s=/0x0/filters:format(jpeg)/pic6558215.jpg",
-  "img_jeu": "",
   "bgg_id": 278903,
   "poids": 1.1,
   "mecaniques": [
@@ -2347,7 +2331,6 @@
   "resume": "La version augmentée de Hit ! : mêmes règles, plus des cartes spéciales pour encore plus de crasses.",
   "tour": "Comme dans Hit ! : à ton tour, tu mets à l'abri les cartes encore devant toi, puis tu révèles des cartes une par une en volant chez les autres celles de même valeur. Une valeur déjà présente devant toi et tu perds ce que tu viens de révéler. Les nouvelles cartes spéciales ajoutent des effets et des dilemmes.",
   "img_boite": "https://cf.geekdo-images.com/n8ML8ws4CumX5oXYBwukhA__original/img/ffoxBtwgR2Fy3v9IFoLqBsNNyt4=/0x0/filters:format(png)/pic8303506.png",
-  "img_jeu": "",
   "bgg_id": 435979,
   "poids": 1.1,
   "mecaniques": [
@@ -2380,7 +2363,6 @@
   "resume": "Un petit jeu de défausse un peu vache, signé Jacques Zeimet : chaque animal doit garder son cerceau en l'air.",
   "tour": "Chacun a 5 cartes en main et 5 cartes face visible devant lui. À ton tour, tu joues une carte de ta main ou de devant toi en respectant la condition posée par la carte précédente ; ta carte impose à son tour une condition au joueur suivant. Si tu ne peux pas, ton cerceau tombe et tu es éliminé de la manche, sauf avec un Joker. On gagne en se débarrassant de toutes ses cartes ou en restant le dernier en jeu.",
   "img_boite": "https://cf.geekdo-images.com/ht3iT6HwOIzX2BN1vea8zg__original/img/AFbcOVzKcvAWwytMzsfsj7FYHBw=/0x0/filters:format(jpeg)/pic7813475.jpg",
-  "img_jeu": "",
   "bgg_id": 328859,
   "poids": 1.14,
   "mecaniques": [
@@ -2391,7 +2373,25 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/ht3iT6HwOIzX2BN1vea8zg__small/img/VBzlsLTtt2DvhCdErXev60ECVbg=/fit-in/200x150/filters:strip_icc()/pic7813475.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/hula-hoo-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/hula-hoo-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/hula-hoo-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/hula-hoo-4.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "humanity",
@@ -2413,7 +2413,6 @@
   "resume": "Chaque équipe d'astronautes construit sa base scientifique sur Titan, la lune de Saturne. Un jeu de gestion au thème spatial réaliste, sans extraterrestres.",
   "tour": "Tu diriges 3 astronautes. À ton tour, tu en envoies un produire des ressources sur ta base, ou à la station automatisée pour récupérer de nouveaux modules ou mener des expériences qui font avancer la recherche. Tu places ensuite les modules dans ta base : leur disposition (carrés, adjacences, objectifs) rapporte des points et permet d'améliorer tes astronautes. L'interaction se joue surtout sur les modules qu'on prend avant les autres.",
   "img_boite": "https://cf.geekdo-images.com/jhS92fbGyfajIZ_zPK9-rA__original/img/egJsTkmxK7zgVtZMVDmP5CE6Fj4=/0x0/filters:format(jpeg)/pic7682588.jpg",
-  "img_jeu": "",
   "bgg_id": 379633,
   "poids": 2.6,
   "mecaniques": [
@@ -2446,7 +2445,6 @@
   "resume": "Dans le Japon d'Edo, on parcourt la grande rue commerçante pour engager des artisans, acheter des bâtiments et gagner en prestige, l'« iki ».",
   "tour": "Ton personnage avance sur la rue commerçante, faite d'échoppes disposées en boucle. Chaque arrêt permet d'engager un artisan, d'acheter un bâtiment ou des marchandises, ou de faire travailler les artisans présents. Au fil des saisons, il faut payer le riz et le charbon, faire face aux incendies et faire progresser ses artisans pour gagner des points.",
   "img_boite": "https://cf.geekdo-images.com/ypE6HrTY1Xvpt1XCpKlMBw__original/img/G4-gFXe9tKgnkgJOFTVO2A-Wbm4=/0x0/filters:format(png)/pic5960068.png",
-  "img_jeu": "",
   "bgg_id": 177478,
   "poids": 3.05,
   "mecaniques": [
@@ -2481,7 +2479,6 @@
   "resume": "Chaque chef de clan agrandit son royaume écossais tuile après tuile. Le sel du jeu : c'est toi qui fixes le prix des tuiles que les autres peuvent t'acheter.",
   "tour": "Chaque manche, tu pioches 3 tuiles, tu en défausses une en secret et tu fixes un prix pour les deux autres. Ensuite, chacun peut acheter une tuile chez un adversaire ; celles qui restent, tu les gardes en payant ton propre prix. Puis on pose ses tuiles dans son royaume. Quatre objectifs tirés au hasard, actifs à des manches différentes, changent la façon de marquer à chaque partie.",
   "img_boite": "https://cf.geekdo-images.com/Vjgq4ZG-veDJfk-IFoG76Q__original/img/Qr_TDe360xkrWTioZeCDWouNlb0=/0x0/filters:format(jpeg)/pic3029989.jpg",
-  "img_jeu": "",
   "bgg_id": 176494,
   "poids": 2.26,
   "mecaniques": [
@@ -2524,7 +2521,6 @@
   "resume": "Chacun bâtit son empire dans un monde rétro-futuriste, à coups de cartes qui produisent de plus en plus. Un jeu de draft et de construction de moteur fluide, où tout le monde joue en même temps.",
   "tour": "Chaque manche, on drafte : on garde une carte et on passe le reste, jusqu'à en avoir 7. Chaque carte est ensuite soit mise en construction dans ton empire, soit recyclée pour la ressource qu'elle donne. Viennent alors cinq phases de production (matériaux, énergie, science, or, exploration) : tout le monde produit en même temps et place ses cubes pour terminer ses constructions, qui produisent à leur tour. Quatre manches, et les combos de ton empire font les points.",
   "img_boite": "https://cf.geekdo-images.com/4izbPoJhr4oH4QWQw7IgiA__original/img/4IruvqUl0bqTmB_SvqIN7K11blk=/0x0/filters:format(jpeg)/pic5692138.jpg",
-  "img_jeu": "",
   "bgg_id": 271324,
   "poids": 2.32,
   "mecaniques": [
@@ -2558,7 +2554,6 @@
   "resume": "Duel de marchands à Jaipur : on achète et on vend épices, soieries et pierres précieuses pour devenir le marchand attitré du Maharaja.",
   "tour": "À ton tour, soit tu prends des cartes (une marchandise au marché, tous les chameaux, ou un échange de plusieurs cartes), soit tu vends des cartes d'un même type contre des jetons dont la valeur baisse au fil des ventes. Vendre 3, 4 ou 5 cartes d'un coup rapporte un bonus. La manche s'arrête quand trois piles de jetons sont vides ; il faut gagner deux manches.",
   "img_boite": "https://cf.geekdo-images.com/8QDzYumQyj8LR3RxYlh7xA__original/img/_J34Za14JQwJkXVPV6nKcETiWYc=/0x0/filters:format(png)/pic5633955.png",
-  "img_jeu": "",
   "bgg_id": 54043,
   "poids": 1.46,
   "mecaniques": [
@@ -2591,7 +2586,6 @@
   "resume": "Une course de pirates autour de la Jamaïque, avec de l'or à piller, de la poudre et des combats en route.",
   "tour": "Le capitaine du tour lance deux dés et choisit lequel sert le matin et lequel le soir. Chacun choisit en secret une carte de sa main qui indique, pour chaque moment, une action (avancer, reculer, charger de l'or, de la nourriture ou de la poudre) multipliée par la valeur du dé. On révèle et on joue. Il faut payer les escales, et quand deux bateaux se croisent, on se bat à la poudre et au dé. Quand quelqu'un boucle le tour de l'île, on compte l'or et la position.",
   "img_boite": "https://cf.geekdo-images.com/6POucNIb7r5-uEoTm6Jd-Q__original/img/rN1Z1mT-7KQ3PfdvQPuI4F3LRK4=/0x0/filters:format(png)/pic6380922.png",
-  "img_jeu": "",
   "bgg_id": 28023,
   "poids": 1.66,
   "mecaniques": [
@@ -2629,7 +2623,6 @@
   "resume": "Un petit jeu en bois sur l'ascension du K3 : on prépare son itinéraire en construisant sa pyramide, puis on grimpe sur la montagne commune.",
   "tour": "Chacun construit d'abord sa propre pyramide de pièces, dans l'ordre qu'il veut : c'est là que tout se joue. Ensuite, à ton tour, tu prends une pièce libre de ta pyramide et tu la poses sur la montagne commune : elle doit chevaucher deux pièces, dont au moins une de sa couleur. Si tu ne peux plus jouer, tu abandonnes. Le dernier en course ou le premier à avoir posé toutes ses pièces gagne. Il y a aussi un mode coopératif.",
   "img_boite": "https://cf.geekdo-images.com/5P_nF4GmvwqFYPIUW9PMPA__original/img/WPdtiKJ4syUT1TYIOxtZylaKXx4=/0x0/filters:format(png)/pic6279054.png",
-  "img_jeu": "",
   "bgg_id": 341931,
   "poids": 1.36,
   "mecaniques": [
@@ -2663,7 +2656,6 @@
   "resume": "Chacun développe sa cité de la Grèce antique : économie, culture, armée et politique, en neuf manches.",
   "tour": "Chaque manche, tu lances tes dés et tu les places sur des actions différentes (philosophie, législation, culture, commerce, armée, politique, développement). Chaque action demande une valeur minimale de dé, sinon il faut compenser avec des citoyens. Tu fais ainsi progresser ta cité sur ses pistes, tu joues des cartes Politique et tu remplis des objectifs.",
   "img_boite": "https://cf.geekdo-images.com/SnBMNBw9NnpbN3H313zE2g__original/img/4zAi2Ykyzn7KoBSdXXLJe60_WfI=/0x0/filters:format(png)/pic6024564.png",
-  "img_jeu": "",
   "bgg_id": 299684,
   "poids": 2.74,
   "mecaniques": [
@@ -2674,7 +2666,21 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/SnBMNBw9NnpbN3H313zE2g__small/img/Yv_YPkur93GKS4-Ww0bWrdEkUNM=/fit-in/200x150/filters:strip_icc()/pic6024564.png",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/khora-l-apogee-d-un-empire-5.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/khora-l-apogee-d-un-empire-6.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/khora-l-apogee-d-un-empire-4.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "king-of-tokyo-dark-edition",
@@ -2697,7 +2703,6 @@
   "resume": "Des monstres géants se battent pour Tokyo à coups de dés. Cette édition, plus sombre visuellement, ajoute une piste de Méchanceté.",
   "tour": "Tu lances 6 dés jusqu'à trois fois, comme au Yahtzee : les chiffres font des points, les griffes frappent, les cœurs soignent, les éclairs paient des cartes Pouvoir. Le monstre dans Tokyo frappe tous les autres, mais tous les autres le frappent et il ne peut pas se soigner. Premier à 20 points ou dernier debout. La piste de Méchanceté donne des pouvoirs bonus.",
   "img_boite": "https://cf.geekdo-images.com/mTn-dbIPgdf-_l668UGi_g__original/img/XRQlT7QoF2oXrXxv_vlvoIRjd4U=/0x0/filters:format(jpeg)/pic5031257.jpg",
-  "img_jeu": "",
   "bgg_id": 293141,
   "poids": 1.62,
   "mecaniques": [
@@ -2708,7 +2713,25 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/mTn-dbIPgdf-_l668UGi_g__small/img/yxdiI1ZfNRlXmO_GQr8dFqBnxIs=/fit-in/200x150/filters:strip_icc()/pic5031257.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/king-of-tokyo-dark-edition-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/king-of-tokyo-dark-edition-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/king-of-tokyo-dark-edition-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/king-of-tokyo-dark-edition-4.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "kitara",
@@ -2730,7 +2753,6 @@
   "resume": "Les royaumes d'Afrique de l'Est se disputent les terres autour du lac Victoria. Un jeu de conquête accessible, mêlant cartes et contrôle de territoire.",
   "tour": "À ton tour, tu acquiers une carte qui rejoint ton royaume et te donne des guerriers ou des bonus, puis tu déplaces tes troupes sur la carte pour conquérir des régions et remplir des objectifs.",
   "img_boite": "https://cf.geekdo-images.com/zz0xdVm4LF627Tk7wMpaQw__original/img/QW2Rw7Dabm3bP90D2T6KVQasLq4=/0x0/filters:format(png)/pic5335779.png",
-  "img_jeu": "",
   "bgg_id": 293267,
   "poids": 2.15,
   "mecaniques": [
@@ -2741,7 +2763,25 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/zz0xdVm4LF627Tk7wMpaQw__small/img/zm3XpxMI5XBgH7dYqzbYvkp-ihk=/fit-in/200x150/filters:strip_icc()/pic5335779.png",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/kitara-6.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/kitara-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/kitara-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/kitara-4.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "kosmopoli-t",
@@ -2766,7 +2806,6 @@
   "resume": "Coup de feu dans le restaurant le plus cosmopolite du monde : les clients commandent dans plus de 60 langues, et il faut les servir en 6 minutes chrono.",
   "tour": "Un service dure 6 minutes. La Serveuse, écouteurs sur les oreilles, entend les commandes via l'appli et les répète comme elle peut. Le Maître d'hôtel les note et les transmet, et les Cuistots cherchent les bonnes cartes plats pour servir. Le jeu est évolutif : on débloque des niveaux avec de nouvelles langues et de nouveaux plats.",
   "img_boite": "https://cf.geekdo-images.com/YcwgMFTXc2Xm6uzz0sxEIQ__original/img/Tgvl0JDTK0v6Bdl5Fl1Z_yfuFxs=/0x0/filters:format(png)/pic5156649.png",
-  "img_jeu": "",
   "bgg_id": 297658,
   "poids": 1.3,
   "mecaniques": [
@@ -2802,7 +2841,6 @@
   "resume": "Un Cluedo nouvelle génération à l'Opéra de Paris en 1920 : il faut reconstituer les déplacements des suspects dans le temps.",
   "tour": "Chacun enquête derrière son paravent. À ton tour, tu choisis une plaquette heure ou personnage et tu la superposes à une carte lieu : les trous révèlent deux informations, une que tu annonces à tous et une que tu gardes pour toi. On note tout pour retracer qui était où sur six moments. Le premier à annoncer la bonne combinaison gagne. 3 scénarios de 5 enquêtes.",
   "img_boite": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__original/img/BagaofOFwLoN8hOqY3AKd6ij7Lk=/0x0/filters:format(png)/pic7963849.png",
-  "img_jeu": "",
   "bgg_id": 402111,
   "poids": 2.03,
   "mecaniques": [
@@ -2835,7 +2873,6 @@
   "resume": "Aubergistes sans scrupules dans la campagne du XIXe siècle : on détrousse les voyageurs… et il faut ensuite cacher les corps.",
   "tour": "À ton tour, tu fais deux actions parmi : soudoyer un voyageur pour en faire un complice, construire une annexe, tuer un client, enterrer un cadavre ou blanchir l'argent. La plupart des actions demandent de défausser des complices de ta main. Et gare à la police qui passe : un cadavre mal caché coûte cher.",
   "img_boite": "https://cf.geekdo-images.com/IljVPfGCAplqm5i7JiUE5Q__original/img/Oak-27SjBLCy60ULKwEZwstYauc=/0x0/filters:format(jpeg)/pic2596007.jpg",
-  "img_jeu": "",
   "bgg_id": 180593,
   "poids": 2.33,
   "mecaniques": [
@@ -2870,7 +2907,6 @@
   "resume": "1913, un paquebot traverse l'Atlantique et des créatures des profondeurs l'attaquent. Les passagers doivent atteindre le port… mais des hybrides se cachent parmi eux.",
   "tour": "À ton tour, tu fais deux actions (bouger, combattre, réparer, fouiller), puis vient une crise : tout le monde y contribue en secret avec des cartes de compétences, et les mauvaises cartes glissées par les traîtres la font échouer. Les humains doivent mener le navire à bon port ; les hybrides, et peut-être un cultiste, veulent le couler sans se faire démasquer. On peut voter pour enfermer un suspect au cachot.",
   "img_boite": "https://cf.geekdo-images.com/Xa6JUmucnsgZwRA-vk3viQ__original/img/ogba4uuhPO4yZDsmqh4j88biJbA=/0x0/filters:format(jpeg)/pic6230249.jpg",
-  "img_jeu": "",
   "bgg_id": 340466,
   "poids": 3.12,
   "mecaniques": [
@@ -2904,7 +2940,6 @@
   "resume": "Chacun tient une boutique très différente sur le marché le plus célèbre des Cinq Royaumes. Un jeu de gestion très asymétrique, gros et riche.",
   "tour": "Chaque journée, des aventuriers arrivent par bateau au port. Chacun utilise ensuite son temps pour agir dans sa boutique : produire des marchandises, améliorer son efficacité, recruter des habitants. Chaque marchand a ses propres règles de production. Les clients achètent ensuite selon ce qui leur est proposé, et le plus riche à la fin devient Roi des marchands.",
   "img_boite": "https://cf.geekdo-images.com/VIMChbjeZ_BXuUzxlBsPTA__original/img/HTcDaMlnJAtj31fgS2tpZaAgVEE=/0x0/filters:format(jpeg)/pic6614334.jpg",
-  "img_jeu": "",
   "bgg_id": 277700,
   "poids": 2.76,
   "mecaniques": [
@@ -2938,7 +2973,6 @@
   "resume": "Six casinos, des billets en jeu et une poignée de dés : un jeu de majorités très simple et plein de rebondissements.",
   "tour": "À ton tour, tu lances tous tes dés restants et tu dois placer tous ceux d'une même valeur sur le casino portant ce numéro. Quand tout le monde a joué tous ses dés, chaque casino paie dans l'ordre ceux qui y ont le plus de dés. Piège : en cas d'égalité, les joueurs à égalité ne touchent rien.",
   "img_boite": "https://cf.geekdo-images.com/H7MQsY-rI_iW0mlA0K1v_w__original/img/JnA0RkYg_iy1qdX5pNbB5GhPlYI=/0x0/filters:format(jpeg)/pic8563119.jpg",
-  "img_jeu": "",
   "bgg_id": 117959,
   "poids": 1.17,
   "mecaniques": [
@@ -2971,7 +3005,6 @@
   "resume": "Un jeu legacy où chacun dirige une maison noble du conseil royal : on vote les décisions du royaume au fil d'une longue campagne, et l'histoire se souvient de tout.",
   "tour": "Chaque partie, le roi soumet des dilemmes au conseil. On débat, puis chacun vote pour ou contre en misant du pouvoir. La décision fait bouger les jauges du royaume (richesse, moral, influence…) et débloque cartes, autocollants et événements qui modifient le jeu pour la suite. Chaque maison poursuit aussi ses objectifs secrets.",
   "img_boite": "https://cf.geekdo-images.com/6DQ4jwKVKVjMrdX-Vdsl2A__original/img/wz3TPwyz6bmA_pBdAQRI-40zwiA=/0x0/filters:format(jpeg)/pic5616455.jpg",
-  "img_jeu": "",
   "bgg_id": 245655,
   "poids": 2.26,
   "mecaniques": [
@@ -2983,7 +3016,25 @@
    "medieval"
   ],
   "img_mini": "https://cf.geekdo-images.com/6DQ4jwKVKVjMrdX-Vdsl2A__small/img/L2xtcKoQlyttlcHHyJ7X01tbodw=/fit-in/200x150/filters:strip_icc()/pic5616455.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/le-dilemme-du-roi-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/le-dilemme-du-roi-5.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/le-dilemme-du-roi-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/le-dilemme-du-roi-1.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "le-roi-des-12",
@@ -3006,7 +3057,6 @@
   "resume": "Les prétendants au trône des Douze Royaumes s'affrontent avec un dé à 12 faces et une poignée de personnages aux pouvoirs variés.",
   "tour": "Chacun lance son dé à 12 faces. Puis tout le monde choisit en secret une carte personnage et on les révèle en même temps : les effets modifient son propre dé ou celui des autres, et les cartes identiques s'annulent. Les meilleurs totaux marquent des points, le meilleur score gagne la manche, et le premier à deux manches gagnées devient Roi des 12.",
   "img_boite": "https://cf.geekdo-images.com/3k5uoWHM_OhZScHmEgfMug__original/img/iUIBw0i2PG_SS6-BkKH_PZoMXEY=/0x0/filters:format(png)/pic6114865.png",
-  "img_jeu": "",
   "bgg_id": 302917,
   "poids": 1.4,
   "mecaniques": [
@@ -3040,7 +3090,6 @@
   "resume": "Intrigues politiques à Port-Réal : chacun mène une grande maison du Trône de Fer et veut le petit conseil le plus puissant.",
   "tour": "Chaque joueur a deux petits conseils, un de chaque côté, partagés avec ses voisins. On joue des cartes Influence pour attirer des alliés dans ces conseils, ce qui aide aussi le voisin qui partage le conseil. On gagne aussi des jetons Pouvoir, dont la valeur (1 à 3) reste cachée jusqu'à la fin. À chaque saison, des événements et des trahisons rebattent les cartes. À la fin, on additionne la puissance de ses deux conseils.",
   "img_boite": "https://cf.geekdo-images.com/7i--dhwy3thEn56kaZtj7Q__original/img/eVGyhzBf8_5rpajT5KnlGk2AJTQ=/0x0/filters:format(jpeg)/pic7012906.jpg",
-  "img_jeu": "",
   "bgg_id": 346199,
   "poids": 2.15,
   "mecaniques": [
@@ -3074,7 +3123,6 @@
   "resume": "Un classique de Stefan Feld : chacun développe son domaine en Bourgogne à la fin du Moyen Âge, tuile après tuile, avec deux dés à chaque tour.",
   "tour": "À ton tour, tu lances tes deux dés et tu fais deux actions, une par dé : prendre une tuile sur l'emplacement du plateau qui correspond au chiffre, poser une tuile dans ton domaine sur une case du bon numéro, vendre des marchandises, ou prendre des ouvriers qui modifient les dés. Chaque type de tuile a son effet (bâtiments, animaux, mines, bateaux, savoirs) et compléter une zone de même couleur rapporte des points. Cinq phases de cinq tours.",
   "img_boite": "https://cf.geekdo-images.com/sH2YTQ10dHj1ibfS-KKtGA__original/img/L_gsMsuhbAe0kyq1QLAmyeKOeSs=/0x0/filters:format(jpeg)/pic8745814.jpg",
-  "img_jeu": "",
   "bgg_id": 84876,
   "poids": 2.97,
   "mecaniques": [
@@ -3114,7 +3162,6 @@
   "resume": "Le grand classique des soirées : un village, des loups-garous cachés parmi les habitants, et des débats enflammés. Ce Best Of réunit les rôles préférés de la gamme.",
   "tour": "Un meneur distribue les rôles en secret. La nuit, tout le monde ferme les yeux et seuls certains personnages se réveillent à son appel : les loups choisissent une victime, la voyante espionne un joueur, la sorcière peut sauver ou tuer… Le jour, le village découvre la victime, débat et vote pour éliminer un suspect. Les villageois gagnent s'ils éliminent tous les loups, les loups s'ils dévorent le village.",
   "img_boite": "https://cf.geekdo-images.com/822JRdNeqUflh7T1Eu2lIQ__original/img/isbaFL_oB9jmpUcu33TXkqqTgmE=/0x0/filters:format(jpeg)/pic6564360.jpg",
-  "img_jeu": "",
   "bgg_id": 25821,
   "poids": 1.31,
   "mecaniques": [
@@ -3149,7 +3196,6 @@
   "resume": "Les animaux de la forêt fondent leur petit village : il faut caser les ressources au bon endroit pour bâtir la plus belle bourgade sur une grille de 4 sur 4.",
   "tour": "À tour de rôle, un joueur annonce une ressource (bois, brique, verre, blé ou pierre) et tout le monde doit la placer sur une case de sa grille. Quand des ressources forment le motif d'un bâtiment, on peut les retirer pour construire ce bâtiment sur l'une de ces cases. La partie s'arrête quand personne ne peut plus rien placer ; les cases vides font perdre des points.",
   "img_boite": "https://cf.geekdo-images.com/N6Zh5MB2DYo_Ipf2ZtKAFQ__original/img/tM8cTOgjmdYb6dz4zIeNX0IwqUI=/0x0/filters:format(jpeg)/pic5212774.jpg",
-  "img_jeu": "",
   "bgg_id": 265736,
   "poids": 2.06,
   "mecaniques": [
@@ -3185,7 +3231,6 @@
   "resume": "Une expédition sur une île inexplorée à la recherche d'une civilisation disparue : on combine deckbuilding et placement d'ouvriers pour explorer, combattre des gardiens et faire des découvertes.",
   "tour": "À ton tour, tu fais une seule action, puis c'est au suivant : jouer une carte pour son effet, envoyer un archéologue sur un site (en payant le transport indiqué par tes cartes) pour gagner des ressources ou découvrir un nouveau lieu, combattre un gardien, ou faire de la recherche pour avancer sur la piste. Ton paquet s'enrichit des objets et artefacts achetés. Cinq manches.",
   "img_boite": "https://cf.geekdo-images.com/RiyIlOey2KYj4Flwl1nOPg__original/img/IU0Aws6_XM22XdEBJJZMLzX8OuM=/0x0/filters:format(jpeg)/pic5531793.jpg",
-  "img_jeu": "",
   "bgg_id": 312484,
   "poids": 2.94,
   "mecaniques": [
@@ -3219,7 +3264,6 @@
   "resume": "Un jeu de cartes de rapidité pure, sans tour de jeu : tout le monde pose en même temps.",
   "tour": "Chacun a son paquet et une pile Ligretto de 10 cartes. Tout le monde pose en même temps ses cartes au centre, sur des séries d'une même couleur, dans l'ordre de 1 à 10. Dès qu'un joueur vide sa pile Ligretto, il crie « Ligretto stop ! » : chaque carte posée au centre rapporte 1 point, chaque carte restante dans la pile en coûte 2.",
   "img_boite": "https://cf.geekdo-images.com/p7L9X7XiRcTYrgzdyjv0Lw__original/img/4-zQXpzJyl7YRSWIQCaLoY9VZYk=/0x0/filters:format(jpeg)/pic129423.jpg",
-  "img_jeu": "",
   "bgg_id": 943,
   "poids": 1.17,
   "mecaniques": [
@@ -3252,7 +3296,6 @@
   "resume": "Un placement d'ouvriers accessible : on bâtit un petit village en récoltant bois, pierre, poisson et blé.",
   "tour": "À ton tour, tu places un ouvrier sur une case du plateau pour récolter les ressources autour de lui, ou tu construis un bâtiment. Les bâtiments servent à tout le monde, mais celui qui en visite un paie son propriétaire. En fin de manche, il faut nourrir ses ouvriers. Des objectifs secrets ajoutent des points.",
   "img_boite": "https://cf.geekdo-images.com/PhNY4VQAob6x4GjWHmbTsQ__original/img/dyyphqMmGF-imUTnPvyJQap3LoM=/0x0/filters:format(jpeg)/pic4624124.jpg",
-  "img_jeu": "",
   "bgg_id": 241266,
   "poids": 1.94,
   "mecaniques": [
@@ -3287,7 +3330,6 @@
   "resume": "Chacun construit son paysage andin en relief pour y élever des lamas.",
   "tour": "À ton tour, tu prends une tuile et tu la poses dans ton paysage, à plat ou par-dessus d'autres tuiles. Selon l'endroit, tu fais apparaître des lamas, des ressources ou des récompenses, et des objectifs communs rapportent des points.",
   "img_boite": "https://cf.geekdo-images.com/3cX0xVtox_uca789MJXlrQ__original/img/35keBjpoKMl0RDlgrCwISUU0mc0=/0x0/filters:format(jpeg)/pic6270476.jpg",
-  "img_jeu": "",
   "bgg_id": 330038,
   "poids": 2.01,
   "mecaniques": [
@@ -3319,7 +3361,6 @@
   "resume": "Un jeu de cartes nerveux, sans tours : tout le monde joue en même temps pour charger un maximum d'énergie.",
   "tour": "Au signal « 3-2-1 Chargez ! », tout le monde joue en même temps et fait circuler des cartes en draft express pour accumuler un maximum de points d'énergie. Quand on est satisfait, on prend une carte Stop… mais il n'y en a pas pour tout le monde. Il existe aussi un mode expert et un mode à 2.",
   "img_boite": "https://cf.geekdo-images.com/PXbD4l5NiUty2-qJ1zrT6g__original/img/dsOGNEq6Jmo-w9f57y4uaVgZZNY=/0x0/filters:format(jpeg)/pic6166241.jpg",
-  "img_jeu": "",
   "bgg_id": 329293,
   "poids": 1.2,
   "mecaniques": [
@@ -3350,7 +3391,6 @@
   "resume": "Un jeu d'équipe où il faut se mettre dans la tête du médium : où place-t-il « une pizza ananas » entre « bon » et « mauvais » ?",
   "tour": "Une équipe joue à la fois. Le médium voit en secret où se cache la cible sur la roue, puis tire une carte avec deux extrêmes (chaud/froid, sous-coté/surcoté…) et donne un indice qui doit tomber au bon endroit entre les deux. Son équipe discute et tourne l'aiguille, puis l'autre équipe parie si la cible est plus à gauche ou plus à droite. Plus on est près, plus on marque.",
   "img_boite": "https://cf.geekdo-images.com/VODm0rPUZgk4Ify1rtu2RA__original/img/vG_uPgTABNc5OAavQsFWBV0D2DI=/0x0/filters:format(jpeg)/pic5932806.jpg",
-  "img_jeu": "",
   "bgg_id": 262543,
   "poids": 1.1,
   "mecaniques": [
@@ -3380,7 +3420,6 @@
   "resume": "Le classique de Reiner Knizia : deux explorateurs lancent des expéditions vers des cités perdues, mais une expédition mal préparée fait perdre des points.",
   "tour": "À ton tour, tu poses une carte (devant toi dans l'expédition de sa couleur, en ordre croissant, ou sur la défausse de cette couleur), puis tu pioches dans la pioche ou sur une défausse. Lancer une expédition coûte 20 points : il faut assez de cartes pour la rentabiliser. Les cartes Pari, posées avant les chiffres, multiplient le résultat, en bien comme en mal. Trois manches.",
   "img_boite": "https://cf.geekdo-images.com/pV8_xI6Xf44sq-v5OW06aQ__original/img/cFNuDbZCDPDtrzGucq0mr7AxQSs=/0x0/filters:format(jpeg)/pic669703.jpg",
-  "img_jeu": "",
   "bgg_id": 50,
   "poids": 1.47,
   "mecaniques": [
@@ -3413,7 +3452,6 @@
   "resume": "Les Loups-Garous en une seule nuit et dix minutes, sans meneur et sans élimination.",
   "tour": "Chacun reçoit un rôle secret et trois cartes restent au centre. Pendant une seule nuit, guidée par l'appli, les rôles se réveillent un par un : les loups se reconnaissent, la voyante regarde une carte, le voleur échange son rôle, la noiseuse échange ceux des autres… Au matin, personne n'est sûr de son rôle. Quelques minutes de débat, puis vote simultané : si un loup est éliminé, le village gagne.",
   "img_boite": "https://cf.geekdo-images.com/BdLW8yO5Nnlzb0V7lJ2oXw__original/img/lmfuDZNSlawJxcR3Ge7HPiyTYi0=/0x0/filters:format(jpeg)/pic3443013.jpg",
-  "img_jeu": "",
   "bgg_id": 147949,
   "poids": 1.38,
   "mecaniques": [
@@ -3448,7 +3486,6 @@
   "resume": "Seize cartes, une poignée de minutes, et beaucoup de déduction : il faut faire parvenir sa lettre à la princesse en éliminant les rivaux.",
   "tour": "Tu as une carte en main, tu en pioches une et tu en joues une des deux. Chaque personnage a un pouvoir : deviner la carte d'un adversaire, comparer vos mains, se protéger… Le dernier en lice, ou celui qui a la carte la plus forte à la fin, gagne la manche.",
   "img_boite": "https://cf.geekdo-images.com/Hcj7Mji7aHz4sfUSn2fsdw__original/img/j0vZteKBFwa1GSzhQPJXY0M0lPw=/0x0/filters:format(jpeg)/pic6231254.jpg",
-  "img_jeu": "",
   "bgg_id": 129622,
   "poids": 1.18,
   "mecaniques": [
@@ -3483,7 +3520,6 @@
   "resume": "Le Parrain s'est fait dérober des diamants dans sa boîte à cigares. Autour de lui : ses fidèles… et peut-être des voleurs, un agent du FBI ou un chauffeur.",
   "tour": "La boîte à cigares fait le tour de la table : chacun, en secret, y prend soit des diamants (il devient voleur), soit un rôle (fidèle, agent, chauffeur, enfant des rues). Le dernier la rend au Parrain, qui découvre ce qui manque. Il interroge ensuite les joueurs comme il veut et doit démasquer les voleurs pour récupérer ses diamants, sans accuser un fidèle ni tomber sur l'agent.",
   "img_boite": "https://cf.geekdo-images.com/nvdogXld5bIr8uXIq2M-uA__original/img/6HP-3J1a88DCLg-yGZfmuhmBp28=/0x0/filters:format(jpeg)/pic2519675.jpg",
-  "img_jeu": "",
   "bgg_id": 176558,
   "poids": 1.47,
   "mecaniques": [
@@ -3515,7 +3551,6 @@
   "resume": "Un gros jeu d'aventure et de commerce dans les Caraïbes du XVIIe siècle, où trois nations se disputent l'influence. Il peut se jouer en campagne.",
   "tour": "Ton bateau fait le tour des Caraïbes : à ton tour, tu avances de quelques cases et tu fais l'action du lieu où tu t'arrêtes (quêtes, livraisons, combats pour une nation, exploration). Les arrêts en ville te permettent aussi de jouer des cartes de ta main pour construire ton tableau, qui te rapporte revenus et bonus. Un explorateur avance sur une piste d'histoire commune. Quatre tours de carte, et les points viennent de partout.",
   "img_boite": "https://cf.geekdo-images.com/TlxFdLesn_UY60zVuexHKQ__original/img/oofezwqAyM5BkWg_KvqdnxrI6NM=/0x0/filters:format(jpeg)/pic5924202.jpg",
-  "img_jeu": "",
   "bgg_id": 276025,
   "poids": 3.92,
   "mecaniques": [
@@ -3550,7 +3585,6 @@
   "resume": "Un jeu d'ambiance en équipes où il faut retrouver les suggestions automatiques des moteurs de recherche. Pour gagner, il faut penser comme Internet.",
   "tour": "Un arbitre lit le début d'une recherche internet, par exemple « Comment faire semblant de… », et les deux équipes ont 40 secondes pour retrouver les suggestions automatiques qu'affichent les moteurs de recherche. Chaque bonne réponse rapporte des points.",
   "img_boite": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__original/img/oWuNfs24wHrpZE0x5G71oIhqvWA=/0x0/filters:format(jpeg)/pic6432311.jpg",
-  "img_jeu": "",
   "bgg_id": 348517,
   "poids": 1.0,
   "mecaniques": [
@@ -3585,7 +3619,6 @@
   "resume": "Un immense plan de ville en noir et blanc, fourmillant de détails, sur lequel on suit à la loupe le fil de crimes. Ce deuxième volume propose de nouvelles affaires.",
   "tour": "Pas de tours : tout le monde se penche ensemble sur le plan. On tire une carte d'affaire qui pose des questions (qui, pourquoi, où est passée l'arme ?) et on cherche les réponses en suivant les personnages, dessinés à plusieurs moments de la journée. Les réponses se vérifient au dos des cartes.",
   "img_boite": "https://cf.geekdo-images.com/mfRS8DsNiB6bJWDuvL6SIA__original/img/waP6jNY_HU3Rz1InG3iDfKv4rnI=/0x0/filters:format(jpeg)/pic6308228.jpg",
-  "img_jeu": "",
   "bgg_id": 338834,
   "poids": 1.17,
   "mecaniques": [
@@ -3619,7 +3652,6 @@
   "resume": "Un passager est retrouvé mort à bord du Majestic, un paquebot de croisière. Des détectives privés en congrès à bord font la course pour résoudre l'affaire.",
   "tour": "Chaque détective a quelques actions par tour pour se déplacer sur le navire et interroger suspects et membres d'équipage, en lisant les réponses dans le livret d'enquête. Une réponse peut être lue à tout le monde ou gardée pour soi. Pendant ce temps, le navire avance vers le port : à l'arrivée, chacun répond aux questions (coupable, mobile, comment la victime est morte) et marque des points.",
   "img_boite": "https://cf.geekdo-images.com/QeJm2AZ3KC7PUQkEjZNPvg__original/img/3uIA8M_P8ImE46Jg649cbj6NY10=/0x0/filters:format(png)/pic3487037.png",
-  "img_jeu": "",
   "bgg_id": 223996,
   "poids": 2.0,
   "mecaniques": [
@@ -3654,7 +3686,6 @@
   "resume": "Dix minutes chrono pour désamorcer un maximum de bombes ensemble, avec une poignée de dés et beaucoup de cris.",
   "tour": "On lance des dés de couleur, chacun en prend un à tour de rôle et le place sur une carte Bombe devant lui en respectant ses contraintes (couleur, valeur, ordre). Un dé qu'on ne peut pas placer fait des dégâts. Il faut se répartir les dés en parlant vite, avant que le temps ne soit écoulé.",
   "img_boite": "https://cf.geekdo-images.com/TvAFcxRENDLOG-Xdww3bDw__original/img/_xf8w9KdN0UBoVSYxWNoLgMaqQM=/0x0/filters:format(jpeg)/pic5593857.jpg",
-  "img_jeu": "",
   "bgg_id": 171273,
   "poids": 1.66,
   "mecaniques": [
@@ -3687,7 +3718,6 @@
   "resume": "Par l'auteur de Dominion : chacun développe sa colonie lunaire… et regarde des catastrophes en tuer les habitants. Celui qui garde le plus de survivants gagne.",
   "tour": "Chaque tour, on révèle une carte du paquet commun. Une carte Travail permet à chacun de choisir en même temps une action : miner de l'argent, cultiver de la nourriture, faire de la recherche pour piocher des cartes ou construire un bâtiment. Les cartes Problème tuent des colons, sauf si tes bâtiments t'en protègent. On ajoute aussi des cartes au paquet commun, qui touchent tout le monde. Quand une colonie est vide ou le paquet épuisé, le plus de survivants gagne.",
   "img_boite": "https://cf.geekdo-images.com/WB607oX_invQ1zFIlkQV6A__original/img/JbH1bUtu0GGrxaP1CqrLDmEIJLw=/0x0/filters:format(jpeg)/pic9652903.jpg",
-  "img_jeu": "",
   "bgg_id": 425549,
   "poids": 2.18,
   "mecaniques": [
@@ -3725,7 +3755,6 @@
   "resume": "Un petit jeu coopératif d'association d'idées : il faut faire deviner une case de la grille avec un seul mot.",
   "tour": "Les lettres des colonnes et les chiffres des lignes sont associés chacun à un mot. Chacun reçoit en secret une coordonnée, par exemple B3, et donne un seul mot-indice qui relie le mot de la colonne et celui de la ligne (« Vétérinaire » pour Docteur et Ours). Les autres discutent et proposent une seule réponse. On compte les bonnes réponses avant la fin du sablier.",
   "img_boite": "https://cf.geekdo-images.com/dMuuQoeVMbgNv3LdAhLJnA__original/img/C2IYMDfYEG9ajr6_yXh7BZgeuHY=/0x0/filters:format(jpeg)/pic5928480.jpg",
-  "img_jeu": "",
   "bgg_id": 300753,
   "poids": 1.09,
   "mecaniques": [
@@ -3757,7 +3786,6 @@
   "resume": "Un fantôme muet aide des médiums à résoudre son meurtre en leur envoyant des visions : des cartes illustrées très oniriques à interpréter.",
   "tour": "Le fantôme distribue à chaque médium une ou plusieurs cartes Vision censées évoquer un suspect, puis un lieu, puis l'arme. Les médiums discutent, devinent, et avancent sur leur piste. Tout le monde doit finir avant le septième coup d'horloge.",
   "img_boite": "https://cf.geekdo-images.com/VZ19u0GAH5aIsxWKff5VHQ__original/img/0Z5yA2MinnnYRFVTf6Fst-HFuA4=/0x0/filters:format(jpeg)/pic9062367.jpg",
-  "img_jeu": "",
   "bgg_id": 181304,
   "poids": 1.89,
   "mecaniques": [
@@ -3791,7 +3819,6 @@
   "resume": "Des aventuriers partent à la recherche des Ruines perdues. Un jeu d'aventure avec un livre d'histoires et une campagne où ton personnage évolue de partie en partie.",
   "tour": "À chaque tour, tu choisis : passer en ville pour placer ton personnage dans un bâtiment (recruter des aventuriers, acheter des trésors, gagner de l'or) ou partir explorer la carte. En route, tu tombes sur des rencontres qu'un autre joueur te lit dans le Livre des contes, avec un choix à faire. On peut jouer des parties indépendantes ou suivre la campagne.",
   "img_boite": "https://cf.geekdo-images.com/qy2a6EBcOgJ5bqdY3KXdKA__original/img/YtP7V26hVuCtUVptCWg8eKpLKc0=/0x0/filters:format(png)/pic5959299.png",
-  "img_jeu": "",
   "bgg_id": 195421,
   "poids": 2.9,
   "mecaniques": [
@@ -3827,7 +3854,6 @@
   "resume": "Votre bibliothèque devient terrain de jeu : on explore n'importe quel roman, page après page, comme une contrée inconnue.",
   "tour": "On choisit un roman dans la bibliothèque. À ton tour, tu lis les premières lignes de pages et tu choisis en secret le chemin à prendre parmi les marque-pages illustrés ; les autres doivent deviner lequel tu as choisi et annoncer si l'une de leurs missions est accomplie. Tout se joue sur l'interprétation et l'imaginaire.",
   "img_boite": "https://cf.geekdo-images.com/ZPeslc38F_R4oz94jJlEzA__original/img/pR1PeHiHfojg9kLLZ5UkpzPCIlM=/0x0/filters:format(jpeg)/pic6653334.jpg",
-  "img_jeu": "",
   "bgg_id": 347505,
   "poids": 2.08,
   "mecaniques": [
@@ -3859,7 +3885,6 @@
   "resume": "Un jeu d'apéro tout simple : trouver un mot lié au précédent… sans utiliser les lettres interdites posées sur la table.",
   "tour": "On révèle des cartes lettres qui s'accumulent : ce sont les lettres interdites. À ton tour, tu dois dire un mot lié au précédent sans aucune de ces lettres et sans répéter un mot déjà dit, en 12 secondes. Si tu échoues, tout le monde crie « Guacamolé ! » et tu ramasses les cartes. À la fin, celui qui en a le moins gagne.",
   "img_boite": "https://cf.geekdo-images.com/VAc5VUF95xEAkfdxWDqaGA__original/img/9fVvX8NbZE8JHD3I5QZWr87n4xc=/0x0/filters:format(png)/pic6254347.png",
-  "img_jeu": "",
   "bgg_id": 341315,
   "poids": 1.14,
   "mecaniques": [
@@ -3893,7 +3918,6 @@
   "resume": "Des patrouilleurs parcourent une région médiévale troublée pour la protéger et la reconstruire, au fil de chroniques qui racontent une histoire.",
   "tour": "Chaque partie suit une chronique, un scénario avec son histoire et ses objectifs. Des dés d'événements font surgir des problèmes dans la région, et les patrouilleurs se déplacent pour les régler en utilisant les compétences de leur personnage. Si la région sombre dans le chaos, tout le monde perd.",
   "img_boite": "https://cf.geekdo-images.com/oRvBhsKMNDWdGtfccvGANg__original/img/rGqtpDXQ2OQaw9Pp52mBswW7SJY=/0x0/filters:format(png)/pic6452865.png",
-  "img_jeu": "",
   "bgg_id": 293835,
   "poids": 2.24,
   "mecaniques": [
@@ -3928,7 +3952,6 @@
   "resume": "Des espions doivent se transmettre des documents classifiés… qu'ils censurent eux-mêmes. Un jeu de culture générale malin, en coopération ou en équipes.",
   "tour": "Chacun reçoit un document classifié : une carte qui décrit une personne, une œuvre ou un lieu en plusieurs lignes. Avec un feutre, tu rayes un maximum de lignes, puis tu lis à voix haute ce qui reste. Les autres doivent deviner de quoi il s'agit : moins tu as laissé de lignes, mieux c'est. Mode coopératif de 2 à 8, ou par équipes de 6 à 12.",
   "img_boite": "https://cf.geekdo-images.com/SD4tFa8uKJ-b1Nhoyz3P6w__original/img/rHBLffHAjq_IRsOqzaSDY-YcTWE=/0x0/filters:format(jpeg)/pic8645891.jpg",
-  "img_jeu": "",
   "bgg_id": 436804,
   "poids": 1.0,
   "mecaniques": [
@@ -3961,7 +3984,6 @@
   "resume": "Les grandes familles du royaume complotent pour la couronne : assassinats, embuscades et retournements, tout se joue face cachée.",
   "tour": "Chaque manche, chacun pose à son tour une carte face cachée dans la file commune, au bout ou par-dessus une autre. Puis on résout la file de gauche à droite : chaque propriétaire peut révéler sa carte et appliquer son effet (assassinat, complot, embuscade…) ou la laisser cachée pour qu'elle gagne de l'influence. Six manches, l'influence fait gagner.",
   "img_boite": "https://cf.geekdo-images.com/8MpTeqlzyIupMpSSxP3PAw__original/img/XoqLo4dQlXvFHZBAcKbZheA8NHA=/0x0/filters:format(jpeg)/pic4949335.jpg",
-  "img_jeu": "",
   "bgg_id": 287084,
   "poids": 1.69,
   "mecaniques": [
@@ -3997,7 +4019,6 @@
   "resume": "Dans la France médiévale, on développe son influence en recrutant des personnages qu'on pioche dans un sac. Le jeu qui a popularisé le bag building.",
   "tour": "Ton sac contient des pions personnages (fermiers, artisans, marchands, chevaliers, moines…). Chaque manche, tu en tires quelques-uns et tu les places sur les actions de ton plateau, qui demandent chacune la bonne combinaison : recruter de nouveaux personnages (qui rejoignent ton sac), avancer sur les pistes, voyager pour récolter des marchandises, construire des comptoirs. Tout le monde planifie en même temps, puis on active les actions à tour de rôle.",
   "img_boite": "https://cf.geekdo-images.com/VZEhfp0rT4Fw641B5Bg2Qw__original/img/YEBLMzxZ1bdoQOrPJtRCIZQTujI=/0x0/filters:format(jpeg)/pic2626838.jpg",
-  "img_jeu": "",
   "bgg_id": 164928,
   "poids": 3.01,
   "mecaniques": [
@@ -4037,7 +4058,6 @@
   "resume": "Une tribu préhistorique doit survivre, chasser et explorer pour peindre ensemble une grande fresque. Coopératif, avec des scénarios de difficulté croissante.",
   "tour": "Chaque joueur a son propre paquet de cartes. Au début du tour, chacun regarde ses deux cartes du dessus et en choisit une : explorer, chasser, cueillir, affronter un danger, en combinant les compétences de ses humains, et on peut aider un coéquipier. En fin de journée, il faut nourrir tout le monde. On gagne en complétant la fresque, on perd avec trop de morts.",
   "img_boite": "https://cf.geekdo-images.com/7muSt3-1M62yYac9qxvXVQ__original/img/9EBVfG2bJCMAC8Shi5_Kj6euvoE=/0x0/filters:format(png)/pic5618533.png",
-  "img_jeu": "",
   "bgg_id": 300531,
   "poids": 2.66,
   "mecaniques": [
@@ -4069,7 +4089,6 @@
   "resume": "Un petit jeu de cartes qui se joue dans la main, sans table : parfait en voyage. On développe son île tropicale en améliorant ses cartes.",
   "tour": "Tu tiens ton paquet de 17 cartes en main. À chaque tour, tu regardes les deux premières : pour chacune, tu peux la passer derrière, ou payer en ressources pour la faire pivoter ou la retourner, ce qui l'améliore (de ressource en bâtiment, par exemple). Après huit tours de paquet, on compte la réputation.",
   "img_boite": "https://cf.geekdo-images.com/-9byk0VQNgL5jtPicdtDmw__original/img/DvYSFMVTn8_vU1zOczDgo1FwvVs=/0x0/filters:format(jpeg)/pic4840414.jpg",
-  "img_jeu": "",
   "bgg_id": 239464,
   "poids": 1.75,
   "mecaniques": [
@@ -4101,7 +4120,6 @@
   "resume": "Paris après l'apocalypse, envahi par la végétation : chacun aménage un refuge et rassemble une communauté de survivants avant l'hiver.",
   "tour": "Chaque manche, on lance des dés et chacun en choisit un à tour de rôle : il fait venir dans son refuge un survivant du type correspondant (bagarreur, fermier, sage, bricoleur, guérisseur) et permet d'agir. On équipe son abri, on nourrit son groupe et on vise des missions secrètes, qui font souvent basculer le score à l'arrivée de l'hiver.",
   "img_boite": "https://cf.geekdo-images.com/hIg0m-WymvmtFhNW7te5aw__original/img/8V0xF-Z-rEG9sraV1CcHZhSOoe8=/0x0/filters:format(jpeg)/pic4870350.jpg",
-  "img_jeu": "",
   "bgg_id": 284429,
   "poids": 2.19,
   "mecaniques": [
@@ -4135,7 +4153,6 @@
   "resume": "Une balade à travers les parcs nationaux américains, superbement illustrés : on randonne, on prend des photos et on visite les parcs.",
   "tour": "Chaque saison, chacun a deux randonneurs sur un sentier fait de tuiles. À ton tour, tu avances un randonneur d'autant de cases que tu veux et tu fais l'action de la case : ressources (forêt, montagne, eau, soleil), photo, gourde, équipement. Au bout du sentier, tu dépenses tes ressources pour visiter des parcs, qui rapportent des points. Quatre saisons, et le sentier s'allonge.",
   "img_boite": "https://cf.geekdo-images.com/MNDChof7MGQD5F4AJKOQ9A__original/img/9s7-q8d49w0RQA3tMInI41EZiMU=/0x0/filters:format(png)/pic9878045.png",
-  "img_jeu": "",
   "bgg_id": 266524,
   "poids": 2.13,
   "mecaniques": [
@@ -4172,7 +4189,6 @@
   "resume": "Un jeu d'enquête coopératif où chacun voit une partie des indices : il faut décrire ce qu'on a sous les yeux pour reconstituer l'affaire. Trois enquêtes par boîte.",
   "tour": "Chaque enquête se joue en quatre actes. Les cartes (photos, rapports, indices) sont réparties entre les joueurs, et personne ne regarde celles des autres : il faut les décrire. On peut poser une carte face visible pour tous, mais chaque carte révélée en plus coûte un point. À la fin de chaque acte, on répond ensemble aux questions.",
   "img_boite": "https://cf.geekdo-images.com/2rDKsXHGRLNdoXb0K48HcQ__original/img/OJwtgdcPT9ETiUXt4NnRd4AiAVI=/0x0/filters:format(jpeg)/pic7723935.jpg",
-  "img_jeu": "",
   "bgg_id": 400995,
   "poids": 1.82,
   "mecaniques": [
@@ -4205,7 +4221,6 @@
   "resume": "Chacun incarne un hétéronyme du poète portugais Fernando Pessoa, entre les cafés de Lisbonne et l'intérieur de sa tête. Un thème littéraire très original.",
   "tour": "La partie couvre, en 12 manches, les 22 dernières années de la vie de l'écrivain. À ton tour, tu déplaces ton hétéronyme, ou le pion Pessoa commun, dans un quartier de Lisbonne pour y faire une action (s'inspirer dans un café, visiter une librairie…). Particularité : tous les hétéronymes sont aussi la même personne, ce qui change les règles de placement. Le plus de points de victoire l'emporte.",
   "img_boite": "https://cf.geekdo-images.com/bmMqlcfP0c0Ch29EVX0ypQ__original/img/aNEC0rdBVPEyAIyGeqk3PMRNb2g=/0x0/filters:format(jpeg)/pic6276813.jpg",
-  "img_jeu": "",
   "bgg_id": 309728,
   "poids": 2.64,
   "mecaniques": [
@@ -4240,7 +4255,6 @@
   "resume": "Un jeu d'ambiance et d'impro signé Hervé Marly : des enquêtes délirantes où les suspects doivent se défendre en glissant des mots imposés dans leurs alibis.",
   "tour": "À chaque enquête, l'inspecteur lit l'histoire d'un crime loufoque. Chaque suspect, innocent ou coupable, improvise sa défense en plaçant les mots imposés par son livret, le greffier vérifie. L'inspecteur interroge, puis désigne le coupable. Les rôles tournent d'une enquête à l'autre.",
   "img_boite": "https://cf.geekdo-images.com/b83e8YY4kwg6YZ6nMYQqRA__original/img/y-q2recdQ3TN-aaF7IxQwpf6_hg=/0x0/filters:format(jpeg)/pic575745.jpg",
-  "img_jeu": "",
   "bgg_id": 29805,
   "poids": 1.74,
   "mecaniques": [
@@ -4276,7 +4290,6 @@
   "resume": "Un jeu de plis et de paris bien pimenté, où une carte Mission change les règles à chaque manche.",
   "tour": "Chaque manche, on révèle une carte Mission qui modifie les règles. Chacun parie sur le nombre de plis qu'il pense remporter, puis on joue les plis. Chaque pronostic raté te donne un Pili, le malus à éviter ; trop de Pilis et tu es éliminé.",
   "img_boite": "https://cf.geekdo-images.com/6-zP899RfG38NtabuFPLxA__original/img/PCKxK1gMAXu2JFS6gc7HsDAZKZg=/0x0/filters:format(jpeg)/pic9414140.jpg",
-  "img_jeu": "",
   "bgg_id": 453584,
   "poids": 1.17,
   "mecaniques": [
@@ -4308,7 +4321,6 @@
   "resume": "Un stop ou encore de commerce dans les Caraïbes : on recrute matelots, colons et capitaines pour devenir le marchand le plus influent.",
   "tour": "À ton tour, tu révèles des cartes une par une : navires (à couler ou à laisser passer pour leur or), personnages à engager, expéditions. Tu peux t'arrêter quand tu veux et prendre une carte, mais si deux navires de même couleur sortent, ton tour s'arrête sans rien. Ensuite, chaque autre joueur peut acheter une carte parmi celles que tu as révélées, en te payant une pièce. Premier à 12 points d'influence.",
   "img_boite": "https://cf.geekdo-images.com/mWWeUWZN4XyoFrQjcJTN6A__original/img/lRNG2qHahxv__UXBvMkWdeVNFck=/0x0/filters:format(jpeg)/pic4473024.jpg",
-  "img_jeu": "",
   "bgg_id": 156009,
   "poids": 1.64,
   "mecaniques": [
@@ -4341,7 +4353,6 @@
   "resume": "Le jeu Port Royal réuni avec ses extensions dans une même boîte : plus de cartes, de contrats et de variantes.",
   "tour": "À ton tour, tu révèles des cartes une par une : navires (à couler ou à laisser passer pour leur or), personnages à engager, expéditions. Tu peux t'arrêter quand tu veux et prendre une carte, mais si deux navires de même couleur sortent, ton tour s'arrête sans rien. Ensuite, chaque autre joueur peut acheter une carte parmi celles que tu as révélées, en te payant une pièce. Premier à 12 points d'influence.",
   "img_boite": "https://cf.geekdo-images.com/NtEHONZm6P8aZRG6hDBhXA__original/img/ED22ULgAoBd_jQqjiMFis0fVKiI=/0x0/filters:format(jpeg)/pic6854889.jpg",
-  "img_jeu": "",
   "bgg_id": 331265,
   "poids": 1.76,
   "mecaniques": [
@@ -4374,7 +4385,6 @@
   "resume": "Un jeu de cartes en équipes inspiré du tarot divinatoire : il faut se débarrasser de ses cartes avec l'aide de son partenaire, sans pouvoir se parler.",
   "tour": "À chaque tour, l'un pose une carte et les autres suivent. Celui qui a joué la plus forte la défausse, les autres reprennent la leur. Chaque carte (de 1 à 35) a un pouvoir qui se déclenche sous condition et peut changer les règles du pli. La première équipe dont un joueur n'a plus qu'une carte en main gagne.",
   "img_boite": "https://cf.geekdo-images.com/WngBXWndu_CCMCH9dU64Qg__original/img/PS8SvojuiHeJe6mtDl2q3xhbIJM=/0x0/filters:format(jpeg)/pic8642520.jpg",
-  "img_jeu": "",
   "bgg_id": 428787,
   "poids": 1.83,
   "mecaniques": [
@@ -4411,7 +4421,6 @@
   "resume": "Chacun dirige une banque centrale et rachète des entreprises en faillite à coups d'enchères, sans aucune limite de montant. Mais celui qui a le plus dépensé perd d'office.",
   "tour": "À chaque tour, le commissaire-priseur met une entreprise aux enchères en annonçant une offre de départ, et les autres écrivent la leur en secret : n'importe quel montant, même astronomique. La meilleure offre l'emporte. Les entreprises rapportent des points selon les secteurs et les pays qu'on collectionne. Mais à la fin, le joueur qui a dépensé le plus est éliminé avant le décompte.",
   "img_boite": "https://cf.geekdo-images.com/681_bnsF5mL32S73Wrs4VA__original/img/FgSiiaSilxmD8c2gFDGw-DI9RHE=/0x0/filters:format(jpeg)/pic7678079.jpg",
-  "img_jeu": "",
   "bgg_id": 266830,
   "poids": 1.55,
   "mecaniques": [
@@ -4445,7 +4454,6 @@
   "resume": "Des mages rivaux combinent artefacts, lieux de pouvoir et monuments pour produire des essences magiques. Un jeu de moteur compact et nerveux avec seulement 8 cartes par joueur.",
   "tour": "À ton tour, tu fais une action : poser un artefact en payant en essences (or, vie, élan, calme, mort), utiliser le pouvoir d'une de tes cartes, acquérir un lieu de pouvoir ou un monument, ou passer. Les essences se produisent et se convertissent d'une carte à l'autre, et tout l'art est d'enchaîner les bonnes combinaisons. Le premier à 10 points déclenche la fin.",
   "img_boite": "https://cf.geekdo-images.com/gcALy45JfcjyKUn6T3mBIQ__original/img/YLSAurBSWEGi3PHsuQWi8St_0Yg=/0x0/filters:format(jpeg)/pic4422847.jpg",
-  "img_jeu": "",
   "bgg_id": 262712,
   "poids": 2.66,
   "mecaniques": [
@@ -4479,7 +4487,6 @@
   "resume": "Un jeu coopératif pour adultes où l'on se découvre : on exprime ce qu'on ressentirait dans des situations délicates, puis on tente de deviner ce qu'ont ressenti les autres.",
   "tour": "On lit une situation (« Un millionnaire vous propose 50 000 € », « votre collègue laisse tomber un sachet de drogue »…). Chacun choisit en secret la carte Vote qui correspond le mieux à l'émotion qu'il ressentirait, puis on essaie de deviner les émotions des autres. Les bonnes réponses font avancer l'équipe sur la piste d'empathie. Huit situations par partie.",
   "img_boite": "https://cf.geekdo-images.com/TBeAq-F3-A-JRef7Wg5zeg__original/img/J-FFF46YhtFY7V9pMauLjuKFvVM=/0x0/filters:format(jpeg)/pic4870251.jpg",
-  "img_jeu": "",
   "bgg_id": 269072,
   "poids": 1.0,
   "mecaniques": [
@@ -4511,7 +4518,6 @@
   "resume": "Trente énigmes de mots à résoudre seul ou en équipe pour traquer le Comte Courant, avec des rébus et beaucoup de jeux de mots.",
   "tour": "Chaque énigme est un dialogue dont il manque la dernière phrase. Pour la trouver, on part d'une grille de 25 mots et on cache, par associations d'idées en ricochet, des paires de mots alignés. À la fin, il reste quelques mots qui, lus à voix haute dans le bon ordre, forment un rébus : c'est la phrase manquante.",
   "img_boite": "https://cf.geekdo-images.com/1pTVunrFgUq9mTNLJjF6mw__original/img/ztnoUhyrXrfbqWOnODlOKNwqKnk=/0x0/filters:format(jpeg)/pic5657959.jpg",
-  "img_jeu": "",
   "bgg_id": 319604,
   "poids": 1.36,
   "mecaniques": [
@@ -4545,7 +4551,6 @@
   "resume": "Duel d'élémentaires sur une ligne de front : chacun compose son armée en choisissant quatre guildes aux pouvoirs différents.",
   "tour": "On choisit d'abord à tour de rôle 4 guildes d'élémentaires (feu, glace, ombre, foudre…) pour former son paquet. À ton tour, une seule action : poser jusqu'à 3 cartes de même couleur ou de même valeur sur les zones de front, activer jusqu'à 3 cartes de même couleur ou même valeur déjà en jeu (chaque guilde a son pouvoir), ou repiocher et marquer des points pour les zones que tu tiens seul. Premier à 12 points.",
   "img_boite": "https://cf.geekdo-images.com/1Uyjqr427F5uRjUaxQu9tQ__original/img/Us3JK8_8IhawWwVV2kAh_IMymSU=/0x0/filters:format(jpeg)/pic6111356.jpg",
-  "img_jeu": "",
   "bgg_id": 291859,
   "poids": 2.12,
   "mecaniques": [
@@ -4580,7 +4585,6 @@
   "resume": "Un jeu coopératif à deux inspiré de Shakespeare : Roméo et Juliette tentent de se retrouver dans Vérone malgré la haine de leurs familles.",
   "tour": "Chaque joueur incarne un des amants. Ensemble, ils préparent leurs rendez-vous avec prudence en se comprenant à demi-mot, sans pouvoir tout se dire, pendant que les familles et le destin compliquent tout. La partie suit les actes de la pièce, avec une tension qui monte jusqu'au dénouement.",
   "img_boite": "https://cf.geekdo-images.com/xtyJIUyRammqfDqU2wPsTw__original/img/qykKhh4EZOT-yua8htbEGIpOjP0=/0x0/filters:format(jpeg)/pic5188323.jpg",
-  "img_jeu": "",
   "bgg_id": 287638,
   "poids": 2.67,
   "mecaniques": [
@@ -4613,7 +4617,6 @@
   "resume": "Une guerre de factions animales pour le contrôle de la forêt, où chaque camp joue avec ses propres règles. Mignon en apparence, très stratégique en vrai.",
   "tour": "Chaque faction a un fonctionnement à part : la Marquise de Chat développe une industrie et tient la forêt, la Dynastie de la Canopée suit un décret qui s'allonge chaque tour et s'effondre si elle ne peut l'appliquer, l'Alliance de la Forêt sème la révolte en gagnant la sympathie des clairières, et le Vagabond voyage seul, aidant ou attaquant qui il veut. Tout le monde utilise les mêmes cartes, liées aux couleurs des clairières. Premier à 30 points.",
   "img_boite": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__original/img/E0s2LvtFA1L5YKk-_44D4u2VD2s=/0x0/filters:format(jpeg)/pic4254509.jpg",
-  "img_jeu": "",
   "bgg_id": 237182,
   "poids": 3.84,
   "mecaniques": [
@@ -4650,7 +4653,6 @@
   "resume": "Un duel de cartes de Reiner Knizia : deux clans écossais se disputent neuf bornes avec des combinaisons dignes du poker.",
   "tour": "Neuf bornes séparent les deux joueurs. À ton tour, tu poses une carte de ton côté d'une borne (3 cartes maximum par côté), puis tu repioches. Une borne revient à celui qui y a la meilleure combinaison de 3 cartes (suite de même couleur, brelan, couleur, suite…). Cinq bornes, ou trois bornes voisines, et c'est gagné.",
   "img_boite": "https://cf.geekdo-images.com/rP0B_sLGG2-fFP4y6yAsxw__original/img/tbqDQXueKnbbh_ebWi9JuQd2gLw=/0x0/filters:format(jpeg)/pic3052577.jpg",
-  "img_jeu": "",
   "bgg_id": 372,
   "poids": 1.67,
   "mecaniques": [
@@ -4661,7 +4663,25 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/rP0B_sLGG2-fFP4y6yAsxw__small/img/oScy2wt-P1XxiTiqJOVU5KM-6_s=/fit-in/200x150/filters:strip_icc()/pic3052577.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/schotten-totten-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/schotten-totten-4.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/schotten-totten-6.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/schotten-totten-2.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "scythe",
@@ -4687,7 +4707,6 @@
   "resume": "Une Europe alternative des années 1920, peuplée de méchas géants : chaque faction développe son économie, explore et défend son territoire.",
   "tour": "Ton plateau a quatre actions en haut (bouger, produire, commercer, renforcer) et quatre en bas (améliorer, déployer un mécha, construire, recruter). À ton tour, tu choisis une colonne différente de la précédente et tu fais son action du haut puis, si tu peux payer, celle du bas. Méchas et héros explorent la carte, des rencontres proposent des choix, et les combats se règlent avec un cadran de puissance choisi en secret. Dès qu'un joueur pose sa 6e étoile, la partie s'arrête et on compte l'argent.",
   "img_boite": "https://cf.geekdo-images.com/aLZr3a_ZUogaPXj6219tPw__original/img/zITRQDJ3BXP9KR9BvnMvYW0nUBg=/0x0/filters:format(png)/pic9878040.png",
-  "img_jeu": "",
   "bgg_id": 169786,
   "poids": 3.45,
   "mecaniques": [
@@ -4722,7 +4741,6 @@
   "resume": "Un petit jeu de cartes en origami au bord de la mer : collections, paires et prise de risque pour savoir quand arrêter la manche.",
   "tour": "À ton tour, tu pioches 2 cartes et tu en gardes une, ou tu prends le dessus d'une des défausses. Tu peux ensuite poser des paires (deux crabes, deux bateaux…) dont l'effet se déclenche. Dès que tu as 7 points ou plus, tu peux arrêter la manche : « Stop » et tout le monde compte, ou « Dernière chance » : les autres jouent encore un tour, et tu gagnes un bonus si tu restes devant, mais tu perds gros sinon.",
   "img_boite": "https://cf.geekdo-images.com/CIh_rXKoRw9z8K0PJxT8nQ__original/img/AX2wyHhWFgVh5OArXAjVHY-nFZg=/0x0/filters:format(jpeg)/pic6973911.jpg",
-  "img_jeu": "",
   "bgg_id": 367220,
   "poids": 1.5,
   "mecaniques": [
@@ -4762,7 +4780,6 @@
   "resume": "Des sorciers s'affrontent pendant trois ans au fil des saisons, en invoquant familiers et objets magiques pour accumuler des cristaux.",
   "tour": "On drafte d'abord 9 cartes, qu'on répartit en trois paquets, un par année. Chaque tour, on lance les dés de la saison et chacun en choisit un : il donne des énergies, des cristaux, une carte ou augmente sa limite d'invocation, et fait avancer le temps. On invoque ensuite des cartes magiques dont les effets se combinent. Au bout de trois ans, le plus de cristaux l'emporte.",
   "img_boite": "https://cf.geekdo-images.com/kct0UF6Mqc6CKSAG9ghDNQ__original/img/VTeHFMYfd2L25zHqlw1zcybS3gs=/0x0/filters:format(jpeg)/pic5302567.jpg",
-  "img_jeu": "",
   "bgg_id": 108745,
   "poids": 2.78,
   "mecaniques": [
@@ -4798,7 +4815,6 @@
   "resume": "Dans l'Allemagne des années 1930, libéraux et fascistes cachés s'affrontent au parlement. Les fascistes savent qui est qui, pas les libéraux.",
   "tour": "À chaque tour, le président propose un chancelier et tout le monde vote. Si le gouvernement passe, le président pioche 3 lois, en défausse une en secret et passe les 2 autres au chancelier, qui en promulgue une. Certaines lois fascistes donnent des pouvoirs au président (enquêter, exécuter…). Les libéraux gagnent avec 5 lois libérales ou en éliminant Hitler ; les fascistes avec 6 lois fascistes ou si Hitler devient chancelier en fin de partie.",
   "img_boite": "https://cf.geekdo-images.com/NSHhYZa7alkBYHqKzVwSIQ__original/img/1Azw2ZJ2Pz3hLDH0Lnjr-2Dpur4=/0x0/filters:format(jpeg)/pic9911416.jpg",
-  "img_jeu": "",
   "bgg_id": 188834,
   "poids": 1.74,
   "mecaniques": [
@@ -4836,7 +4852,6 @@
   "resume": "Le vicomte Shadow est mort et le coupable est parmi vous… et ce rôle change de main en cours de partie. Entre Love Letter et Loups-Garous pour une nuit.",
   "tour": "À ton tour, tu joues une carte devant toi : Détective, Complice, Alibi, Shérif… Certaines cartes permettent de mentir, de faire défausser ou d'échanger des cartes, y compris celle du Coupable, qui passe ainsi de main en main. On n'appartient vraiment à un camp qu'une fois sa carte rôle posée. Le Coupable ne peut se jouer qu'en dernière carte, et sa révélation termine la manche. Premier à 5 points.",
   "img_boite": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__original/img/1SZ3sy-TVdyIUVRbecpITUeBvYc=/0x0/filters:format(png)/pic8308469.png",
-  "img_jeu": "",
   "bgg_id": 400268,
   "poids": 1.8,
   "mecaniques": [
@@ -4871,7 +4886,6 @@
   "resume": "Deux équipes d'agents s'affrontent en temps réel dans Amsterdam, guidées uniquement par des images.",
   "tour": "Les deux équipes avancent sur la même grille de tuiles illustrées. Dans chaque équipe, le QG sait où sont les indices et guide ses agents uniquement en posant des cartes images, sans parler. Il faut récupérer trois indices et rejoindre le point d'extraction avant l'autre équipe, en évitant la police.",
   "img_boite": "https://cf.geekdo-images.com/77aGlHyFIgf_ere6-86jFA__original/img/EWZwxPkp90dwyjMOXIzLeBqkzbs=/0x0/filters:format(jpeg)/pic7297561.jpg",
-  "img_jeu": "",
   "bgg_id": 246297,
   "poids": 1.31,
   "mecaniques": [
@@ -4906,7 +4920,6 @@
   "resume": "Un petit jeu coopératif de déduction avec des personnages de contes : il faut retrouver le personnage secret à partir de ressemblances.",
   "tour": "Douze personnages sont posés sur la table et un joueur connaît le personnage secret. À chaque tour, il pose une carte de sa main à la verticale (le secret lui ressemble) ou à l'horizontale (il ne lui ressemble pas). Les autres éliminent alors 1, puis 2, puis 3, puis 4 personnages. Il faut que le secret soit le dernier restant.",
   "img_boite": "https://cf.geekdo-images.com/gbAmLYmzIK9Mj5T7e5fFzQ__original/img/2hjI5cFYVgCGQvFMnUEExy_wdfY=/0x0/filters:format(jpeg)/pic8412074.jpg",
-  "img_jeu": "",
   "bgg_id": 268620,
   "poids": 1.05,
   "mecaniques": [
@@ -4940,7 +4953,6 @@
   "resume": "Un jeu de plis de pirates où tout se joue sur les paris : annoncer exactement combien de plis on va remporter. Les cartes spéciales (pirates, sirènes, Skull King) font basculer les manches.",
   "tour": "Chaque manche, on reçoit une carte de plus que la précédente. Tout le monde annonce en même temps le nombre de plis qu'il pense faire, puis on joue les plis. Pari réussi : points. Raté : malus.",
   "img_boite": "https://cf.geekdo-images.com/_3JDnA4Li7jcNrSWGD_IoA__original/img/Agf4O3rTNgCU91pVGllotls1hIs=/0x0/filters:format(jpeg)/pic6960387.jpg",
-  "img_jeu": "",
   "bgg_id": 150145,
   "poids": 1.73,
   "mecaniques": [
@@ -4972,7 +4984,6 @@
   "resume": "Pilote et copilote doivent faire atterrir un avion de ligne ensemble… sans pouvoir se parler une fois les dés lancés.",
   "tour": "Chacun lance ses dés en secret, puis on les pose à tour de rôle sur le tableau de bord : axe de l'avion, puissance des moteurs, radio, train d'atterrissage, volets, freins, café… Chaque réglage doit tomber juste pour garder l'avion à l'horizontale, dégager la piste et arriver assez lentement pour se poser. Plusieurs aéroports, de plus en plus difficiles.",
   "img_boite": "https://cf.geekdo-images.com/uXMeQzNenHb3zK7Hoa6b2w__original/img/mWOQnkpyYBorh_Y1-0Y2o-ew17k=/0x0/filters:format(jpeg)/pic7398904.jpg",
-  "img_jeu": "",
   "bgg_id": 373106,
   "poids": 2.04,
   "mecaniques": [
@@ -4983,7 +4994,13 @@
    "trains"
   ],
   "img_mini": "https://cf.geekdo-images.com/uXMeQzNenHb3zK7Hoa6b2w__small/img/WyPClajMWU9lV5BdCXiZnqdZgmU=/fit-in/200x150/filters:strip_icc()/pic7398904.jpg",
-  "editeur": "Scorpion Masqué"
+  "editeur": "Scorpion Masqué",
+  "photos": [
+   {
+    "src": "img/jeux/sky-team-1.jpg",
+    "credit": "Le Scorpion Masqué"
+   }
+  ]
  },
  {
   "id": "skyjo",
@@ -5005,7 +5022,6 @@
   "resume": "Le petit jeu de cartes qui sort à chaque soirée : on cherche à finir avec le total le plus bas possible sur ses douze cartes.",
   "tour": "Tu pioches (dans la pioche ou la défausse) et tu remplaces une de tes cartes, ou tu défausses et retournes une carte cachée. Trois cartes identiques dans une colonne disparaissent. Quand quelqu'un a tout retourné, dernier tour pour les autres.",
   "img_boite": "https://cf.geekdo-images.com/6XCOOWumNB7fvS_lOhciEg__original/img/vm4RqTwHAYuvYJM_x_z57NjDvTk=/0x0/filters:format(png)/pic8724205.png",
-  "img_jeu": "",
   "bgg_id": 204135,
   "poids": 1.06,
   "mecaniques": [],
@@ -5038,7 +5054,6 @@
   "resume": "Le célèbre Small World dans l'univers de Warcraft : des peuples aux pouvoirs loufoques se disputent un monde trop petit pour tout le monde.",
   "tour": "Chaque peuple est associé au hasard à un pouvoir spécial. À ton tour, tu conquiers des régions en y engageant tes pions (deux, plus un par défenseur ou obstacle), puis tu marques une pièce par région tenue. Quand ton peuple s'essouffle, tu le passes en déclin et tu en prends un nouveau ; les peuples en déclin rapportent encore un peu.",
   "img_boite": "https://cf.geekdo-images.com/KVLeGFlhzRVDHILRABi-Vg__original/img/bxdc4acrih9phJ951CswF5-aCHg=/0x0/filters:format(png)/pic5643225.png",
-  "img_jeu": "",
   "bgg_id": 309630,
   "poids": 2.67,
   "mecaniques": [
@@ -5072,7 +5087,6 @@
   "resume": "Chacun développe une station spatiale qui envoie des colons vers de nouvelles planètes grâce à des téléporteurs.",
   "tour": "Le jeu mêle sélection d'actions et construction : on agrandit sa station avec de nouveaux modules, on y fait circuler ses astronautes jusqu'aux téléporteurs, puis on les envoie sur des planètes où l'on se dispute les majorités de colonisation.",
   "img_boite": "https://cf.geekdo-images.com/oXSexkDmjfkaomjkUzUI3Q__original/img/zqDQ61dmWI-qTLjVzvC18gyKrmM=/0x0/filters:format(jpeg)/pic4924648.jpg",
-  "img_jeu": "",
   "bgg_id": 266179,
   "poids": 2.78,
   "mecaniques": [
@@ -5107,7 +5121,6 @@
   "resume": "Un petit jeu de bluff aux épices et aux chats gourmands : on annonce des cartes… et on ment quand il le faut.",
   "tour": "À ton tour, tu poses une carte face cachée en annonçant une épice et un chiffre, qui doivent suivre la carte précédente (même épice, chiffre plus élevé). Tu peux mentir. Le joueur suivant peut te défier sur l'épice ou sur le chiffre : celui qui a raison remporte la pile, celui qui a tort pioche des cartes.",
   "img_boite": "https://cf.geekdo-images.com/nkGleLxacbTVWtWd9t7oaA__original/img/HVtszF0yy5vVsXzzxD1D8FabTtk=/0x0/filters:format(png)/pic8467488.png",
-  "img_jeu": "",
   "bgg_id": 299169,
   "poids": 1.29,
   "mecaniques": [
@@ -5117,7 +5130,25 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/nkGleLxacbTVWtWd9t7oaA__small/img/Wif6ZTWTaAYziL7nAMqXMidc-ZU=/fit-in/200x150/filters:strip_icc()/pic8467488.png",
-  "editeur": "HeidelBÄR Games, IELLO"
+  "editeur": "HeidelBÄR Games, IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/spicy-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/spicy-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/spicy-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/spicy-6.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "splendor-marvel",
@@ -5140,7 +5171,6 @@
   "resume": "Splendor dans l'univers Marvel : on recrute des super-héros pour réunir les Pierres d'Infinité avant Thanos.",
   "tour": "À ton tour, une seule action : prendre des jetons (3 couleurs différentes ou 2 identiques), réserver une carte ou acheter une carte. Chaque carte achetée donne une réduction permanente sur les suivantes et parfois des points. Pour gagner, il faut 16 points, au moins une carte de chaque Pierre d'Infinité et la tuile Avengers.",
   "img_boite": "https://cf.geekdo-images.com/2thZjcw0ZvrsP09PDz002Q__original/img/2UIhoNUKWD5BxIZ6JPd4vmlPOzY=/0x0/filters:format(jpeg)/pic5585867.jpg",
-  "img_jeu": "",
   "bgg_id": 293296,
   "poids": 1.8,
   "mecaniques": [
@@ -5175,7 +5205,6 @@
   "resume": "De jeunes détectives enquêtent ensemble sur des mystères de quartier, en collectionnant des indices avant que le suspect ne file. Jouable en campagne.",
   "tour": "Les joueurs coopèrent pour réunir des indices de même type (suspect, mobile, lieu, objet, crime) en échangeant et en déplaçant des cartes entre leur main et le centre. Chaque type complété fait avancer la résolution du mystère, à condition de finir avant que le suspect ne s'échappe. Un mode campagne enchaîne les affaires avec des événements qui évoluent.",
   "img_boite": "https://cf.geekdo-images.com/Pg55qNiBzDyFWbeDbZykqQ__original/img/wzqQ5VMthG09J4U_b4-U7Xcifb8=/0x0/filters:format(jpeg)/pic7266449.jpg",
-  "img_jeu": "",
   "bgg_id": 227545,
   "poids": 2.17,
   "mecaniques": [
@@ -5209,7 +5238,6 @@
   "resume": "Un deckbuilding de combat spatial en duel, rapide et nerveux : on achète des vaisseaux et des bases pour réduire l'influence adverse à zéro.",
   "tour": "Chacun part avec 10 cartes et 50 points d'influence. À ton tour, tu joues toute ta main : le commerce sert à acheter des vaisseaux et des bases dans la rangée commune, le combat à frapper l'adversaire ou ses bases. Les cartes d'une même faction se renforcent entre elles. Celui qui tombe à 0 a perdu.",
   "img_boite": "https://cf.geekdo-images.com/4tReMJMQaHIpy3W_9fuxtQ__original/img/shrEOBcrRX8Gxinxk6MRwX_AfGk=/0x0/filters:format(jpeg)/pic2830687.jpg",
-  "img_jeu": "",
   "bgg_id": 147020,
   "poids": 1.91,
   "mecaniques": [
@@ -5244,7 +5272,6 @@
   "resume": "Un jeu de rôles cachés dans l'univers de Stranger Things : quelques joueurs sont secrètement possédés par le Flagelleur mental.",
   "tour": "Les habitants de Hawkins doivent démasquer les possédés en débattant et en observant ce que chacun joue, pendant que le mal se propage et que les possédés sabotent en douce. Votes et accusations rythment la partie, jusqu'à ce qu'un camp atteigne son objectif.",
   "img_boite": "https://cf.geekdo-images.com/er5KHiFh1znG5aLgA_xgcQ__original/img/ndTvJtyUlYAfUlWEqwuBUTI_omc=/0x0/filters:format(png)/pic7152506.png",
-  "img_jeu": "",
   "bgg_id": 361457,
   "poids": 1.12,
   "mecaniques": [
@@ -5281,7 +5308,6 @@
   "resume": "Un jeu d'ambiance coopératif : l'Extralucide connaît le mot secret et répond à des dilemmes absurdes pour mettre les autres sur la piste.",
   "tour": "Un joueur, l'Extralucide, connaît le mot mystère. Il ne peut pas le dire, mais répond à des dilemmes drôles ou surprenants (« sucré ou salé ? ») pour orienter les autres. Le groupe interprète ses choix et tente de trouver le mot ensemble.",
   "img_boite": "https://cf.geekdo-images.com/y9-OXCtczwBOLT46WdRBbg__original/img/8ex33Ajx52iqORVp5STeCTGdgTk=/0x0/filters:format(jpeg)/pic9165603.jpg",
-  "img_jeu": "",
   "bgg_id": 370444,
   "poids": 1.14,
   "mecaniques": [
@@ -5315,7 +5341,6 @@
   "resume": "Un jeu de mime pour ceux qui sont nuls au mime : il ne faut pas faire deviner quoi, mais à quel point.",
   "tour": "Trois cartes consignes de couleurs différentes sont posées sur la table (« Fais le T-Rex », « gratte-toi là où tu n'atteins pas »…). Chacun reçoit une carte avec une couleur et un niveau de 1 à 10, et doit mimer la consigne de sa couleur à ce niveau d'intensité. Les autres devinent le niveau : plus on est proche, plus on marque.",
   "img_boite": "https://cf.geekdo-images.com/GKpdqpc8jjd0RoyXTOqAEQ__original/img/HFliAp6c4T20YdUTnrQy6mElTCw=/0x0/filters:format(jpeg)/pic7285624.jpg",
-  "img_jeu": "",
   "bgg_id": 289018,
   "poids": 1.0,
   "mecaniques": [
@@ -5347,7 +5372,6 @@
   "resume": "Un petit jeu de draft tout mignon autour d'un tapis roulant de sushis : choisir le bon plat au bon moment.",
   "tour": "Tout le monde choisit en même temps une carte de sa main, la pose devant lui, puis passe le reste à son voisin, jusqu'à épuisement des mains. Chaque plat marque à sa façon : makis à la majorité, sashimis par trois, tempuras par deux, wasabi qui triple le nigiri suivant… Trois manches, et les puddings comptent à la toute fin.",
   "img_boite": "https://cf.geekdo-images.com/aMyPKaJOISixkQoJmBHFbQ__original/img/evv0z_s_HQIVlBgOMWoaaeih7MQ=/0x0/filters:format(jpeg)/pic2634741.jpg",
-  "img_jeu": "",
   "bgg_id": 133473,
   "poids": 1.16,
   "mecaniques": [
@@ -5380,7 +5404,6 @@
   "resume": "Un petit jeu de cartes malin : on compose sa mare idéale, dont les points dépendent aussi des mares de ses voisins.",
   "tour": "Ta Mare compte 8 cartes, face cachée au départ. À chaque tour, tu prends une carte dans la Rivière au centre et tu l'échanges contre une carte de ta Mare, qui part dans la Rivière ; il doit toujours y avoir une nouvelle carte révélée chez toi. Les cartes de gauche et de droite marquent selon les Mares voisines, celles du centre selon la tienne. Huit tours, avec un mode duel et un mode équipe.",
   "img_boite": "https://cf.geekdo-images.com/0fIxyOAtv7yuNoDnCwcw3A__original/img/NCkC8ERp_ritpMfOV8iQsIgA9QY=/0x0/filters:format(jpeg)/pic8598031.jpg",
-  "img_jeu": "",
   "bgg_id": 432451,
   "poids": 1.11,
   "mecaniques": [
@@ -5434,7 +5457,6 @@
   "resume": "Les agents de l'Agence T.I.M.E. envoient leur esprit dans des corps d'une autre époque pour réparer des failles temporelles. Chaque boîte est une nouvelle aventure.",
   "tour": "Chaque scénario est un paquet de cartes. On explore des lieux affichés en panorama, chaque déplacement et chaque fouille coûtant des unités de temps, et on résout les épreuves avec des dés. Si le temps s'écoule avant la fin, on recommence le scénario depuis le début, avec tout ce qu'on a appris pour faire mieux.",
   "img_boite": "https://cf.geekdo-images.com/XmwCsjQ3C1Ul53ZN2o8Q-Q__original/img/sUuboe9L4_nrIokyjAE74uklCjE=/0x0/filters:format(png)/pic2617634.png",
-  "img_jeu": "",
   "bgg_id": 146508,
   "poids": 2.59,
   "mecaniques": [
@@ -5467,7 +5489,6 @@
   "resume": "Un jeu de combat en duel façon arcade : chacun forme un duo de combattants et prépare son enchaînement de coups.",
   "tour": "Chacun choisit deux combattants et assemble leurs paquets en un seul, dans un ordre précis. Pendant le combat, les cartes se révèlent et se résolvent automatiquement, dans l'ordre, des deux côtés. Entre les rounds, tu ajoutes une carte à ton paquet en choisissant où l'insérer dans la séquence : c'est une chorégraphie de coups, de défenses et d'effets à préparer en anticipant celle d'en face.",
   "img_boite": "https://cf.geekdo-images.com/vAkmq2hlwjLThP3MMrUE6Q__original/img/yjUh4ZOHHclkacy12hle0-1D_3I=/0x0/filters:format(jpeg)/pic8897949.jpg",
-  "img_jeu": "",
   "bgg_id": 434906,
   "poids": 2.12,
   "mecaniques": [
@@ -5504,7 +5525,6 @@
   "resume": "Des corporations rivalisent pour rendre Mars habitable : température, oxygène et océans à faire grimper, à coups de centaines de projets différents.",
   "tour": "Chaque génération, tu achètes des cartes Projet, puis à tour de rôle tu fais une ou deux actions : jouer un projet en payant en mégacrédits, poser une tuile (forêt, océan, ville), utiliser l'action d'une carte ou faire un projet standard. Tes productions (argent, acier, titane, plantes, énergie, chaleur) tombent à chaque génération. Faire progresser la température, l'oxygène ou les océans augmente ton score. Quand les trois sont au maximum, la partie s'arrête.",
   "img_boite": "https://cf.geekdo-images.com/mKTW70r0zUW0HF3YdUp7mA__original/img/enUTo_c0CVnBbgA-8pYBVCeY5Kc=/0x0/filters:format(jpeg)/pic3481967.jpg",
-  "img_jeu": "",
   "bgg_id": 167791,
   "poids": 3.27,
   "mecaniques": [
@@ -5539,7 +5559,6 @@
   "resume": "Un jeu de plis coopératif : toute l'équipe gagne ou perd ensemble, sur une campagne de 50 missions dans l'espace, avec une communication très limitée.",
   "tour": "Chaque mission attribue des tâches : tel joueur doit remporter le pli contenant telle carte. On joue les plis normalement, mais on n'a pas le droit de parler de ses cartes, sauf une fois par mission pour en montrer une.",
   "img_boite": "https://cf.geekdo-images.com/axbpGrZIGP7X6tf0oMsSFw__original/img/fqw5sfe4HLb2VtQL0Yf26PdTh0M=/0x0/filters:format(jpeg)/pic7582924.jpg",
-  "img_jeu": "",
   "bgg_id": 284083,
   "poids": 1.97,
   "mecaniques": [
@@ -5572,7 +5591,6 @@
   "resume": "Un poker coopératif : la bande doit réussir ses casses en devinant l'ordre de force de ses mains, sans jamais montrer ses cartes.",
   "tour": "Comme au Texas Hold'em, chacun a 2 cartes en main et 5 cartes communes se révèlent en plusieurs étapes. À chaque étape, chacun prend un jeton étoilé qui indique où il pense se classer (1 étoile pour la main la plus faible), sans rien dire de ses cartes. À la fin, on révèle : si l'ordre est juste, le casse réussit. Trois casses réussis et c'est gagné, trois ratés et c'est perdu.",
   "img_boite": "https://cf.geekdo-images.com/AwIPNXkQjD_C2DubN9g5Ug__original/img/xmsqz3InFlCSjB0ec5Zt37TDa94=/0x0/filters:format(jpeg)/pic8294781.jpg",
-  "img_jeu": "",
   "bgg_id": 411567,
   "poids": 1.56,
   "mecaniques": [
@@ -5605,7 +5623,6 @@
   "resume": "Un jeu coopératif presque télépathique : poser des cartes dans l'ordre sans jamais se parler.",
   "tour": "Chacun reçoit autant de cartes (de 1 à 100) que le numéro du niveau. Sans parler ni faire de signe, il faut poser toutes les cartes au centre dans l'ordre croissant : on attend, on sent le moment, et on pose. Une erreur coûte une vie, les shurikens permettent de défausser la plus petite carte de chacun. Il faut franchir tous les niveaux.",
   "img_boite": "https://cf.geekdo-images.com/WcG-6h23TpL5ubtflW7m3A__original/img/chZ3adNVLfEw15cep8OWooJHmOM=/0x0/filters:format(jpeg)/pic4136354.jpg",
-  "img_jeu": "",
   "bgg_id": 244992,
   "poids": 1.07,
   "mecaniques": [
@@ -5638,7 +5655,6 @@
   "resume": "Un grand classique de cartes en équipes, entre bridge et président : il faut se débarrasser de ses cartes en premier et annoncer ses ambitions.",
   "tour": "Deux équipes de deux. Chacun reçoit 14 cartes et en donne une à chacun des trois autres. On pose ensuite des combinaisons (simple, paire, suite, brelan, full…) plus fortes que la précédente, ou on passe ; les bombes peuvent interrompre à tout moment. Annoncer « Tichu » avant sa première carte, c'est parier qu'on finira premier : 100 points gagnés ou perdus. Le Dragon, le Phénix, le Chien et le Mah-jong pimentent tout. Première équipe à 1 000 points.",
   "img_boite": "https://cf.geekdo-images.com/xNjgIMdpcTeZdV_AEk6gSA__original/img/WIqNglmUcUcNRP9xTvNLHDenDUQ=/0x0/filters:format(jpeg)/pic6222031.jpg",
-  "img_jeu": "",
   "bgg_id": 215,
   "poids": 2.34,
   "mecaniques": [
@@ -5673,7 +5689,6 @@
   "resume": "Chacun gère son ranch de dinosaures dans une toute petite boîte bien remplie : enclos, nourriture et contrats.",
   "tour": "Chaque manche, tu places tes ouvriers sur le plateau pour récolter de la nourriture, acheter des enclos, des améliorations ou de nouveaux dinosaures, et remplir des contrats. Tu organises tes enclos pour que les dinosaures s'y reproduisent, à condition de pouvoir tous les nourrir en fin de manche.",
   "img_boite": "https://cf.geekdo-images.com/kEsGffnUUyykn5ZUJZ8EqA__original/img/22nJ_fZ_tgS-m-OhNmxsC1dlmVo=/0x0/filters:format(jpeg)/pic6957346.jpg",
-  "img_jeu": "",
   "bgg_id": 291508,
   "poids": 2.64,
   "mecaniques": [
@@ -5706,7 +5721,6 @@
   "resume": "Un jeu d'ambiance coopératif où il faut classer les réponses des autres sur une échelle de 1 à 10.",
   "tour": "Chacun reçoit en secret un numéro de 1 à 10. Le capitaine lit un thème, par exemple « ce que tu crierais en marchant sur un Lego, du moins grave au plus grave ». Chacun répond à voix haute en fonction de son numéro, puis le capitaine doit retrouver l'ordre. Chaque erreur coûte des cœurs à toute l'équipe.",
   "img_boite": "https://cf.geekdo-images.com/_CcKyCeyzZ93iUNhYZQStQ__original/img/cm-oOgQ_UMOkUNTZA06utcd0URk=/0x0/filters:format(jpeg)/pic7076974.jpg",
-  "img_jeu": "",
   "bgg_id": 300905,
   "poids": 1.08,
   "mecaniques": [
@@ -5738,7 +5752,6 @@
   "resume": "Un duel de jouets sur un petit plateau : dinosaures, robots et canards s'affrontent pour prendre le QG adverse. As d'Or 2026.",
   "tour": "À ton tour, soit tu pioches 2 jouets pour ton chevalet, soit tu poses un jouet sur le plateau, relié à ton QG, et tu appliques son effet. Plus un jouet est faible, plus son pouvoir est fort : le squelette (1) fait piocher, le soldat (2) permet d'en poser un autre aussitôt, le robot (5) défausse un jouet adverse, le T-Rex (7) n'a pas de pouvoir mais il est costaud. On gagne en atteignant le QG adverse ou avec le nombre de médailles demandé par le plateau.",
   "img_boite": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__original/img/g4qgGJr7qvkSCTArazRXhkDVYQA=/0x0/filters:format(jpeg)/pic8589750.jpg",
-  "img_jeu": "",
   "bgg_id": 434654,
   "poids": 1.5,
   "mecaniques": [
@@ -5771,7 +5784,6 @@
   "resume": "Un roll & write de montagne : on trace son itinéraire en reliant des nombres pour atteindre les sommets.",
   "tour": "Tout le monde joue en même temps. On lance deux dés et chacun choisit un résultat possible (l'un ou l'autre dé, la somme, la différence, le produit…) pour l'écrire sur un emplacement de sa montagne. Il faut former des chaînes de nombres qui se suivent et des groupes de nombres identiques, sans se retrouver bloqué. Les sommets et les zones complétées rapportent des points.",
   "img_boite": "https://cf.geekdo-images.com/ijeyBr4Z1TWHP7tQEbcPtQ__original/img/vAL3PZfxJj4SdO6Va4l-wQ_Yn_k=/0x0/filters:format(jpeg)/pic5649188.jpg",
-  "img_jeu": "",
   "bgg_id": 303672,
   "poids": 1.45,
   "mecaniques": [
@@ -5804,7 +5816,6 @@
   "resume": "Le roll & write des combos : chaque case cochée peut déclencher un bonus, qui en déclenche un autre…",
   "tour": "Le joueur actif lance six dés de couleur, en garde un et l'inscrit dans la zone de sa couleur, puis relance les autres, trois fois au maximum. Les dés plus faibles que celui gardé vont sur le plateau d'argent, où les autres joueurs pourront en prendre un. Chaque zone de couleur a ses règles et ses bonus, qui s'enchaînent en cascade.",
   "img_boite": "https://cf.geekdo-images.com/fNxsMDa4Ss5xe2_cxNSKyw__original/img/tDk3sIfUcWSdlVOueiFb8MZF_t4=/0x0/filters:format(jpeg)/pic4136365.jpg",
-  "img_jeu": "",
   "bgg_id": 244522,
   "poids": 1.85,
   "mecaniques": [
@@ -5838,7 +5849,6 @@
   "resume": "Un petit jeu de mémoire et de déduction : trouver trois cartes identiques en fouillant les mains des autres.",
   "tour": "Des cartes de 1 à 12 sont réparties entre les mains des joueurs et le centre, face cachée. À ton tour, tu révèles des cartes : demander à un joueur sa plus petite ou sa plus grande carte, ou retourner une carte du centre. Tant que les cartes révélées sont identiques, tu continues ; sinon elles retournent à leur place. Trois cartes identiques font un trio. Trois trios, ou le trio de 7, et c'est gagné.",
   "img_boite": "https://cf.geekdo-images.com/f3fEwkZMt1HwZSLD1RK0lw__original/img/dLug55hhmyP8yHPuyZNjU5rPm8w=/0x0/filters:format(png)/pic7387323.png",
-  "img_jeu": "",
   "bgg_id": 352515,
   "poids": 1.08,
   "mecaniques": [
@@ -5873,7 +5883,6 @@
   "resume": "Le quiz où c'est toi qui choisis la difficulté : sur ce thème, tu te mets combien ?",
   "tour": "À ton tour, on t'annonce un thème et tu dis combien tu te mets, de 1 à 10, selon ta confiance. On te pose la question de ce niveau : si tu as bon, tu avances d'autant de cases. Des cases spéciales proposent des défis, des débats ou des questions pour tout le monde. Le premier au bout du plateau gagne.",
   "img_boite": "https://cf.geekdo-images.com/Rb_Iz2wCd64wSlB5Ju5GPQ__original/img/TXFS8W7xQvZBNww-lGNroTOPVmg=/0x0/filters:format(jpeg)/pic8331743.jpg",
-  "img_jeu": "",
   "bgg_id": 262341,
   "poids": 1.13,
   "mecaniques": [
@@ -5910,7 +5919,6 @@
   "resume": "Un jeu de rôles cachés pour grands groupes, réparti dans deux pièces : les Bleus protègent le Président, les Rouges veulent le faire sauter.",
   "tour": "Les joueurs sont répartis dans deux pièces. Pendant chaque manche chronométrée, on discute, on montre sa couleur ou sa carte à qui on veut, et chaque pièce élit un chef. En fin de manche, les chefs échangent des otages entre les pièces. Après la dernière manche, si le Président et le Poseur de bombe sont dans la même pièce, les Rouges gagnent ; sinon, ce sont les Bleus.",
   "img_boite": "https://cf.geekdo-images.com/diInu7D-Ux0Qw2PAt3YpAw__original/img/iAB2PoSOVvcNanBdv284TkP0LMs=/0x0/filters:format(png)/pic7416691.png",
-  "img_jeu": "",
   "bgg_id": 134352,
   "poids": 1.48,
   "mecaniques": [
@@ -5921,7 +5929,25 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/diInu7D-Ux0Qw2PAt3YpAw__small/img/G2sXNvaX-ElYSfrkK01hjONNetU=/fit-in/200x150/filters:strip_icc()/pic7416691.png",
-  "editeur": "IELLO, Tuesday Knight Games"
+  "editeur": "IELLO, Tuesday Knight Games",
+  "photos": [
+   {
+    "src": "img/jeux/two-rooms-and-a-boom-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/two-rooms-and-a-boom-4.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/two-rooms-and-a-boom-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/two-rooms-and-a-boom-3.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "under-falling-skies",
@@ -5943,7 +5969,6 @@
   "resume": "Un jeu solo : des vaisseaux extraterrestres descendent sur la ville, et il faut tenir assez longtemps pour trouver l'arme qui les arrêtera. Campagne incluse.",
   "tour": "Chaque manche, tu lances tes dés et tu les places dans les salles de ta base souterraine pour produire énergie, recherche et robots, ou pour tirer sur les vaisseaux. Plus la valeur d'un dé est haute, plus l'action est forte… mais plus les vaisseaux de sa colonne descendent vite. Il faut boucler la recherche avant que la ville ne soit détruite.",
   "img_boite": "https://cf.geekdo-images.com/IQhz1zTNbi3wSbuLUjMLLQ__original/img/FUpDaxlVtcX3RNS1aPcUJrer0yA=/0x0/filters:format(jpeg)/pic6115082.jpg",
-  "img_jeu": "",
   "bgg_id": 306735,
   "poids": 2.4,
   "mecaniques": [
@@ -5954,7 +5979,25 @@
    "sf"
   ],
   "img_mini": "https://cf.geekdo-images.com/IQhz1zTNbi3wSbuLUjMLLQ__small/img/px3923s3-FJhGOhNY1a0g9VDuqE=/fit-in/200x150/filters:strip_icc()/pic6115082.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/under-falling-skies-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/under-falling-skies-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/under-falling-skies-4.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/under-falling-skies-5.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "unlock",
@@ -5991,7 +6034,6 @@
   "resume": "Des escape games en boîte : 60 minutes pour sortir, avec des cartes numérotées à combiner et une appli gratuite pour le chrono et les indices. Chaque boîte contient trois aventures.",
   "tour": "On fouille les cartes révélées : chaque numéro visible permet de piocher la carte correspondante. On additionne un objet rouge et un objet bleu pour les combiner, et on tape les codes trouvés dans l'appli. Les erreurs coûtent des minutes.",
   "img_boite": "https://cf.geekdo-images.com/GeFlXKbZORHBWca3Sl8tSQ__original/img/2cinzeClI1xwX9eyc4j7Kr_V88U=/0x0/filters:format(jpeg)/pic3588255.jpg",
-  "img_jeu": "",
   "bgg_id": 228867,
   "poids": 2.12,
   "mecaniques": [
@@ -6024,7 +6066,6 @@
   "resume": "La suite de Demeter : une expédition en sous-marin sur une lune couverte d'océans, à la recherche de dinosaures aquatiques. Un flip & write plus exigeant.",
   "tour": "À chaque tour, on retourne une carte de chacune des cinq pioches de couleur ; tout le monde choisit l'une de ces cartes et applique son action sur sa propre feuille : explorer avec le sous-marin, étudier des espèces, recruter, construire… On marque grâce aux découvertes et aux objectifs de mission, en cherchant les meilleurs combos.",
   "img_boite": "https://cf.geekdo-images.com/I6MT3bz2s6QsS9MkdW4Ppg__original/img/UI3iTrzBwk-Cgx-1iCxFQNyi2q0=/0x0/filters:format(jpeg)/pic5965880.jpg",
-  "img_jeu": "",
   "bgg_id": 330664,
   "poids": 2.83,
   "mecaniques": [
@@ -6057,7 +6098,6 @@
   "resume": "Une course cycliste d'animaux signée Reiner Knizia, en plusieurs étapes, où il faut se débarrasser de ses cartes au bon moment.",
   "tour": "À ton tour, tu poses une combinaison de cartes plus forte que celle d'avant, ou tu passes. Le premier à vider sa main remporte l'étape. On enchaîne plusieurs étapes et on additionne les résultats.",
   "img_boite": "https://cf.geekdo-images.com/45iCUFVZdZMqfKbDxGMNow__original/img/57C5smCk3AQYnb7CRlx29hsSfxs=/0x0/filters:format(jpeg)/pic8712689.jpg",
-  "img_jeu": "",
   "bgg_id": 323262,
   "poids": 1.18,
   "mecaniques": [
@@ -6100,7 +6140,6 @@
   "resume": "Chacun incarne un méchant Disney avec son propre objectif à accomplir, pendant que les autres lui envoient des héros dans les pattes.",
   "tour": "Chaque méchant a son objectif (Ursula doit récupérer la couronne, Jafar contrôler le Génie…). À ton tour, tu déplaces ton méchant dans un lieu de son royaume et tu fais les actions indiquées : gagner du pouvoir, jouer des cartes, déplacer des objets, vaincre un héros. Tu peux aussi piocher des cartes Destin pour placer un héros gênant chez un adversaire. Le premier à remplir son objectif gagne.",
   "img_boite": "https://cf.geekdo-images.com/mrxk7aKgWx25hGTQMgbqqw__original/img/5EFCWpZlo3HZ5OZ2zdyBzrw9ivc=/0x0/filters:format(jpeg)/pic5242441.jpg",
-  "img_jeu": "",
   "bgg_id": 256382,
   "poids": 2.48,
   "mecaniques": [
@@ -6133,7 +6172,6 @@
   "resume": "Un petit duel de Bruno Cathala : le Roi traverse la rue et chacun veut l'attirer vers son château.",
   "tour": "À ton tour, tu joues des cartes pour déplacer le Roi, ses gardes, le bouffon ou le sorcier dans la rue qui sépare les deux châteaux. Chaque personnage a ses règles de déplacement et ses effets. La partie s'arrête quand le Roi entre dans un château, ou à la fin de la pioche selon son côté de la rue.",
   "img_boite": "https://cf.geekdo-images.com/x4s694EfCpt7MtxAwzRDuQ__original/img/hM_5x6NHVIO4fOccB4ggsqbb2rY=/0x0/filters:format(jpeg)/pic5854330.jpg",
-  "img_jeu": "",
   "bgg_id": 22245,
   "poids": 1.66,
   "mecaniques": [
@@ -6143,7 +6181,25 @@
    "medieval"
   ],
   "img_mini": "https://cf.geekdo-images.com/x4s694EfCpt7MtxAwzRDuQ__small/img/YeqqzGqiMeAWOGNZlWUv607i9ZY=/fit-in/200x150/filters:strip_icc()/pic5854330.jpg",
-  "editeur": "IELLO"
+  "editeur": "IELLO",
+  "photos": [
+   {
+    "src": "img/jeux/visite-royale-1.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/visite-royale-2.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/visite-royale-3.jpg",
+    "credit": "IELLO"
+   },
+   {
+    "src": "img/jeux/visite-royale-6.jpg",
+    "credit": "IELLO"
+   }
+  ]
  },
  {
   "id": "viticulture",
@@ -6165,7 +6221,6 @@
   "resume": "Tu hérites d'un petit vignoble en Toscane et tu le développes : planter, vendanger, presser, vieillir et vendre ton vin.",
   "tour": "L'année suit les saisons : au printemps on choisit l'ordre de réveil, puis en été et en hiver on place ses ouvriers pour planter des vignes, construire, recevoir des visiteurs, vendanger, presser le raisin et remplir des commandes de vin. Le vin vieillit d'année en année dans la cave. Premier à 20 points.",
   "img_boite": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__original/img/cGg9S0AH41VxczdybvFsb81AKWw=/0x0/filters:format(jpeg)/pic2619743.jpg",
-  "img_jeu": "",
   "bgg_id": 128621,
   "poids": 2.95,
   "mecaniques": [
@@ -6198,7 +6253,6 @@
   "resume": "Un flip & write en campagne de 8 aventures sur la Lune, chacune avec sa propre feuille et ses règles, et une histoire qui continue d'une partie à l'autre.",
   "tour": "Chaque tour, on retourne trois paires de cartes (un nombre et une action) et chacun en choisit une : on inscrit le nombre sur sa feuille selon les règles de l'aventure en cours et on applique l'action. Chaque aventure renouvelle les contraintes et les façons de marquer.",
   "img_boite": "https://cf.geekdo-images.com/am4WEPCjZ_UCUrT3CTLkBg__original/img/jRpqN7jdWJiGlHr27dlFlNT2Hyg=/0x0/filters:format(png)/pic6205557.png",
-  "img_jeu": "",
   "bgg_id": 339789,
   "poids": 2.46,
   "mecaniques": [
@@ -6231,7 +6285,6 @@
   "resume": "Un flip & write dans une banlieue américaine des années 50 : on numérote ses maisons et on aménage son quartier.",
   "tour": "On retourne trois paires de cartes (un numéro de maison et un effet). Tout le monde en choisit une et inscrit le numéro dans une maison de sa rue, en ordre croissant. L'effet permet d'ajouter une piscine, un parc, une clôture, ou de modifier un numéro… Il faut remplir les plans de lotissement avant les autres.",
   "img_boite": "https://cf.geekdo-images.com/JmwnPcuDHyufoEpVtAY8Iw__original/img/nYyM7rr6ReG1ZNixNaL2r1J3-u8=/0x0/filters:format(jpeg)/pic8615386.jpg",
-  "img_jeu": "",
   "bgg_id": 233867,
   "poids": 1.85,
   "mecaniques": [
@@ -6264,7 +6317,6 @@
   "resume": "Un jeu d'aventure coopératif dont le plateau est un grand livre pop-up : les pages se déploient en décors en relief.",
   "tour": "Les joueurs vivent ensemble une histoire découpée en chapitres. On déplace ses figurines dans le décor en 3D du livre, on combat des créatures avec des dés et des cartes, et on fait des choix qui orientent la suite de l'aventure.",
   "img_boite": "https://cf.geekdo-images.com/-XvhnelAUIKrWLgBjLSueg__original/img/ts1kmqApXAVB2SC8JcTDlebAhoo=/0x0/filters:format(jpeg)/pic6366475.jpg",
-  "img_jeu": "",
   "bgg_id": 340237,
   "poids": 2.05,
   "mecaniques": [
@@ -6297,7 +6349,6 @@
   "resume": "Un duel de cartes spatial (à deux ou en équipes de deux) : chaque camp tire des planètes vers lui à coups d'influence.",
   "tour": "À ton tour, tu joues une carte : soit pour son effet, ce qui tire d'autant la planète de sa couleur vers toi, soit pour progresser en technologie ou gagner des ressources. Une planète qui arrive de ton côté est gagnée, et certaines combinaisons de planètes gagnées font remporter la partie.",
   "img_boite": "https://cf.geekdo-images.com/NvE9BcCiYXhYT2iV61C6kA__original/img/ZxXhPAnG6YBLQ9wDdWV3AUfc6Ac=/0x0/filters:format(jpeg)/pic8855575.jpg",
-  "img_jeu": "",
   "bgg_id": 424219,
   "poids": 2.31,
   "mecaniques": [
