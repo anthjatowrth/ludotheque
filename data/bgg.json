@@ -1429,62 +1429,7 @@
   "confiance": "sûr",
   "autres": []
  },
- "enigma": {
-  "bgg_id": 127312,
-  "type": "boardgame",
-  "nom": "Enigma",
-  "noms": [
-   "Enigma",
-   "에니그마"
-  ],
-  "annee": 2012,
-  "image": "https://cf.geekdo-images.com/KjwXYjbafwDFe7g-3mY3vg__original/img/N7AAvWS2Vh1yV9uU5hiUCwoRbIs=/0x0/filters:format(jpeg)/pic1939155.jpg",
-  "miniature": "https://cf.geekdo-images.com/KjwXYjbafwDFe7g-3mY3vg__small/img/Lfcj8gCZX1GKRn_dMVYhyjCSRxU=/fit-in/200x150/filters:strip_icc()/pic1939155.jpg",
-  "joueurs": [
-   2,
-   4
-  ],
-  "duree": [
-   45,
-   45
-  ],
-  "age": 8,
-  "poids": 2.06,
-  "votes": 970,
-  "confiance": "requête",
-  "autres": [
-   {
-    "bgg_id": 1294,
-    "nom": "Clue",
-    "annee": 1949,
-    "votes": 23023
-   },
-   {
-    "bgg_id": 9607,
-    "nom": "Enigma",
-    "annee": 1988,
-    "votes": 56
-   },
-   {
-    "bgg_id": 158508,
-    "nom": "Enigma",
-    "annee": 2014,
-    "votes": 10
-   },
-   {
-    "bgg_id": 285570,
-    "nom": "Decipher",
-    "annee": 2020,
-    "votes": 262
-   },
-   {
-    "bgg_id": 6991,
-    "nom": "Battle Words",
-    "annee": 1993,
-    "votes": 16
-   }
-  ]
- },
+ "enigma": null,
  "enquetes-a-los-angeles": {
   "bgg_id": 218074,
   "type": "boardgame",
@@ -2223,51 +2168,28 @@
   "autres": []
  },
  "hit": {
-  "bgg_id": 339214,
+  "bgg_id": 278903,
   "type": "boardgame",
-  "nom": "Fruit Fight",
+  "nom": "HIT!",
   "noms": [
-   "Fruit Fight",
-   "Abgestaubt!",
-   "Bichos",
-   "Borbotos",
-   "Gluty",
-   "HIT!",
-   "No Mercy",
-   "Pelusas",
-   "Procioni in cassa 4!",
-   "だるまあつめ",
-   "노 머시"
+   "HIT!"
   ],
-  "annee": 2021,
-  "image": "https://cf.geekdo-images.com/vUJSxLip7ZQiYMu0PEuCWg__original/img/tqxvSh1E9d4bpdE8YOOfY07KnFQ=/0x0/filters:format(png)/pic9930718.png",
-  "miniature": "https://cf.geekdo-images.com/vUJSxLip7ZQiYMu0PEuCWg__small/img/1GLeZGA1yccNd1Ej26MgI3hhr8M=/fit-in/200x150/filters:strip_icc()/pic9930718.png",
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__original/img/wYBSeCkF_KgDJ_b6PkfdQGI_E0s=/0x0/filters:format(jpeg)/pic6558215.jpg",
+  "miniature": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__small/img/lEYkrVKIJK2Z3RvSsOIZznlItsI=/fit-in/200x150/filters:strip_icc()/pic6558215.jpg",
   "joueurs": [
    2,
-   5
+   4
   ],
   "duree": [
    20,
-   20
+   40
   ],
-  "age": 8,
-  "poids": 1.02,
-  "votes": 3137,
-  "confiance": "requête",
-  "autres": [
-   {
-    "bgg_id": 278903,
-    "nom": "HIT!",
-    "annee": 2019,
-    "votes": 42
-   },
-   {
-    "bgg_id": 325382,
-    "nom": "Family Inc.",
-    "annee": 2021,
-    "votes": 462
-   }
-  ]
+  "age": 10,
+  "poids": 0,
+  "votes": 42,
+  "confiance": "forcé",
+  "autres": []
  },
  "hit-extreme": {
   "bgg_id": 435979,

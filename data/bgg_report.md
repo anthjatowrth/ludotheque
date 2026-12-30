@@ -46,7 +46,7 @@
 | DJ Set | DJ Set (2025, #456055) | sûr | durée [20, 20] → [10, 20] |  |
 | Dominion | Dominion (2008, #36218) | sûr |  | Dominion (2004, #64777) |
 | Duck & Cover | Duck & Cover (2024, #422019) | sûr | durée [20, 30] → [15, 20]; âge 6 → 8 |  |
-| Enigma | Enigma (2012, #127312) | requête | durée [30, 30] → [45, 45]; âge 10 → 8 | Clue (1949, #1294), Enigma (1988, #9607), Enigma (2014, #158508), Decipher (2020, #285570), Battle Words (1993, #6991) |
+| Enigma | ❌ introuvable | | |
 | Enquêtes à Los Angeles | Detective: City of Angels (2019, #218074) | sûr | joueurs [3, 9] → [1, 5]; durée [60, 90] → [30, 150] |  |
 | Escape Tales : The Awakening | Escape Tales: The Awakening (2018, #253214) | sûr | âge 12 → 16 |  |
 | Esquissé ? 8 joueurs | Telestrations (2009, #46213) | requête | durée [30, 45] → [30, 30]; âge 8 → 12 |  |
@@ -69,7 +69,7 @@
 | Happy City | Happy City (2021, #319793) | sûr |  |  |
 | Harry Potter : Bataille à Poudlard | Harry Potter: Hogwarts Battle (2016, #199042) | sûr |  | Harry Potter: Hogwarts Battle – Ally: The Dursleys (2016, #216011), Harry Potter: Hogwarts Battle – The Charms and Potions Expansion (2020, #304297), Harry Potter: Hogwarts Battle – Defence Against the Dark Arts (2019, #254192), Harry Potter: Hogwarts Battle – Ally: Seamus Finnigan (2016, #215820), Harry Potter: Hogwarts Battle – Item: Basilisk Fang (2016, #216012), Harry Potter: Hogwarts Battle – Spell: Eye of Rabbit, Harp String Hum, Turn This Water Into Rum! (2016, #215123) |
 | Hidden Leaders | Hidden Leaders (2022, #320718) | sûr | durée [20, 45] → [20, 40] |  |
-| Hit ! | Fruit Fight (2021, #339214) | requête | durée [15, 20] → [20, 20] | HIT! (2019, #278903), Family Inc. (2021, #325382) |
+| Hit ! | HIT! (2019, #278903) | forcé | joueurs [2, 5] → [2, 4]; durée [15, 20] → [20, 40]; âge 8 → 10 |  |
 | Hit ! Extrême | HIT! Extreme (2024, #435979) | sûr | durée [15, 20] → [15, 15] |  |
 | Hula-Hoo ! | Hula-Hoo! (2021, #328859) | sûr |  |  |
 | Humanity | Humanity (2023, #379633) | sûr | durée [60, 120] → [90, 90] |  |
