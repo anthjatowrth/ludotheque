@@ -78,6 +78,8 @@ h1,h2,h3{font-family:var(--font-display);margin:0}
 .kw button{border:1px solid var(--border-subtle);background:var(--bg-card);border-radius:var(--radius-pill);padding:3px 10px;font-size:13px;cursor:pointer}
 .kw button.u{background:#EEF3F1;border-color:transparent}
 
+.bgg img{height:48px;width:auto;margin:4px 0 6px;vertical-align:middle}
+
 /* Grille de jeux */
 .count{color:var(--text-muted);font-size:14px;margin:22px 2px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .count button{border:0;background:none;color:var(--accent-terracotta);cursor:pointer;font-weight:600;padding:4px}
@@ -219,7 +221,7 @@ footer a{color:inherit}
     <div class="empty" id="empty" hidden>Aucun jeu ne correspond. Essaie un autre mot ou retire un filtre.</div>
   </main>
 
-  <footer>Images et données de jeu : <a href="https://boardgamegeek.com" target="_blank" rel="noopener">Powered by BGG</a>. Images : leurs auteurs respectifs.</footer>
+  <footer><a class="bgg" href="https://boardgamegeek.com" target="_blank" rel="noopener"><img src="powered-by-bgg.webp" alt="Powered by BGG" width="200" height="59"></a><br>Images de boîtes et données de jeu : BoardGameGeek. Images : leurs auteurs respectifs.</footer>
 </div>
 
 <dialog id="dlg" aria-label="Fiche du jeu"><div id="sheet"></div></dialog>
