@@ -339,8 +339,12 @@
  },
  {
   "id": "azul",
-  "titre": "Azul",
-  "alias": [],
+  "titre": "Azul : Pavillon d'été",
+  "alias": [
+   "Azul",
+   "Summer Pavilion",
+   "Pavillon d'ete"
+  ],
   "extensions": [],
   "joueurs": [
    2,
@@ -354,12 +358,12 @@
   "themes": [
    "famille"
   ],
-  "resume": "On décore les murs d'un palais portugais avec des carreaux de faïence. Très joli sur la table, règles en cinq minutes, mais on se fait vite piquer les tuiles qu'on visait.",
-  "tour": "À ton tour, tu prends toutes les tuiles d'une même couleur sur un présentoir (le reste part au centre) ou au centre de la table, puis tu les ranges sur une ligne de ton plateau. En fin de manche, chaque ligne complète envoie une tuile sur ton mur et rapporte des points selon ses voisines.",
+  "resume": "La suite d'Azul : cette fois on pose ses carreaux sur les étoiles du pavillon d'été du roi du Portugal. Même plaisir de draft qu'Azul, avec plus de calcul : une couleur joker change à chaque manche et chaque case coûte plus ou moins de tuiles.",
+  "tour": "La manche se joue en deux temps. D'abord on récupère des tuiles comme dans Azul : à ton tour, tu prends toutes les tuiles d'une couleur sur un présentoir (le reste part au centre) ou au centre, plus une tuile de la couleur joker de la manche s'il y en a. Ensuite, chacun à son tour pose une tuile sur une étoile de son plateau en payant autant de tuiles de cette couleur que le chiffre de la case (les jokers complètent). Une tuile marque des points selon les tuiles reliées, et entourer les statues, piliers ou fenêtres fait gagner des tuiles bonus. La partie dure 6 manches.",
   "img_boite": "https://cf.geekdo-images.com/VhN9GjivgBh44__8r8Jp2Q__original/img/OEULJ8_7v9Z9LKw9eHAF-9lN-PM=/0x0/filters:format(jpeg)/pic5874742.jpg",
   "img_jeu": "",
-  "bgg_id": 230802,
-  "poids": 1.77,
+  "bgg_id": null,
+  "poids": null,
   "mecaniques": [
    "draft"
   ],
@@ -370,8 +374,11 @@
  },
  {
   "id": "betrayal-at-house-on-the-hill",
-  "titre": "Betrayal at House on the Hill",
-  "alias": [],
+  "titre": "Betrayal at House on the Hill (3e édition)",
+  "alias": [
+   "Betrayal",
+   "Betrayal at House on the Hill"
+  ],
   "extensions": [],
   "joueurs": [
    3,
@@ -392,7 +399,7 @@
   "tour": "Dans la première partie, on explore la maison ensemble : on se déplace, on découvre de nouvelles pièces en posant des tuiles, et on pioche des cartes Événement, Objet ou Présage. Les Présages obligent à lancer des dés, et à un moment la Hantise se déclenche. On consulte alors les livrets : en général, un joueur devient le traître et lit son objectif en secret, pendant que les autres lisent le leur. La suite est un affrontement propre au scénario, réglé par des jets de dés sur les caractéristiques des personnages.",
   "img_boite": "https://cf.geekdo-images.com/ysrkykFIaPCSDUjzXx2PXg__original/img/F-2RS4Nl4q9GGFfzmE04x3LRtmE=/0x0/filters:format(jpeg)/pic6515833.jpg",
   "img_jeu": "",
-  "bgg_id": 10547,
+  "bgg_id": null,
   "poids": 2.4,
   "mecaniques": [
    "tuiles",
@@ -705,8 +712,11 @@
  },
  {
   "id": "citadelles",
-  "titre": "Citadelles",
-  "alias": [],
+  "titre": "Citadelles (édition 2016)",
+  "alias": [
+   "Citadelles",
+   "Citadels"
+  ],
   "extensions": [],
   "joueurs": [
    2,
@@ -721,11 +731,11 @@
    "bluff",
    "strategie"
   ],
-  "resume": "Un classique du bluff : chaque tour, on choisit secrètement un personnage (assassin, voleur, roi, architecte…) pour construire sa cité au plus vite.",
+  "resume": "Un classique du bluff : chaque tour, on choisit secrètement un personnage (assassin, voleur, roi, architecte…) pour construire sa cité au plus vite. Cette édition propose plusieurs personnages pour chaque rang et des quartiers violets en plus, pour varier les parties.",
   "tour": "Les personnages sont choisis en secret, puis appelés dans l'ordre. Quand le tien est appelé, tu prends de l'or ou des cartes, tu peux construire un quartier et tu utilises le pouvoir de ton personnage. Fin quand une cité est complète.",
   "img_boite": "https://cf.geekdo-images.com/-fyzCcggkH-3BnGhQ8NQDQ__original/img/QTDFEo4lD4TOOj07wzU1ME3Etqk=/0x0/filters:format(jpeg)/pic4109398.jpg",
   "img_jeu": "",
-  "bgg_id": 478,
+  "bgg_id": null,
   "poids": 2.05,
   "mecaniques": [
    "selection_roles",
@@ -1392,8 +1402,10 @@
  },
  {
   "id": "dominion",
-  "titre": "Dominion",
-  "alias": [],
+  "titre": "Dominion (2e édition)",
+  "alias": [
+   "Dominion"
+  ],
   "extensions": [],
   "joueurs": [
    2,
@@ -1411,7 +1423,7 @@
   "tour": "Ton tour suit toujours le même ordre : Action (tu joues une carte Action), Achat (tu dépenses l'or de tes Trésors pour acheter une carte, qui part dans ta défausse), puis Ajustement (tu défausses tout et tu repioches 5 cartes). Les cartes Action donnent des actions, des achats ou des cartes en plus. Le piège : les cartes Victoire rapportent des points mais encombrent ton paquet. Les 10 piles de cartes Royaume changent à chaque partie.",
   "img_boite": "https://cf.geekdo-images.com/6kyObtpdyCcSoDi5wcj7hw__original/img/l6u1s7iXLNQe2dq7KGVB4_te3Yw=/0x0/filters:format(jpeg)/pic582815.jpg",
   "img_jeu": "",
-  "bgg_id": 36218,
+  "bgg_id": null,
   "poids": 2.34,
   "mecaniques": [
    "deckbuilding",

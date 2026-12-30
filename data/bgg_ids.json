@@ -7,10 +7,33 @@
  "delit-de-facies": null,
  "alice-is-missing": null,
  "romeo-et-juliette": "Roméo & Juliette",
- "esquisse-8-joueurs": "Telestrations",
+ "esquisse-8-joueurs": {
+  "id": 46213,
+  "version": 532590
+ },
  "llama-land": "Llamaland",
  "hit": 278903,
  "enigma": null,
  "trek-12": "Trek 12: Himalaya",
- "unlock": "Unlock! Mystery Adventures"
+ "unlock": "Unlock! Mystery Adventures",
+ "azul": {
+  "id": 287954,
+  "version": 485953
+ },
+ "citadelles": {
+  "id": 205398,
+  "version": 467635
+ },
+ "betrayal-at-house-on-the-hill": {
+  "id": 358504,
+  "version": 603094
+ },
+ "dominion": {
+  "id": 209418,
+  "version": 783855
+ },
+ "6-qui-surprend": {
+  "id": 268586,
+  "version": 458712
+ }
 }
