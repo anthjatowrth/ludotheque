@@ -761,7 +761,8 @@
   ],
   "age": 10,
   "themes": [
-   "ambiance"
+   "ambiance",
+   "plis"
   ],
   "resume": "Un jeu de cartes où il faut se débarrasser de sa main avant les autres. Particularité : on ne peut jamais réorganiser l'ordre de ses cartes.",
   "tour": "Tu joues une ou plusieurs cartes qui se suivent dans ta main pour battre la combinaison posée, ou tu passes. Le premier à vider sa main fait rendre des jetons aux autres. Celui qui doit rendre un jeton alors qu'il n'en a plus perd la partie, et tous les autres gagnent.",

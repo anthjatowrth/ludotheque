@@ -376,6 +376,8 @@ const INTER = {
   semicoop:{label:"Ensemble… jusqu'à la trahison",sub:"semi-coopératif, traître",ic:"semicoop",t:g=>hasTheme(g,"semicoop")},
   versus:{label:"Chacun pour soi",sub:"que le meilleur gagne",ic:"versus",t:g=>!hasTheme(g,"coop")&&!hasTheme(g,"semicoop")}};
 const ENVIES = ["aventure","narratif","escape","deduction","horreur","plis","bluff","famille","ambiance"];
+const REDONDANT = {"style:rire":["ambiance"],"style:histoire":["narratif","aventure"],"style:deduire":["deduction","escape"],
+  "inter:coop":["coop"],"inter:semicoop":["semicoop"]};
 const fromDict = d => Object.entries(d).map(([v,o])=>({v,...o}));
 const QBANK = [
   {key:"n", title:"Vous êtes combien autour de la table ?", cols:true, first:true,
@@ -403,7 +405,11 @@ function poolFrom(hist, skip=-1){
 // options proposées pour une question, avec le nombre de jeux restants pour chacune
 function optionsFor(Q, pool){
   let o = Q.opts().map(x=>({...x,c:pool.filter(x.t).length})).filter(x=>x.c>0);
-  if(Q.dyn) o = o.filter(x=>x.c<pool.length).sort((a,b)=>b.c-a.c).slice(0,6);
+  if(Q.dyn){
+    // on retire les choix qui redisent une réponse déjà donnée (ex. « Ambiance » après « Rigoler ensemble »)
+    const deja = new Set(qHist.flatMap(h=>REDONDANT[h.key+":"+h.v]||[]));
+    o = o.filter(x=>x.c<pool.length && !deja.has(x.v)).sort((a,b)=>b.c-a.c).slice(0, Q.key==="envie"?9:8);
+  }
   return o;
 }
 // questions dans un ordre naturel (du plus général au plus précis), en sautant celles qui ne départagent rien
@@ -439,15 +445,19 @@ function recoCard(g,i,extra){
 }
 function renderResults(pool){
   const list = pool.map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s||x.g._rnd-y.g._rnd).slice(0,5);
-  // pistes voisines : les jeux qu'on aurait en lâchant UN seul critère
+  // pistes voisines : les jeux qu'on aurait en lâchant UN seul critère. On lâche d'abord les critères
+  // généraux (durée, difficulté…) et on garde les envies précises (jeu de plis, univers…), sauf en dernier recours.
   const ids = new Set(pool.map(g=>g.id)), alt=[];
-  if(pool.length<5) qHist.forEach((h,i)=>{
-    if(h.v==="any"||h.key==="n") return;
-    const lab = qOpt(h.key,h.v).label.toLowerCase();
-    poolFrom(qHist,i).filter(g=>!ids.has(g.id)).map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s).slice(0,2)
-      .forEach(x=>{ if(!alt.some(a=>a.g.id===x.g.id)){ alt.push({...x,lab}); ids.add(x.g.id);} });
-  });
-  const altShown = alt.sort((x,y)=>y.s-x.s).slice(0,4);
+  const relax = qHist.map((h,i)=>({h,i,dyn:!!(QBANK.find(q=>q.key===h.key)||{}).dyn})).filter(x=>x.h.v!=="any"&&x.h.key!=="n"&&x.h.key!=="stop");
+  if(pool.length<5) for(const pass of [false,true]){
+    if(pass && alt.length>=2) break;
+    relax.filter(x=>x.dyn===pass).forEach(({h,i})=>{
+      const lab = qOpt(h.key,h.v).label.toLowerCase();
+      poolFrom(qHist,i).filter(g=>!ids.has(g.id)).map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s).slice(0,2)
+        .forEach(x=>{ alt.push({...x,lab,pass}); ids.add(x.g.id); });
+    });
+  }
+  const altShown = alt.sort((x,y)=>(x.pass-y.pass)||(y.s-x.s)).slice(0,4);
   return `<h2>${list.length===1?"Le jeu qu'il vous faut":"On vous conseille…"}</h2>
     <p class="step">${pool.length} jeu${pool.length>1?"x":""} coche${pool.length>1?"nt":""} toutes vos cases${pool.length>5?" (voici les 5 qui collent le mieux)":""}.</p>
     <div class="reco">${list.map((x,i)=>recoCard(x.g,i)).join("")}</div>
