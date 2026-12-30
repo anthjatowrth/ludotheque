@@ -31,7 +31,17 @@
    "abstrait"
   ],
   "img_mini": "https://cf.geekdo-images.com/VBZX2XOUgHa1JP3by5nerw__small/img/0Sicnj9i6gwZCkdlGI4oKnoA95k=/fit-in/200x150/filters:strip_icc()/pic6705052.jpg",
-  "editeur": "Oya"
+  "editeur": "Oya",
+  "photos": [
+   {
+    "src": "img/jeux/50-missions-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/50-missions-4.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "6-qui-surprend",
@@ -66,7 +76,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/o2thwkhRAm49a4y8ggHJzA__small/img/riSYx7Lzd117_avk9dfTjEnx49k=/fit-in/200x150/filters:strip_icc()/pic4923766.png",
-  "editeur": "Gigamic"
+  "editeur": "Gigamic",
+  "photos": [
+   {
+    "src": "img/jeux/6-qui-surprend-1.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "7-wonders-duel",
@@ -107,7 +123,25 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__small/img/gV1-ckZSIC-dCxxpq1Y7GmPITzQ=/fit-in/200x150/filters:strip_icc()/pic2576399.jpg",
-  "editeur": "Repos Production"
+  "editeur": "Repos Production",
+  "photos": [
+   {
+    "src": "img/jeux/7-wonders-duel-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/7-wonders-duel-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/7-wonders-duel-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/7-wonders-duel-8.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "a-fake-artist-goes-to-new-york",
@@ -140,7 +174,13 @@
    "art"
   ],
   "img_mini": "https://cf.geekdo-images.com/5Q5YHxJeVp6PAhfv5Ct0-g__small/img/nqo8xhGEWnqXYDEvYcVpBpABBI4=/fit-in/200x150/filters:strip_icc()/pic3678404.png",
-  "editeur": "Oink Games"
+  "editeur": "Oink Games",
+  "photos": [
+   {
+    "src": "img/jeux/a-fake-artist-goes-to-new-york-1.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "abyss",
@@ -258,7 +298,13 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__small/img/t-LF9HLkpzgsxjnFnBJxjKZjf6Y=/fit-in/200x150/filters:strip_icc()/pic4893612.jpg",
-  "editeur": "Filosofia Éditions"
+  "editeur": "Filosofia Éditions",
+  "photos": [
+   {
+    "src": "img/jeux/agricola-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "alice-is-missing",
@@ -290,7 +336,21 @@
   "univers": [
    "polar"
   ],
-  "editeur": ""
+  "editeur": "",
+  "photos": [
+   {
+    "src": "img/jeux/alice-is-missing-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/alice-is-missing-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/alice-is-missing-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "alma-mater",
@@ -563,7 +623,17 @@
    "art"
   ],
   "img_mini": "https://cf.geekdo-images.com/xGCBbh8myoyflZKCFVCXsg__small/img/zFZKUzOnb8fhVYK1ClxRgcqYS0U=/fit-in/200x150/filters:strip_icc()/pic8485858.jpg",
-  "editeur": "Road To Infamy Games (R2i Games)"
+  "editeur": "Road To Infamy Games (R2i Games)",
+  "photos": [
+   {
+    "src": "img/jeux/canvas-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/canvas-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "carcassonne",
@@ -768,7 +838,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/SJVYH7JJvpUtVp97X883ew__small/img/2Ee47_nbxDotHYrKIF-llicpTAk=/fit-in/200x150/filters:strip_icc()/pic8147308.png",
-  "editeur": "Catch Up Games"
+  "editeur": "Catch Up Games",
+  "photos": [
+   {
+    "src": "img/jeux/chateau-combo-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "citadelles",
@@ -921,7 +997,13 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/WomPP-YQnpnsKO439hSCxA__small/img/6IpLQ7o79ICFqlRjEkz3ndG_KTM=/fit-in/200x150/filters:strip_icc()/pic1761597.jpg",
-  "editeur": "Repos Production"
+  "editeur": "Repos Production",
+  "photos": [
+   {
+    "src": "img/jeux/concept-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "convoi-express",
@@ -1089,7 +1171,13 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/SxMf_0VPPftgbgP3-snHJQ__small/img/V0cLMe-HaAcdT631_GNSkB8H-NE=/fit-in/200x150/filters:strip_icc()/pic7423771.jpg",
-  "editeur": "GRRRE Games"
+  "editeur": "GRRRE Games",
+  "photos": [
+   {
+    "src": "img/jeux/dany-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "daydream",
@@ -1122,7 +1210,21 @@
    "abstrait"
   ],
   "img_mini": "https://cf.geekdo-images.com/pd3lkFX2HSjDWAQV9OlpPw__small/img/w3zEt-1J9SR9R5LTGYSF3z_Q2i8=/fit-in/200x150/filters:strip_icc()/pic8572999.jpg",
-  "editeur": "Disto studio"
+  "editeur": "Disto studio",
+  "photos": [
+   {
+    "src": "img/jeux/daydream-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/daydream-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/daydream-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "dead-of-winter-a-la-croisee-des-chemins",
@@ -1356,7 +1458,25 @@
    "licence"
   ],
   "img_mini": "https://cf.geekdo-images.com/0CAdIt5YKivGJge0JflhGA__small/img/d7CxCDh9k8Zr1as3AK9WhZtrvJA=/fit-in/200x150/filters:strip_icc()/pic8223468.png",
-  "editeur": "Lucky Duck Games"
+  "editeur": "Lucky Duck Games",
+  "photos": [
+   {
+    "src": "img/jeux/dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "dice-throne-marvel-scarlet-witch-thor-loki-spider-man",
@@ -1453,7 +1573,17 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/m8RjZOpdSRKCaiZkf7_w2g__small/img/eG96Tx3i4L0Q8JD3JRHxtMRAoCU=/fit-in/200x150/filters:strip_icc()/pic5194214.jpg",
-  "editeur": "Borderline Editions"
+  "editeur": "Borderline Editions",
+  "photos": [
+   {
+    "src": "img/jeux/dig-your-way-out-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dig-your-way-out-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "dix",
@@ -1585,7 +1715,17 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/u6FSdD7Whz3YO0D4R96jKQ__small/img/81ye49Leb_0w7UvEBSLX5daaUEI=/fit-in/200x150/filters:strip_icc()/pic8403387.png",
-  "editeur": "Captain Games SRL"
+  "editeur": "Captain Games SRL",
+  "photos": [
+   {
+    "src": "img/jeux/duck-cover-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/duck-cover-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "enigma",
@@ -1606,7 +1746,7 @@
   ],
   "resume": "Un jeu de mots en pièces détachées : les lettres se construisent avec des segments, et il faut deviner le mot secret de celui qui code.",
   "tour": "Le Codeur compose en secret, derrière un paravent, un mot de 3 à 6 lettres en assemblant des segments. Les autres reçoivent ces segments petit à petit et tentent de reconstituer les lettres puis le mot, un peu comme au pendu. Plus on trouve vite, plus on marque.",
-  "img_boite": "",
+  "img_boite": "img/jeux/enigma-boite.jpg",
   "bgg_id": null,
   "poids": 1.6,
   "mecaniques": [
@@ -1616,7 +1756,8 @@
   "univers": [
    "abstrait"
   ],
-  "editeur": ""
+  "editeur": "",
+  "img_mini": "img/jeux/enigma-boite.jpg"
  },
  {
   "id": "enquetes-a-los-angeles",
@@ -1831,7 +1972,17 @@
    "fantastique"
   ],
   "img_mini": "https://cf.geekdo-images.com/cbcG9UP9T430LZqV3aVVEg__small/img/HOOZx_4zpZCajwEsEJ43GLEmkBk=/fit-in/200x150/filters:strip_icc()/pic4868417.png",
-  "editeur": "OldChap Games"
+  "editeur": "OldChap Games",
+  "photos": [
+   {
+    "src": "img/jeux/fiesta-de-los-muertos-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/fiesta-de-los-muertos-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "five-tribes",
@@ -1942,7 +2093,21 @@
    "postapo"
   ],
   "img_mini": "https://cf.geekdo-images.com/68mXL8lay4exEqm3etJwvw__small/img/P0rMKAYi5VjRgJd9S76k793Cbrs=/fit-in/200x150/filters:strip_icc()/pic9559548.jpg",
-  "editeur": "Intrafin Games, WizKids (I)"
+  "editeur": "Intrafin Games, WizKids (I)",
+  "photos": [
+   {
+    "src": "img/jeux/flotilla-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/flotilla-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/flotilla-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "fog-of-love",
@@ -1974,7 +2139,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/_j4QIZKrJ_1NNKzLQXE1Eg__small/img/t3w4kMyBxlH9zQwSouSQ9K7tdu8=/fit-in/200x150/filters:strip_icc()/pic5147089.jpg",
-  "editeur": "Blackrock Games"
+  "editeur": "Blackrock Games",
+  "photos": [
+   {
+    "src": "img/jeux/fog-of-love-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "fort",
@@ -2274,7 +2445,17 @@
    "fantastique"
   ],
   "img_mini": "https://cf.geekdo-images.com/7pjsBh-zmj6Ut-Z46GXh9w__small/img/3wD3pzVi75ly0f4YbUzawdft57I=/fit-in/200x150/filters:strip_icc()/pic4412089.jpg",
-  "editeur": "Sorry We Are French"
+  "editeur": "Sorry We Are French",
+  "photos": [
+   {
+    "src": "img/jeux/greenville-1989-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/greenville-1989-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "gutenberg",
@@ -2306,7 +2487,13 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/40EOLVqn-Gufn6QutfLJvQ__small/img/mMEa5SrRWjGIPhUIyJsaiPhx_tA=/fit-in/200x150/filters:strip_icc()/pic6326239.jpg",
-  "editeur": "Atalia, Granna"
+  "editeur": "Atalia, Granna",
+  "photos": [
+   {
+    "src": "img/jeux/gutenberg-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "happy-city",
@@ -2423,7 +2610,13 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/Z87o4J-gafdIJGB-149TtQ__small/img/z_bB9CeBIZcpbE5Vtp8ivuEVurY=/fit-in/200x150/filters:strip_icc()/pic6981825.jpg",
-  "editeur": "BFF Games, Matagot"
+  "editeur": "BFF Games, Matagot",
+  "photos": [
+   {
+    "src": "img/jeux/hidden-leaders-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "hit",
@@ -2445,7 +2638,7 @@
   ],
   "resume": "Un stop ou encore de Reiner Knizia au Far West : on pioche pour accumuler du butin et on vole celui des autres.",
   "tour": "À ton tour, tu mets d'abord à l'abri les cartes encore devant toi : elles sont gagnées. Puis tu révèles des cartes une par une, et chaque carte te permet de voler chez les autres toutes les cartes visibles de même valeur. Mais si tu tires une valeur que tu as déjà devant toi, tu perds tout ce que tu viens de révéler. Quand la pioche est vide, on compte les points.",
-  "img_boite": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__original/img/wYBSeCkF_KgDJ_b6PkfdQGI_E0s=/0x0/filters:format(jpeg)/pic6558215.jpg",
+  "img_boite": "img/jeux/hit-boite.jpg",
   "bgg_id": 278903,
   "poids": 1.1,
   "mecaniques": [
@@ -2455,8 +2648,18 @@
    "western",
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/khfsvL7VJ7O_O8pbx4YuvA__small/img/lEYkrVKIJK2Z3RvSsOIZznlItsI=/fit-in/200x150/filters:strip_icc()/pic6558215.jpg",
-  "editeur": ""
+  "img_mini": "img/jeux/hit-boite.jpg",
+  "editeur": "",
+  "photos": [
+   {
+    "src": "img/jeux/hit-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/hit-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "hit-extreme",
@@ -2622,7 +2825,17 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/ypE6HrTY1Xvpt1XCpKlMBw__small/img/25aN_TPIrOU6S7_1V31lVwsr3iA=/fit-in/200x150/filters:strip_icc()/pic5960068.png",
-  "editeur": "Hachette Boardgames UK, Sorry We Are French"
+  "editeur": "Hachette Boardgames UK, Sorry We Are French",
+  "photos": [
+   {
+    "src": "img/jeux/iki-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/iki-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "isle-of-skye",
@@ -2698,7 +2911,25 @@
    "sf"
   ],
   "img_mini": "https://cf.geekdo-images.com/4izbPoJhr4oH4QWQw7IgiA__small/img/AKaGYqKPJFTac_zQP7OArITlnqY=/fit-in/200x150/filters:strip_icc()/pic5692138.jpg",
-  "editeur": "La Boîte de Jeu, Origames"
+  "editeur": "La Boîte de Jeu, Origames",
+  "photos": [
+   {
+    "src": "img/jeux/it-s-a-wonderful-world-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/it-s-a-wonderful-world-1.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/it-s-a-wonderful-world-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/it-s-a-wonderful-world-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "jaipur",
@@ -3117,7 +3348,13 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/IljVPfGCAplqm5i7JiUE5Q__small/img/O-VeLp6WSfcFQPlShL-vRFBgiYo=/fit-in/200x150/filters:strip_icc()/pic2596007.jpg",
-  "editeur": "Pearl Games"
+  "editeur": "Pearl Games",
+  "photos": [
+   {
+    "src": "img/jeux/l-auberge-sanglante-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "l-insondable",
@@ -3682,7 +3919,17 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/VODm0rPUZgk4Ify1rtu2RA__small/img/hUKJsvyv2Yun-GtcWHIz9sEAajo=/fit-in/200x150/filters:strip_icc()/pic5932806.jpg",
-  "editeur": "Palm Court"
+  "editeur": "Palm Court",
+  "photos": [
+   {
+    "src": "img/jeux/longueur-d-onde-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/longueur-d-onde-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "lost-cities-le-duel",
@@ -3712,7 +3959,13 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/pV8_xI6Xf44sq-v5OW06aQ__small/img/5O7_gy0s5nhh1CptXsP5jC-gcaU=/fit-in/200x150/filters:strip_icc()/pic669703.jpg",
-  "editeur": "Filosofia Éditions"
+  "editeur": "Filosofia Éditions",
+  "photos": [
+   {
+    "src": "img/jeux/lost-cities-le-duel-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "loups-garous-pour-une-nuit",
@@ -3780,7 +4033,13 @@
    "medieval"
   ],
   "img_mini": "https://cf.geekdo-images.com/Hcj7Mji7aHz4sfUSn2fsdw__small/img/mjSPa9sWjEDcxRaFDgmlObyiAMg=/fit-in/200x150/filters:strip_icc()/pic6231254.jpg",
-  "editeur": "Alderac Entertainment Group, Filosofia Éditions, Steve Jackson Games"
+  "editeur": "Alderac Entertainment Group, Filosofia Éditions, Steve Jackson Games",
+  "photos": [
+   {
+    "src": "img/jeux/love-letter-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "mafia-de-cuba",
@@ -3886,7 +4145,7 @@
   ],
   "resume": "Un jeu d'ambiance en équipes où il faut retrouver les suggestions automatiques des moteurs de recherche. Pour gagner, il faut penser comme Internet.",
   "tour": "Un arbitre lit le début d'une recherche internet, par exemple « Comment faire semblant de… », et les deux équipes ont 40 secondes pour retrouver les suggestions automatiques qu'affichent les moteurs de recherche. Chaque bonne réponse rapporte des points.",
-  "img_boite": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__original/img/oWuNfs24wHrpZE0x5G71oIhqvWA=/0x0/filters:format(jpeg)/pic6432311.jpg",
+  "img_boite": "img/jeux/mes-amis-sont-boite.jpg",
   "bgg_id": 348517,
   "poids": 1.0,
   "mecaniques": [
@@ -3895,8 +4154,14 @@
   "univers": [
    "humour"
   ],
-  "img_mini": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__small/img/sPKcbFG6tGEuhackNWCzfU6Ltz8=/fit-in/200x150/filters:strip_icc()/pic6432311.jpg",
-  "editeur": ""
+  "img_mini": "img/jeux/mes-amis-sont-boite.jpg",
+  "editeur": "",
+  "photos": [
+   {
+    "src": "img/jeux/mes-amis-sont-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "micromacro-crime-city-2-full-house",
@@ -3964,7 +4229,13 @@
    "polar"
   ],
   "img_mini": "https://cf.geekdo-images.com/QeJm2AZ3KC7PUQkEjZNPvg__small/img/ylBz6eFcEu4Pg1bsZS1pKMc0lXM=/fit-in/200x150/filters:strip_icc()/pic3487037.png",
-  "editeur": "Multifaces Editions"
+  "editeur": "Multifaces Editions",
+  "photos": [
+   {
+    "src": "img/jeux/minuit-meurtre-en-mer-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "mission-pas-possible",
@@ -4074,7 +4345,13 @@
   ],
   "univers": [],
   "img_mini": "https://cf.geekdo-images.com/dMuuQoeVMbgNv3LdAhLJnA__small/img/amFpTY0mGX-n7Q5EGAEVsX7oDd4=/fit-in/200x150/filters:strip_icc()/pic5928480.jpg",
-  "editeur": "Blue Orange (EU)"
+  "editeur": "Blue Orange (EU)",
+  "photos": [
+   {
+    "src": "img/jeux/mot-malin-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "mysterium",
@@ -4107,7 +4384,13 @@
    "fantastique"
   ],
   "img_mini": "https://cf.geekdo-images.com/VZ19u0GAH5aIsxWKff5VHQ__small/img/f9uL8t9XKi38T-NZVzxzs-LvjsE=/fit-in/200x150/filters:strip_icc()/pic9062367.jpg",
-  "editeur": "Libellud"
+  "editeur": "Libellud",
+  "photos": [
+   {
+    "src": "img/jeux/mysterium-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "near-and-far",
@@ -4142,7 +4425,17 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/qy2a6EBcOgJ5bqdY3KXdKA__small/img/8yukBqv7HcXn1EDlmnphYEOGyUU=/fit-in/200x150/filters:strip_icc()/pic5959299.png",
-  "editeur": "Lucky Duck Games"
+  "editeur": "Lucky Duck Games",
+  "photos": [
+   {
+    "src": "img/jeux/near-and-far-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/near-and-far-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "nouvelles-contrees",
@@ -4206,7 +4499,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/VAc5VUF95xEAkfdxWDqaGA__small/img/3hA4QOTnQQ2v9nKWddPGLB5030E=/fit-in/200x150/filters:strip_icc()/pic6254347.png",
-  "editeur": "Scorpion Masqué"
+  "editeur": "Scorpion Masqué",
+  "photos": [
+   {
+    "src": "img/jeux/ole-guacamole-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "oltree",
@@ -4241,7 +4540,25 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/oRvBhsKMNDWdGtfccvGANg__small/img/ERE-7EhwiZ0fGp_I3zylLft9_Rk=/fit-in/200x150/filters:strip_icc()/pic6452865.png",
-  "editeur": "Studio H"
+  "editeur": "Studio H",
+  "photos": [
+   {
+    "src": "img/jeux/oltree-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/oltree-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/oltree-7.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/oltree-6.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "operation-zebre",
@@ -4319,7 +4636,13 @@
    "medieval"
   ],
   "img_mini": "https://cf.geekdo-images.com/8MpTeqlzyIupMpSSxP3PAw__small/img/NACmpm6Pzd2IrmAq9teXwLlmKqA=/fit-in/200x150/filters:strip_icc()/pic4949335.jpg",
-  "editeur": "Studio H"
+  "editeur": "Studio H",
+  "photos": [
+   {
+    "src": "img/jeux/oriflamme-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "orleans",
@@ -4357,7 +4680,13 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/VZEhfp0rT4Fw641B5Bg2Qw__small/img/2VRhJhYYSGc59tTCGnyrGog1uCI=/fit-in/200x150/filters:strip_icc()/pic2626838.jpg",
-  "editeur": "dlp games, Matagot"
+  "editeur": "dlp games, Matagot",
+  "photos": [
+   {
+    "src": "img/jeux/orleans-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "paleo",
@@ -4442,7 +4771,13 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/-9byk0VQNgL5jtPicdtDmw__small/img/jnXru98ms6jf471bWzoDO9jwZVw=/fit-in/200x150/filters:strip_icc()/pic4840414.jpg",
-  "editeur": "Nuts! Publishing"
+  "editeur": "Nuts! Publishing",
+  "photos": [
+   {
+    "src": "img/jeux/palm-island-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "paris-new-eden",
@@ -4681,7 +5016,17 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/6-zP899RfG38NtabuFPLxA__small/img/Wrajabcikz78Chy1DeFwY3zZR1k=/fit-in/200x150/filters:strip_icc()/pic9414140.jpg",
-  "editeur": "ATM Gaming"
+  "editeur": "ATM Gaming",
+  "photos": [
+   {
+    "src": "img/jeux/pili-pili-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/pili-pili-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "port-royal",
@@ -4713,7 +5058,13 @@
    "pirates"
   ],
   "img_mini": "https://cf.geekdo-images.com/mWWeUWZN4XyoFrQjcJTN6A__small/img/jEm_gyALhegUTqx2D4N7FJ85I-E=/fit-in/200x150/filters:strip_icc()/pic4473024.jpg",
-  "editeur": "Matagot"
+  "editeur": "Matagot",
+  "photos": [
+   {
+    "src": "img/jeux/port-royal-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "port-royal-big-box",
@@ -4777,7 +5128,21 @@
    "fantastique"
   ],
   "img_mini": "https://cf.geekdo-images.com/WngBXWndu_CCMCH9dU64Qg__small/img/Q3101xU5fikxR4yCsiiFv92WZJ4=/fit-in/200x150/filters:strip_icc()/pic8642520.jpg",
-  "editeur": "Spiral Éditions"
+  "editeur": "Spiral Éditions",
+  "photos": [
+   {
+    "src": "img/jeux/presages-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/presages-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/presages-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "q-e-quantitative-easing",
@@ -4846,7 +5211,13 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/gcALy45JfcjyKUn6T3mBIQ__small/img/5cPMxq_X6VIO8l2t1_6H7C_KqrU=/fit-in/200x150/filters:strip_icc()/pic4422847.jpg",
-  "editeur": "Sand Castle Games"
+  "editeur": "Sand Castle Games",
+  "photos": [
+   {
+    "src": "img/jeux/res-arcana-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "revelations",
@@ -4997,7 +5368,13 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/xtyJIUyRammqfDqU2wPsTw__small/img/3z4ugE0UzoWBX0lxuJIfywFKJ0s=/fit-in/200x150/filters:strip_icc()/pic5188323.jpg",
-  "editeur": "Sylex"
+  "editeur": "Sylex",
+  "photos": [
+   {
+    "src": "img/jeux/romeo-et-juliette-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "root",
@@ -5031,7 +5408,25 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__small/img/ACovMZzGGIsBRyEQXFnsT8282NM=/fit-in/200x150/filters:strip_icc()/pic4254509.jpg",
-  "editeur": ""
+  "editeur": "",
+  "photos": [
+   {
+    "src": "img/jeux/root-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/root-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/root-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/root-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "schotten-totten",
@@ -5121,7 +5516,21 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/aLZr3a_ZUogaPXj6219tPw__small/img/71KTWTybXto6TlQaKZMZG1X06Z0=/fit-in/200x150/filters:strip_icc()/pic9878040.png",
-  "editeur": "Matagot, Stonemaier Games"
+  "editeur": "Matagot, Stonemaier Games",
+  "photos": [
+   {
+    "src": "img/jeux/scythe-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/scythe-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/scythe-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "sea-salt-paper",
@@ -5211,7 +5620,13 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/kct0UF6Mqc6CKSAG9ghDNQ__small/img/qKWP2idVDHTyROqBfVrJwdW_Hz8=/fit-in/200x150/filters:strip_icc()/pic5302567.jpg",
-  "editeur": "Libellud"
+  "editeur": "Libellud",
+  "photos": [
+   {
+    "src": "img/jeux/seasons-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "secret-hitler",
@@ -5245,7 +5660,17 @@
    "historique"
   ],
   "img_mini": "https://cf.geekdo-images.com/NSHhYZa7alkBYHqKzVwSIQ__small/img/xW_9KATDskdCSjcujBF_Injx5Rk=/fit-in/200x150/filters:strip_icc()/pic9911416.jpg",
-  "editeur": "Goat Wolf & Cabbage"
+  "editeur": "Goat Wolf & Cabbage",
+  "photos": [
+   {
+    "src": "img/jeux/secret-hitler-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/secret-hitler-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "shadow-house-mascarade",
@@ -5382,7 +5807,17 @@
    "pirates"
   ],
   "img_mini": "https://cf.geekdo-images.com/_3JDnA4Li7jcNrSWGD_IoA__small/img/-bXJCbJVtOTkUZ1-W4kT3h_QFGw=/fit-in/200x150/filters:strip_icc()/pic6960387.jpg",
-  "editeur": "Grandpa Beck's Games"
+  "editeur": "Grandpa Beck's Games",
+  "photos": [
+   {
+    "src": "img/jeux/skull-king-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/skull-king-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "sky-team",
@@ -5909,7 +6344,17 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/0fIxyOAtv7yuNoDnCwcw3A__small/img/he-9U4-JcRGQdUbEGDytByJa9vU=/fit-in/200x150/filters:strip_icc()/pic8598031.jpg",
-  "editeur": "Subverti"
+  "editeur": "Subverti",
+  "photos": [
+   {
+    "src": "img/jeux/symbiose-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/symbiose-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "t-i-m-e-stories",
@@ -6001,7 +6446,21 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/vAkmq2hlwjLThP3MMrUE6Q__small/img/bEwT2kMHQvAXdR9jYz0ebE2PeVs=/fit-in/200x150/filters:strip_icc()/pic8897949.jpg",
-  "editeur": "Scorpion Masqué"
+  "editeur": "Scorpion Masqué",
+  "photos": [
+   {
+    "src": "img/jeux/tag-team-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/tag-team-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/tag-team-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "terraforming-mars",
@@ -6038,7 +6497,21 @@
    "sf"
   ],
   "img_mini": "https://cf.geekdo-images.com/mKTW70r0zUW0HF3YdUp7mA__small/img/AfAT8dRZv0QfMMkdRGulskBr6m0=/fit-in/200x150/filters:strip_icc()/pic3481967.jpg",
-  "editeur": "Intrafin Games"
+  "editeur": "Intrafin Games",
+  "photos": [
+   {
+    "src": "img/jeux/terraforming-mars-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/terraforming-mars-6.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/terraforming-mars-4.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "the-crew-la-quete-de-la-planete-nine",
@@ -6302,7 +6775,21 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__small/img/2Gft8rEmdaQW1YJX5DyPX0uWyoM=/fit-in/200x150/filters:strip_icc()/pic8589750.jpg",
-  "editeur": "Repos Production"
+  "editeur": "Repos Production",
+  "photos": [
+   {
+    "src": "img/jeux/toy-battle-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/toy-battle-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/toy-battle-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "trek-12",
@@ -6334,7 +6821,17 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/ijeyBr4Z1TWHP7tQEbcPtQ__small/img/e56Zvt_EMTzJSmUHG9b5GX0V9Yw=/fit-in/200x150/filters:strip_icc()/pic5649188.jpg",
-  "editeur": "Lumberjacks Studio"
+  "editeur": "Lumberjacks Studio",
+  "photos": [
+   {
+    "src": "img/jeux/trek-12-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/trek-12-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "tres-fute",
@@ -6366,7 +6863,25 @@
    "abstrait"
   ],
   "img_mini": "https://cf.geekdo-images.com/fNxsMDa4Ss5xe2_cxNSKyw__small/img/B_tHS7shT7VQ0rkdlOjCsygSE_k=/fit-in/200x150/filters:strip_icc()/pic4136365.jpg",
-  "editeur": "Schmidt Spiele"
+  "editeur": "Schmidt Spiele",
+  "photos": [
+   {
+    "src": "img/jeux/tres-fute-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/tres-fute-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/tres-fute-7.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/tres-fute-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "trio",
@@ -6451,7 +6966,17 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/Rb_Iz2wCd64wSlB5Ju5GPQ__small/img/GxAuaM2yLSuFxL70jsFBSwt6720=/fit-in/200x150/filters:strip_icc()/pic8331743.jpg",
-  "editeur": "Pixie Games"
+  "editeur": "Pixie Games",
+  "photos": [
+   {
+    "src": "img/jeux/ttmc-tu-te-mets-combien-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/ttmc-tu-te-mets-combien-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "two-rooms-and-a-boom",
@@ -6744,7 +7269,25 @@
    "licence"
   ],
   "img_mini": "https://cf.geekdo-images.com/mrxk7aKgWx25hGTQMgbqqw__small/img/i46TbzgAcQ8vmAhDI_H05d_o2uo=/fit-in/200x150/filters:strip_icc()/pic5242441.jpg",
-  "editeur": "Ravensburger AG, Wonder Forge"
+  "editeur": "Ravensburger AG, Wonder Forge",
+  "photos": [
+   {
+    "src": "img/jeux/villainous-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/villainous-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/villainous-7.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/villainous-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "visite-royale",
@@ -6814,7 +7357,7 @@
   ],
   "resume": "Tu hérites d'un petit vignoble en Toscane et tu le développes : planter, vendanger, presser, vieillir et vendre ton vin.",
   "tour": "L'année suit les saisons : au printemps on choisit l'ordre de réveil, puis en été et en hiver on place ses ouvriers pour planter des vignes, construire, recevoir des visiteurs, vendanger, presser le raisin et remplir des commandes de vin. Le vin vieillit d'année en année dans la cave. Premier à 20 points.",
-  "img_boite": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__original/img/cGg9S0AH41VxczdybvFsb81AKWw=/0x0/filters:format(jpeg)/pic2619743.jpg",
+  "img_boite": "img/jeux/viticulture-boite.jpg",
   "bgg_id": 128621,
   "poids": 2.95,
   "mecaniques": [
@@ -6823,8 +7366,22 @@
   "univers": [
    "nature"
   ],
-  "img_mini": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__small/img/udscIXtuApQ6rFYHjfAM5zMKfFs=/fit-in/200x150/filters:strip_icc()/pic2619743.jpg",
-  "editeur": ""
+  "img_mini": "img/jeux/viticulture-boite.jpg",
+  "editeur": "",
+  "photos": [
+   {
+    "src": "img/jeux/viticulture-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/viticulture-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/viticulture-4.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "welcome-to-the-moon",
@@ -6953,6 +7510,24 @@
    "sf"
   ],
   "img_mini": "https://cf.geekdo-images.com/NvE9BcCiYXhYT2iV61C6kA__small/img/_AyGGL7XIk3fuC6czOG5LN1G6ik=/fit-in/200x150/filters:strip_icc()/pic8855575.jpg",
-  "editeur": "PlayPunk"
+  "editeur": "PlayPunk",
+  "photos": [
+   {
+    "src": "img/jeux/zenith-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/zenith-5.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/zenith-6.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/zenith-7.jpg",
+    "credit": ""
+   }
+  ]
  }
 ]
