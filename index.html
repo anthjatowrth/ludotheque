@@ -107,6 +107,8 @@ dialog::backdrop{background:rgba(36,30,28,.55)}
 .pics img{aspect-ratio:4/3;width:100%;object-fit:cover;display:block;background:#fff}
 .pics .ph{aspect-ratio:4/3;height:auto;font-size:40px}
 .pics figcaption{font-size:12px;color:var(--text-muted);padding:6px 10px}
+.pics.solo{grid-template-columns:minmax(0,260px);justify-content:center}
+.pics.solo img{aspect-ratio:1/1;object-fit:contain}
 .body{padding:18px 20px 32px}
 .body h2{font-size:28px;line-height:1.15;letter-spacing:-.01em}
 .facts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
@@ -217,7 +219,7 @@ footer a{color:inherit}
     <div class="empty" id="empty" hidden>Aucun jeu ne correspond. Essaie un autre mot ou retire un filtre.</div>
   </main>
 
-  <footer>Données de jeu : <a href="https://boardgamegeek.com" target="_blank" rel="noopener">BoardGameGeek</a>. Images : leurs auteurs respectifs.</footer>
+  <footer>Images et données de jeu : <a href="https://boardgamegeek.com" target="_blank" rel="noopener">Powered by BGG</a>. Images : leurs auteurs respectifs.</footer>
 </div>
 
 <dialog id="dlg" aria-label="Fiche du jeu"><div id="sheet"></div></dialog>
@@ -270,7 +272,7 @@ const fmtP = g => { if(!g.joueurs) return null; const [a,b]=g.joueurs; if(b>=30)
 const fmtD = g => { if(!g.duree) return null; const [a,b]=g.duree; if(a>=120&&a%60===0&&b%60===0) return a===b?`${a/60} h`:`${a/60} à ${b/60} h`; return a===b?`${a} min`:`${a} à ${b} min`; };
 const color = id => { let h=0; for(const c of id) h=(h*31+c.charCodeAt(0))>>>0; return COLORS[h%COLORS.length]; };
 const ph = g => `<div class="ph" style="background:${color(g.id)}">${esc(g.titre.replace(/^(le|la|les|l'|the)\s*/i,"").charAt(0).toUpperCase())}</div>`;
-const thumb = g => g.img_boite ? `<img src="${esc(g.img_boite)}" alt="" loading="lazy">` : ph(g);
+const thumb = g => (g.img_mini||g.img_boite) ? `<img src="${esc(g.img_mini||g.img_boite)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ph(g);
 const poidsCat = p => p==null ? null : p<1.7 ? "simple" : p<=2.6 ? "moyen" : "costaud";
 const dureeCat = g => !g.duree ? null : g.duree[1]<=30 ? "rapide" : g.duree[1]<=60 ? "moyenne" : "longue";
 const fits = (g,n) => g.joueurs && g.joueurs[0]<=n && (n>=8 ? g.joueurs[1]>=8 : g.joueurs[1]>=n);
@@ -314,10 +316,10 @@ function openGame(id, push=true){
   const facts = [fmtP(g)&&"👥 "+fmtP(g), fmtD(g)&&"⏱ "+fmtD(g), g.age&&"🎂 dès "+g.age+" ans", poidsCat(g.poids)&&DIFF_FACT[poidsCat(g.poids)]].filter(Boolean);
   const kw = (k,list,dict,cls) => list&&list.length?`<div class="kw">${list.map(v=>`<button class="${cls}" onclick="pickKw('${k}','${v}')">${esc(dict[v]||v)}</button>`).join("")}</div>`:"";
   const tags = THEMES.filter(t=>hasTheme(g,t.id));
-  const pic = (src,cap) => `<figure>${src?`<img src="${esc(src)}" alt="${esc(cap+" : "+g.titre)}" loading="lazy">`:ph(g)}<figcaption>${cap}</figcaption></figure>`;
+  const pic = (src,cap) => `<figure>${src?`<img src="${esc(src)}" alt="${esc(cap+" : "+g.titre)}" loading="lazy" referrerpolicy="no-referrer">`:ph(g)}<figcaption>${cap}</figcaption></figure>`;
   $("#sheet").innerHTML = `
     <div class="close"><button type="button" aria-label="Fermer" onclick="closeGame()">×</button></div>
-    <div class="pics">${pic(g.img_boite,"La boîte")}${pic(g.img_jeu,"En place")}</div>
+    <div class="pics${g.img_jeu?"":" solo"}">${pic(g.img_boite,"La boîte")}${g.img_jeu?pic(g.img_jeu,"En place"):""}</div>
     <div class="body">
       <h2>${esc(g.titre)}</h2>
       ${facts.length?`<div class="facts">${facts.map(f=>`<span class="fact">${f}</span>`).join("")}</div>`:""}
