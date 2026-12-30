@@ -1,0 +1,1 @@
+splendor-marvel https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/Splendor_Marvel_03-1536x1024.webp cannot identify image file <_io.BytesIO object at 0x7f8205346ac0>

@@ -353,5 +353,75 @@
   "fichier": "img/jeux/sky-team-1.jpg",
   "jeu": "sky-team",
   "credit": "Le Scorpion Masqué"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/image-converter/2025/11/JAIPUR_MES.webp": {
+  "fichier": "img/jeux/jaipur-1.jpg",
+  "jeu": "jaipur",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/image-converter/2025/11/JAIPUR_left_MES.webp": {
+  "fichier": "img/jeux/jaipur-2.jpg",
+  "jeu": "jaipur",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/06-4-1024x681.jpg": {
+  "fichier": "img/jeux/jaipur-3.jpg",
+  "jeu": "jaipur",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/05-3-1024x683.jpg": {
+  "fichier": "img/jeux/jaipur-4.jpg",
+  "jeu": "jaipur",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/04-2-1024x681.jpg": {
+  "fichier": "img/jeux/jaipur-5.jpg",
+  "jeu": "jaipur",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/03-3-1024x683.jpg": {
+  "fichier": "img/jeux/jaipur-6.jpg",
+  "jeu": "jaipur",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/image-converter/2025/11/21119_Unbox-Now-Top-Down-Photography_Jamiaca_Final-1536x640.webp": {
+  "fichier": "img/jeux/jamaica-1.jpg",
+  "jeu": "jamaica",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/image-converter/2025/11/s02-1536x1022.webp": {
+  "fichier": "img/jeux/jamaica-2.jpg",
+  "jeu": "jamaica",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/06-1024x683.jpg": {
+  "fichier": "img/jeux/jamaica-3.jpg",
+  "jeu": "jamaica",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/02-1024x683.jpg": {
+  "fichier": "img/jeux/jamaica-4.jpg",
+  "jeu": "jamaica",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/07-1024x683.jpg": {
+  "fichier": "img/jeux/jamaica-5.jpg",
+  "jeu": "jamaica",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/MES2.png": {
+  "fichier": "img/jeux/splendor-marvel-1.jpg",
+  "jeu": "splendor-marvel",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/image-converter/2025/11/SCTS01FR_ECLATE_cmjn_080316.webp": {
+  "fichier": "img/jeux/t-i-m-e-stories-1.jpg",
+  "jeu": "t-i-m-e-stories",
+  "credit": "Space Cowboys"
+ },
+ "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/TS_Base_Preview-1024x1024.jpg": {
+  "fichier": "img/jeux/t-i-m-e-stories-2.jpg",
+  "jeu": "t-i-m-e-stories",
+  "credit": "Space Cowboys"
  }
 }
