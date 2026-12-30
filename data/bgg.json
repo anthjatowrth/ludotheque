@@ -1,0 +1,6151 @@
+{
+ "50-missions": {
+  "bgg_id": 246761,
+  "type": "boardgame",
+  "nom": "Cahoots",
+  "noms": [
+   "Cahoots",
+   "50 Missions",
+   "Misión Cumplida",
+   "Tippi Toppi",
+   "Wszystko albo nic",
+   "Кахут",
+   "カフーツ",
+   "카훗"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/HbDx3mCSSnO6XIRhwV3uLg__original/img/2R-FEy1aoczi1skm6wVWc0YFyD0=/0x0/filters:format(jpeg)/pic3989425.jpg",
+  "miniature": "https://cf.geekdo-images.com/HbDx3mCSSnO6XIRhwV3uLg__small/img/ychKq_7420t0peZAtT5JggPHyuk=/fit-in/200x150/filters:strip_icc()/pic3989425.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 1.1,
+  "votes": 4289,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "6-qui-surprend": {
+  "bgg_id": 268586,
+  "type": "boardgame",
+  "nom": "6 nimmt! 25 Jahre",
+  "noms": [
+   "6 nimmt! 25 Jahre",
+   "6 bere! 25 let",
+   "6 Nimmt 25 Years ستة باليد",
+   "6 qui prend +",
+   "6 qui Surprend",
+   "6. bierze! (wydanie jubileuszowe)",
+   "Pega em 6!: 25 Anos",
+   "Toma 6! 25 Aniversario.",
+   "Vigyáz(z) 6!",
+   "Корова 006. Юбилейное издание",
+   "誰是牛頭王 25週年版",
+   "젝스 님트! 25주년"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/DFeZsC973xdZ1CKUzmjAUw__original/img/Tq8bVKV-ihLPfFPpf8FjfTpXiZk=/0x0/filters:format(jpeg)/pic4496538.jpg",
+  "miniature": "https://cf.geekdo-images.com/DFeZsC973xdZ1CKUzmjAUw__small/img/TTIPiPwQpowcHjYMxtk920ZwR3c=/fit-in/200x150/filters:strip_icc()/pic4496538.jpg",
+  "joueurs": [
+   2,
+   10
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "poids": 1.21,
+  "votes": 3578,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "7-wonders-duel": {
+  "bgg_id": 173346,
+  "type": "boardgame",
+  "nom": "7 Wonders Duel",
+  "noms": [
+   "7 Wonders Duel",
+   "7 Csoda Párbaj",
+   "7 Cudów Świata: Pojedynek",
+   "7 Divů světa: Duel",
+   "7 Чудес: Дуэль",
+   "7 สิ่งมหัศจรรย์ ดวล",
+   "7 원더스 대결",
+   "لعبة مبارزة العجائب السبعة",
+   "七大奇蹟 對決",
+   "七大奇迹:对决",
+   "七大奇迹：对决",
+   "七大对决",
+   "世界の七不思議:デュエル"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__original/img/Ju836WNSaW7Mab9Vjq2TJ_FqhWQ=/0x0/filters:format(jpeg)/pic2576399.jpg",
+  "miniature": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__small/img/gV1-ckZSIC-dCxxpq1Y7GmPITzQ=/fit-in/200x150/filters:strip_icc()/pic2576399.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 2.23,
+  "votes": 112031,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "a-fake-artist-goes-to-new-york": {
+  "bgg_id": 135779,
+  "type": "boardgame",
+  "nom": "A Fake Artist Goes to New York",
+  "noms": [
+   "A Fake Artist Goes to New York",
+   "Egy imposztor New Yorkban",
+   "Ese Geijutsuka New York e Iku",
+   "Un imbroglione a New York",
+   "エセ芸術家ニューヨークへ行く",
+   "가짜 예술가 뉴욕에 가다"
+  ],
+  "annee": 2011,
+  "image": "https://cf.geekdo-images.com/5Q5YHxJeVp6PAhfv5Ct0-g__original/img/yRNioltDOtjrTRXa0HHoTTCWNf8=/0x0/filters:format(png)/pic3678404.png",
+  "miniature": "https://cf.geekdo-images.com/5Q5YHxJeVp6PAhfv5Ct0-g__small/img/nqo8xhGEWnqXYDEvYcVpBpABBI4=/fit-in/200x150/filters:strip_icc()/pic3678404.png",
+  "joueurs": [
+   5,
+   10
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.09,
+  "votes": 11105,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "abyss": {
+  "bgg_id": 155987,
+  "type": "boardgame",
+  "nom": "Abyss",
+  "noms": [
+   "Abyss",
+   "Ambis",
+   "Безодня"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/O9nPs9wrCghDF4izqFtoGQ__original/img/rStAIe-Q4IjeOhxlkg1SAinMbcY=/0x0/filters:format(jpeg)/pic1965255.jpg",
+  "miniature": "https://cf.geekdo-images.com/O9nPs9wrCghDF4izqFtoGQ__small/img/v2bPSjIYCfD7ekFGQswrRLwkonY=/fit-in/200x150/filters:strip_icc()/pic1965255.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 14,
+  "poids": 2.32,
+  "votes": 17178,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 32564,
+    "nom": "Abyss",
+    "annee": 2002,
+    "votes": 6
+   }
+  ]
+ },
+ "aftermath": {
+  "bgg_id": 281946,
+  "type": "boardgame",
+  "nom": "Aftermath",
+  "noms": [
+   "Aftermath",
+   "Aftermath: Le Cataclysme",
+   "Azután",
+   "Kolonie",
+   "Tras la caída",
+   "Отголоски",
+   "劫后余鼠"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/v5FE5VZ6CV7N5zUk1IRXQg__original/img/BJShPvT6lQsbP23jYDEuYFQehzw=/0x0/filters:format(jpeg)/pic4781087.jpg",
+  "miniature": "https://cf.geekdo-images.com/v5FE5VZ6CV7N5zUk1IRXQg__small/img/r3wI53cGFf_oukNdARc88Z_sIl0=/fit-in/200x150/filters:strip_icc()/pic4781087.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "poids": 2.89,
+  "votes": 2187,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 13738,
+    "nom": "Aftermath",
+    "annee": 2005,
+    "votes": 7
+   }
+  ]
+ },
+ "agricola": {
+  "bgg_id": 31260,
+  "type": "boardgame",
+  "nom": "Agricola",
+  "noms": [
+   "Agricola",
+   "Агрикола",
+   "アグリコラ",
+   "农场主",
+   "農家樂",
+   "아그리콜라"
+  ],
+  "annee": 2007,
+  "image": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__original/img/V37KuMJlCzpxAilzN39BzeLvc9Q=/0x0/filters:format(jpeg)/pic1899157.jpg",
+  "miniature": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__small/img/TpNF65wCIb1n3EGW18eJJ3MlRMo=/fit-in/200x150/filters:strip_icc()/pic1899157.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   150
+  ],
+  "age": 12,
+  "poids": 3.64,
+  "votes": 77682,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "alice-is-missing": null,
+ "alma-mater": {
+  "bgg_id": 299960,
+  "type": "boardgame",
+  "nom": "Alma Mater",
+  "noms": [
+   "Alma Mater",
+   "アルマ・マータ ～我らが母校～",
+   "盛譽學院",
+   "알마마터"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/TYaY5oUlCIOCwDYJkjgKWg__original/img/HJD7_FeLkRx9BDSsFYp8GTC3jsM=/0x0/filters:format(jpeg)/pic5199243.jpg",
+  "miniature": "https://cf.geekdo-images.com/TYaY5oUlCIOCwDYJkjgKWg__small/img/bj66Z9SfSDy3futFwlY-HAJM1fo=/fit-in/200x150/filters:strip_icc()/pic5199243.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   150
+  ],
+  "age": 12,
+  "poids": 3.75,
+  "votes": 3637,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "ark-nova": {
+  "bgg_id": 342942,
+  "type": "boardgame",
+  "nom": "Ark Nova",
+  "noms": [
+   "Ark Nova",
+   "Archa Nova",
+   "Arche Nova",
+   "Новий ковчег",
+   "นาวาสรรพสัตว์",
+   "アーク・ノヴァ 新たなる方舟",
+   "方舟动物园",
+   "方舟動物園",
+   "아크 노바"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__original/img/g4S18szTdrXCdIwVKzMKrZrYAcM=/0x0/filters:format(jpeg)/pic6293412.jpg",
+  "miniature": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__small/img/4KuHNTWSMPf8vTNDKSRMMI3oOv8=/fit-in/200x150/filters:strip_icc()/pic6293412.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   90,
+   150
+  ],
+  "age": 14,
+  "poids": 3.8,
+  "votes": 64787,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "azul": {
+  "bgg_id": 230802,
+  "type": "boardgame",
+  "nom": "Azul",
+  "noms": [
+   "Azul",
+   "Azul Mini",
+   "Azul Міні",
+   "アズール",
+   "アズール ミニ",
+   "花磚物語",
+   "아줄",
+   "아줄 미니"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png",
+  "miniature": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__small/img/ccsXKrdGJw-YSClWwzVUwk5Nh9Y=/fit-in/200x150/filters:strip_icc()/pic6973671.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 8,
+  "poids": 1.77,
+  "votes": 113030,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "betrayal-at-house-on-the-hill": {
+  "bgg_id": 10547,
+  "type": "boardgame",
+  "nom": "Betrayal at House on the Hill",
+  "noms": [
+   "Betrayal at House on the Hill",
+   "山中小屋"
+  ],
+  "annee": 2004,
+  "image": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__original/img/7R6yYk8A2eUMmSDaxGjae5SceGI=/0x0/filters:format(png)/pic5146864.png",
+  "miniature": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__small/img/EDOmDbRhLy4za2PHkJ5IbhNxZmk=/fit-in/200x150/filters:strip_icc()/pic5146864.png",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 12,
+  "poids": 2.4,
+  "votes": 50642,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "blanc-manger-coco": {
+  "bgg_id": 193328,
+  "type": "boardgame",
+  "nom": "Blanc-Manger Coco",
+  "noms": [
+   "Blanc-Manger Coco",
+   "Coco Papagei",
+   "Coco Rido",
+   "Loco Coco Nuts"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/5KCW7TmROAa0zHrtCWyUWw__original/img/ZGQMXIKTF1uJdtJI3MhwqysiyGk=/0x0/filters:format(jpeg)/pic4614123.jpg",
+  "miniature": "https://cf.geekdo-images.com/5KCW7TmROAa0zHrtCWyUWw__small/img/bQb9tWmOnsV-7R5BBgyrEj64XmI=/fit-in/200x150/filters:strip_icc()/pic4614123.jpg",
+  "joueurs": [
+   3,
+   12
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 16,
+  "poids": 1.04,
+  "votes": 785,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 267832,
+    "nom": "Blanc-Manger Coco 2: Le déluge",
+    "annee": 2017,
+    "votes": 109
+   },
+   {
+    "bgg_id": 331948,
+    "nom": "Blanc-Manger Coco 3: La petite gâterie",
+    "annee": 2018,
+    "votes": 20
+   },
+   {
+    "bgg_id": 436204,
+    "nom": "Blanc Manger Coco DUO: Plaisir à deux",
+    "annee": 2025,
+    "votes": 6
+   }
+  ]
+ },
+ "bomb-busters": {
+  "bgg_id": 413246,
+  "type": "boardgame",
+  "nom": "Bomb Busters",
+  "noms": [
+   "Bomb Busters",
+   "Bomb Busters: Οι Σπεσιαλίστες",
+   "Bombairtók",
+   "Brigada Bombastică",
+   "Caza Bombas",
+   "Jedeme bomby!",
+   "Pazi, bomba!",
+   "Бомбастери",
+   "Это бомба!",
+   "ボムバスターズ",
+   "炸弹克星",
+   "炸彈剋星",
+   "봄버스터즈"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__original/img/2uApg8IOYjNVSzbUIwJUa-Z8eL8=/0x0/filters:format(png)/pic8303080.png",
+  "miniature": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__small/img/8wfQelnNsbXCykJWMjD8UAjhleU=/fit-in/200x150/filters:strip_icc()/pic8303080.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 2.01,
+  "votes": 17441,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "brazil-imperial": {
+  "bgg_id": 249277,
+  "type": "boardgame",
+  "nom": "Brazil: Imperial",
+  "noms": [
+   "Brazil: Imperial",
+   "Brazil: Birodalom",
+   "Brazil: Świt Imperium",
+   "Бразилия",
+   "ブラジル帝国",
+   "巴西帝國",
+   "브라질: 임페리얼"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/KuiDNcMdWaeDe5_-rISFRQ__original/img/lLQh6xW5n-SW9LNNMiSloEh3XUM=/0x0/filters:format(jpeg)/pic6222695.jpg",
+  "miniature": "https://cf.geekdo-images.com/KuiDNcMdWaeDe5_-rISFRQ__small/img/Mfht3Q1IcjyVG8A2fdDBP--MWf8=/fit-in/200x150/filters:strip_icc()/pic6222695.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   100,
+   100
+  ],
+  "age": 14,
+  "poids": 3.02,
+  "votes": 4055,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 365738,
+    "nom": "Brazil: Imperial – Autômato",
+    "annee": 2022,
+    "votes": 94
+   }
+  ]
+ },
+ "canvas": {
+  "bgg_id": 290236,
+  "type": "boardgame",
+  "nom": "Canvas",
+  "noms": [
+   "Canvas",
+   "Canvas: Deluxe Edition",
+   "Canvas: Festői vásznak",
+   "Canvas: Foundations",
+   "Kanvas",
+   "Живопис",
+   "Холст",
+   "แคนวาส",
+   "キャンバス",
+   "忘憂繪卷",
+   "流画溢彩",
+   "캔버스"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__original/img/jiORb05QSdRMi-eo1Vi_3wjUSWU=/0x0/filters:format(jpeg)/pic7125372.jpg",
+  "miniature": "https://cf.geekdo-images.com/kXJLvPqcDF7Id5KRejhnuQ__small/img/5kQGDC3kYmvil7dU8uT-o0sZiEo=/fit-in/200x150/filters:strip_icc()/pic7125372.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 1.73,
+  "votes": 17193,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 81703,
+    "nom": "Canvas",
+    "annee": 2010,
+    "votes": 4
+   }
+  ]
+ },
+ "carcassonne": {
+  "bgg_id": 822,
+  "type": "boardgame",
+  "nom": "Carcassonne",
+  "noms": [
+   "Carcassonne",
+   "Carcassonne da viaggio",
+   "Carcassonne de voyage",
+   "Carcassonne Jubilee Edition",
+   "Carcassonne: Plus",
+   "Carcassonne: Reiseditie",
+   "Domínio de Carcassonne",
+   "Reise-Carcassonne",
+   "Travel Carcassonne",
+   "Τα Κάστρα του Μυστρά",
+   "Каркасон",
+   "Каркасон",
+   "Каркассон",
+   "Средневековье",
+   "קרקסון",
+   "كاركاسون",
+   "คาร์คาซอนน์",
+   "カルカソンヌ",
+   "カルカソンヌ21",
+   "カルカソンヌＪ",
+   "卡卡頌",
+   "卡卡颂",
+   "카르카손"
+  ],
+  "annee": 2000,
+  "image": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__original/img/bP18m_PYjyFOv1IBGgMOteQUneA=/0x0/filters:format(jpeg)/pic8621446.jpg",
+  "miniature": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__small/img/oEEslN-EGqh82sNI6Aj4_MFXYg0=/fit-in/200x150/filters:strip_icc()/pic8621446.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 7,
+  "poids": 1.88,
+  "votes": 143085,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "carro-combo": {
+  "bgg_id": 243430,
+  "type": "boardgame",
+  "nom": "Dealt!",
+  "noms": [
+   "Dealt!",
+   "Carro Combo",
+   "Cartes sur table",
+   "Combo Breaker",
+   "Combo Up",
+   "ComboUp",
+   "Geruite Rij-tjes",
+   "Krass Kariert",
+   "シリメツレツ",
+   "數字連擊",
+   "크라스 카리어트"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/VQvEmtoFrOrjgF18yfh9Lw__original/img/lXbEsAQqO1WdO2UF_D6WhBc8yZg=/0x0/filters:format(png)/pic5518213.png",
+  "miniature": "https://cf.geekdo-images.com/VQvEmtoFrOrjgF18yfh9Lw__small/img/5DPm6BDeLC1pzgL98vDy9ReUGBs=/fit-in/200x150/filters:strip_icc()/pic5518213.png",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 1.43,
+  "votes": 1995,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "cartographers": {
+  "bgg_id": 263918,
+  "type": "boardgame",
+  "nom": "Cartographers",
+  "noms": [
+   "Cartographers",
+   "Cartografii: O poveste în universul \"Roll Player\"",
+   "Cartógrafos",
+   "Cartógrafos: Um Conto de Roll Player",
+   "Cartógrafos: Un Relato de Roll Player",
+   "Cartographers: A Roll Player Tale",
+   "Cartographers: Ambientato nel mondo di Roll Player",
+   "Cartographers: Een Roll Playing Verhaal",
+   "Cartographers: Une épopée dans l'univers de Roll Player",
+   "Doodle Realms",
+   "Kartografi",
+   "Kartografové",
+   "Kartografowie",
+   "Kartografowie: Opowieść ze świata Roll Player",
+   "Kartográfusok",
+   "Der Kartograph: Ein Spiel im Roll Player Universum",
+   "Kuzey Kaşifleri",
+   "Ο Χαρτογράφος: Η Ιστορία Ενός Εξερευνητή",
+   "Картографи",
+   "Картографы",
+   "カートグラファー",
+   "王国制图师",
+   "王國製圖師",
+   "지도 제작자들"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/GifbnAmsA4lfEcDkeaC9VA__original/img/YzJORdIDNza8kmrY6KEU_h2p2Wo=/0x0/filters:format(png)/pic4397932.png",
+  "miniature": "https://cf.geekdo-images.com/GifbnAmsA4lfEcDkeaC9VA__small/img/TTxZzwbna07hMcPQ0xaFtT10egE=/fit-in/200x150/filters:strip_icc()/pic4397932.png",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 10,
+  "poids": 1.89,
+  "votes": 37612,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "cerbere": {
+  "bgg_id": 256918,
+  "type": "boardgame",
+  "nom": "Cerberus",
+  "noms": [
+   "Cerberus",
+   "Cerber",
+   "Cerbère",
+   "Cerbero",
+   "Цербер"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/ABZviyGtdvSexTS3l1Q6cA__original/img/Yo24SiXhbm5wY00JJILHtaH6iwg=/0x0/filters:format(png)/pic4244549.png",
+  "miniature": "https://cf.geekdo-images.com/ABZviyGtdvSexTS3l1Q6cA__small/img/DnW03G2_pqOgoA76-YWQB87x_GA=/fit-in/200x150/filters:strip_icc()/pic4244549.png",
+  "joueurs": [
+   3,
+   7
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 10,
+  "poids": 1.74,
+  "votes": 1555,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "chateau-combo": {
+  "bgg_id": 416851,
+  "type": "boardgame",
+  "nom": "Castle Combo",
+  "noms": [
+   "Castle Combo",
+   "Castle Combo: Η Μεγάλη Γιορτή",
+   "Château Combo",
+   "Hradní devatero",
+   "Kale Kombo",
+   "Királyi kombó",
+   "Zamak Kombo",
+   "Zamek Kombo",
+   "Замок де Комбо",
+   "คอมโบ คนปราสาท",
+   "キャッスルコンボ",
+   "城堡嘉年华",
+   "캐슬 콤보"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__original/img/XtVFdYXLAxdGOjQOGCkrms-hLUU=/0x0/filters:format(png)/pic8250341.png",
+  "miniature": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__small/img/DnptKBxT6l_W2B3jGXdnEDEkDM0=/fit-in/200x150/filters:strip_icc()/pic8250341.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   10,
+   25
+  ],
+  "age": 10,
+  "poids": 1.74,
+  "votes": 17939,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "citadelles": {
+  "bgg_id": 478,
+  "type": "boardgame",
+  "nom": "Citadels",
+  "noms": [
+   "Citadels",
+   "Cidadelas clássico",
+   "Citadelă",
+   "Citadela",
+   "Citadele",
+   "Citadeles",
+   "Citadelės",
+   "Citadella",
+   "Citadelles",
+   "Citadels Classic",
+   "Ciudadelas",
+   "Ciudadelas Clásico",
+   "Cytadela",
+   "Dej (دژ)",
+   "Machiavelli",
+   "Ohne Furcht und Adel",
+   "Ohne Furcht und Adel inkl. der Erweiterung Die dunklen Lande",
+   "Spletke",
+   "Spletke: Citadele & Temno Mesto",
+   "Tsitadell",
+   "Καστροπολιτείες",
+   "Πατρίκιοι και Πληβείοι",
+   "Цитадели",
+   "Цитаделі",
+   "מצודות",
+   "ศึกสร้างเมือง",
+   "あやつり人形",
+   "あやつり人形 クラシック",
+   "富饒之城",
+   "富饶之城",
+   "荣耀之城：经典版",
+   "시타델"
+  ],
+  "annee": 2000,
+  "image": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__original/img/ochY5pK4sq4vtzkka0OPRwsGLOE=/0x0/filters:format(jpeg)/pic3239104.jpg",
+  "miniature": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__small/img/lxwVwqIO1RkDyyykSDFnpmwbgyI=/fit-in/200x150/filters:strip_icc()/pic3239104.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   20,
+   60
+  ],
+  "age": 10,
+  "poids": 2.05,
+  "votes": 57735,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 205398,
+    "nom": "Citadels",
+    "annee": 2016,
+    "votes": 18046
+   }
+  ]
+ },
+ "codex-naturalis": {
+  "bgg_id": 314503,
+  "type": "boardgame",
+  "nom": "Codex Naturalis",
+  "noms": [
+   "Codex Naturalis",
+   "Codis Naturalis",
+   "Кодекс природы",
+   "ماتیکان",
+   "自然法則",
+   "코덱스"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/0I7U0tz-RgpIFWWco5FKLA__original/img/BeNJf5TlpTDS56qdhL1lpjiyMmc=/0x0/filters:format(png)/pic5612161.png",
+  "miniature": "https://cf.geekdo-images.com/0I7U0tz-RgpIFWWco5FKLA__small/img/idWdk9oQtUtvE7G_WwWUa7qoYNE=/fit-in/200x150/filters:strip_icc()/pic5612161.png",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 7,
+  "poids": 1.76,
+  "votes": 6883,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "comanautes": {
+  "bgg_id": 256883,
+  "type": "boardgame",
+  "nom": "Comanauts",
+  "noms": [
+   "Comanauts",
+   "Comanautas",
+   "Comanautes",
+   "Komanauten",
+   "Команавты",
+   "코마너츠: 무의식 여행자"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/MyjNjZCe6nuYUMAsd8d-LA__original/img/-2Z5_yc99AaJrfmRCMLkRlhO1tk=/0x0/filters:format(jpeg)/pic4230768.jpg",
+  "miniature": "https://cf.geekdo-images.com/MyjNjZCe6nuYUMAsd8d-LA__small/img/PE48t5D7ohXIOV5zIywEQyFJ9T8=/fit-in/200x150/filters:strip_icc()/pic4230768.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   120
+  ],
+  "age": 14,
+  "poids": 2.68,
+  "votes": 857,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "concept": {
+  "bgg_id": 147151,
+  "type": "boardgame",
+  "nom": "Concept",
+  "noms": [
+   "Concept",
+   "Concept Χωρίς λόγια",
+   "Koncept",
+   "Концепт",
+   "Концепт",
+   "コンセプト",
+   "語破天機",
+   "콘셉트"
+  ],
+  "annee": 2013,
+  "image": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__original/img/vbR7Wrdlq4fPcwUE1Ck9CowlJHY=/0x0/filters:format(jpeg)/pic4991925.jpg",
+  "miniature": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__small/img/1MmGQvJVNw8TA7eWAJ8oIK-ZENc=/fit-in/200x150/filters:strip_icc()/pic4991925.jpg",
+  "joueurs": [
+   4,
+   12
+  ],
+  "duree": [
+   40,
+   40
+  ],
+  "age": 10,
+  "poids": 1.37,
+  "votes": 22686,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "convoi-express": {
+  "bgg_id": 317311,
+  "type": "boardgame",
+  "nom": "Switch & Signal",
+  "noms": [
+   "Switch & Signal",
+   "Convoi Express",
+   "Zwrotnice i Semafory",
+   "Паровозы и Семафоры"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/yRliFmp8SCRMxKVR8cApJg__original/img/FFiYzKYdfS7CfgEt3aYD7IaADgk=/0x0/filters:format(jpeg)/pic6630215.jpg",
+  "miniature": "https://cf.geekdo-images.com/yRliFmp8SCRMxKVR8cApJg__small/img/2G-SpqNWmlyMby7xDybCOo-pAB0=/fit-in/200x150/filters:strip_icc()/pic6630215.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "poids": 2.09,
+  "votes": 2104,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "cryptide": {
+  "bgg_id": 246784,
+  "type": "boardgame",
+  "nom": "Cryptid",
+  "noms": [
+   "Cryptid",
+   "Cryptide",
+   "Kryptyda",
+   "Криптид",
+   "クリプティッド",
+   "詭影尋蹤"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__original/img/QenUCVaFRry4-wlimHmeLn226Bo=/0x0/filters:format(jpeg)/pic4037705.jpg",
+  "miniature": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__small/img/ZFL0o-lhnuWE21Sa9YS8qi8ayGU=/fit-in/200x150/filters:strip_icc()/pic4037705.jpg",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   30,
+   50
+  ],
+  "age": 10,
+  "poids": 2.27,
+  "votes": 17824,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "daimyo-la-renaissance-de-l-empire": {
+  "bgg_id": 237145,
+  "type": "boardgame",
+  "nom": "Daimyo: Rebirth of the Empire",
+  "noms": [
+   "Daimyo: Rebirth of the Empire",
+   "Daimyo: El Renacer del Imperio",
+   "Daimyo: La Renaissance de l'Empire",
+   "Daimyo: Odrodzenie Imperium",
+   "Daimyo: Renascimento Do Império",
+   "Daimyo: Trümmer der aufgehenden Sonne"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/lN-cUNC9pnhifBGUnn53xw__original/img/90sxIzNQXYs-O3KdPICwnRrbmVw=/0x0/filters:format(jpeg)/pic6101593.jpg",
+  "miniature": "https://cf.geekdo-images.com/lN-cUNC9pnhifBGUnn53xw__small/img/dqtxwECQx_mNq5SIrKjWKSq8-O8=/fit-in/200x150/filters:strip_icc()/pic6101593.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "poids": 3.23,
+  "votes": 982,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "dany": {
+  "bgg_id": 265381,
+  "type": "boardgame",
+  "nom": "DANY",
+  "noms": [
+   "DANY",
+   "Дани",
+   "Діма",
+   "Дэни",
+   "達尼的次人格"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/15ZfT3y5Wndrg7Cxp8BAYg__original/img/szRj8CG3d7bnafbV-DL9xnr6-NY=/0x0/filters:format(jpeg)/pic4465422.jpg",
+  "miniature": "https://cf.geekdo-images.com/15ZfT3y5Wndrg7Cxp8BAYg__small/img/kJTC0OB3o0_4WwrTPCIFuycpULw=/fit-in/200x150/filters:strip_icc()/pic4465422.jpg",
+  "joueurs": [
+   3,
+   8
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 16,
+  "poids": 1.21,
+  "votes": 976,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "daydream": {
+  "bgg_id": 433283,
+  "type": "boardgame",
+  "nom": "Daydream",
+  "noms": [
+   "Daydream",
+   "Zasnění",
+   "데이드림"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/pd3lkFX2HSjDWAQV9OlpPw__original/img/6ZoD4Ps_P9wIWtRQX2xApugz_1E=/0x0/filters:format(jpeg)/pic8572999.jpg",
+  "miniature": "https://cf.geekdo-images.com/pd3lkFX2HSjDWAQV9OlpPw__small/img/w3zEt-1J9SR9R5LTGYSF3z_Q2i8=/fit-in/200x150/filters:strip_icc()/pic8572999.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   15,
+   30
+  ],
+  "age": 8,
+  "poids": 1.58,
+  "votes": 745,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "dead-of-winter-a-la-croisee-des-chemins": {
+  "bgg_id": 150376,
+  "type": "boardgame",
+  "nom": "Dead of Winter: A Crossroads Game",
+  "noms": [
+   "Dead of Winter: A Crossroads Game",
+   "Dead of Winter: A la croisée des chemins",
+   "Dead of Winter: Edizione Italiana",
+   "Dead of Winter: Um Jogo de Encruzilhadas",
+   "Dead of Winter: Un Juego de Encrucijadas",
+   "Holtak tele: Válaszúton",
+   "Martwa Zima: Gra Rozdroży",
+   "Winter der Toten: Ein Spiel mit dem Schicksal",
+   "Zima Mrtvých: Cesty Osudu",
+   "Зима Мерців: Гра перехресть",
+   "Мёртвый Сезон: Перекрёстки",
+   "เหมันต์มรณะ",
+   "デッド・オブ・ウィンター",
+   "死亡寒冬",
+   "데드 오브 윈터: 크로스로드 게임"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__original/img/NjrnSg1aeia8I4eETDU3I1Br7a8=/0x0/filters:format(jpeg)/pic3016500.jpg",
+  "miniature": "https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__small/img/foFGN8KwmN8BaYNpolq0HcMba4M=/fit-in/200x150/filters:strip_icc()/pic3016500.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 13,
+  "poids": 3.01,
+  "votes": 49367,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "deep-blue": {
+  "bgg_id": 283649,
+  "type": "boardgame",
+  "nom": "Deep Blue",
+  "noms": [
+   "Deep Blue",
+   "ディープ・ブルー"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/mdXQ2BjAbUPnAB3jRuK4rw__original/img/5MF-GUWvP__YP5DmErrRq6Sl8u4=/0x0/filters:format(png)/pic4822910.png",
+  "miniature": "https://cf.geekdo-images.com/mdXQ2BjAbUPnAB3jRuK4rw__small/img/czqJeS57idmoDBO7rXryoXkY6Uc=/fit-in/200x150/filters:strip_icc()/pic4822910.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "poids": 1.93,
+  "votes": 1762,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "delit-de-facies": null,
+ "detective-a-modern-crime-board-game": {
+  "bgg_id": 223321,
+  "type": "boardgame",
+  "nom": "Detective: A Modern Crime Board Game",
+  "noms": [
+   "Detective: A Modern Crime Board Game",
+   "Detective: Ein Krimi-Brettspiel",
+   "Detective: O Jogo da Investigação Moderna",
+   "Detective: sulla scena del crimine",
+   "Détective: un jeu d'enquête moderne",
+   "Detective: Un juego de investigación moderno",
+   "Detektiv: Po stopách zločinu",
+   "Detektyw: Kryminalna gra planszowa",
+   "Детектив",
+   "Детектив. Сучасне розслідування",
+   "探案实录",
+   "디텍티브: 모던 크라임 보드 게임"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/wJphcoCCYScWCNkE32D_hw__original/img/qSYnPWdXgggfxYvT03Oa32zSrh0=/0x0/filters:format(jpeg)/pic5756205.jpg",
+  "miniature": "https://cf.geekdo-images.com/wJphcoCCYScWCNkE32D_hw__small/img/9FV7H95C0vPv_y60nitZVlMTTgc=/fit-in/200x150/filters:strip_icc()/pic5756205.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   120,
+   180
+  ],
+  "age": 16,
+  "poids": 2.74,
+  "votes": 11641,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 264005,
+    "nom": "Detective:  L.A. Crimes",
+    "annee": 2019,
+    "votes": 1299
+   },
+   {
+    "bgg_id": 293531,
+    "nom": "Detective: A Modern Crime Board Game – Season One",
+    "annee": 2020,
+    "votes": 1385
+   },
+   {
+    "bgg_id": 262328,
+    "nom": "Detective: A Modern Crime Board Game – Case 6: Suburbia",
+    "annee": 2018,
+    "votes": 429
+   }
+  ]
+ },
+ "detective-club": {
+  "bgg_id": 256788,
+  "type": "boardgame",
+  "nom": "Detective Club",
+  "noms": [
+   "Detective Club",
+   "Clube Detective",
+   "Detektív Klub",
+   "Klub detektivů",
+   "Klub Detektywów",
+   "Детектив Клуб",
+   "Клуб Детектив",
+   "ชมรมยอดนักสืบ",
+   "妙語偵探社",
+   "探偵クラブ",
+   "탐정들: 추리클럽"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/Fy-jrkPaNbPEOV8414pKqw__original/img/A1DG5nsO42tyfoDvNaG9PLBtcXs=/0x0/filters:format(jpeg)/pic4783811.jpg",
+  "miniature": "https://cf.geekdo-images.com/Fy-jrkPaNbPEOV8414pKqw__small/img/QADFRTNGx45dtrGDh5hWvyi2z3M=/fit-in/200x150/filters:strip_icc()/pic4783811.jpg",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "poids": 1.23,
+  "votes": 5061,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "dice-theme-park": {
+  "bgg_id": 311725,
+  "type": "boardgame",
+  "nom": "Dice Theme Park",
+  "noms": [
+   "Dice Theme Park"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/f-ayXeVk4snrTKfUwoZyig__original/img/CBk9mex-uxtu16WtLhqSH0cQTKc=/0x0/filters:format(jpeg)/pic5480434.jpg",
+  "miniature": "https://cf.geekdo-images.com/f-ayXeVk4snrTKfUwoZyig__small/img/-TOLapifHCPr0GulTHNdGH5YSis=/fit-in/200x150/filters:strip_icc()/pic5480434.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   75,
+   90
+  ],
+  "age": 14,
+  "poids": 3.06,
+  "votes": 988,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "dice-throne-marvel-black-panther-captain-marvel-black-widow-doctor-strange": {
+  "bgg_id": 418801,
+  "type": "boardgame",
+  "nom": "Marvel Dice Throne: Captain Marvel v. Black Panther v. Doctor Strange v. Black Widow",
+  "noms": [
+   "Marvel Dice Throne: Captain Marvel v. Black Panther v. Doctor Strange v. Black Widow",
+   "Marvel Dice Throne: Capitana Marvel, Black Panther, Dr Strange, Viuda Negra",
+   "Marvel Dice Throne: Czarna Pantera, Kapitan Marvel, Czarna Wdowa, Doktor Strange"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/YfmaHoELS6vpc0E-ceoCJw__original/img/q7Cy1mEWln5nzz5w-C2ObS4Oc3M=/0x0/filters:format(jpeg)/pic8136250.jpg",
+  "miniature": "https://cf.geekdo-images.com/YfmaHoELS6vpc0E-ceoCJw__small/img/qMEJcwpecL8RCSCmXZQh1-QX2yw=/fit-in/200x150/filters:strip_icc()/pic8136250.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 8,
+  "poids": 2.62,
+  "votes": 264,
+  "confiance": "probable",
+  "autres": []
+ },
+ "dice-throne-marvel-scarlet-witch-thor-loki-spider-man": {
+  "bgg_id": 360153,
+  "type": "boardgame",
+  "nom": "Marvel Dice Throne: Scarlet Witch v. Thor v. Loki v. Spider-Man",
+  "noms": [
+   "Marvel Dice Throne: Scarlet Witch v. Thor v. Loki v. Spider-Man"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/y7tqtzOjrzoP4-M3Tb4v2w__original/img/AVFhrBbSZjD9nWn1ToNsHBLrqDk=/0x0/filters:format(jpeg)/pic6937962.jpg",
+  "miniature": "https://cf.geekdo-images.com/y7tqtzOjrzoP4-M3Tb4v2w__small/img/wluY2ZNI5lST9S_yV7VPk-dRlhA=/fit-in/200x150/filters:strip_icc()/pic6937962.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 0,
+  "poids": 2.43,
+  "votes": 1934,
+  "confiance": "probable",
+  "autres": []
+ },
+ "dice-throne-saison-1-moine-vs-paladin": {
+  "bgg_id": 322562,
+  "type": "boardgame",
+  "nom": "Dice Throne: Season One ReRolled – Monk v. Paladin",
+  "noms": [
+   "Dice Throne: Season One ReRolled – Monk v. Paladin",
+   "Dice Throne: Moine vs Paladin",
+   "Dice Throne: Saison 1 Remasterisée – Moine vs Paladin",
+   "Dice Throne: Season One ReRolled – Kampfmönch v. Paladin",
+   "Dice Throne: Starcie 2 – Mnich vs Paladyn",
+   "Dice Throne: Temporada 1 Rerolled – Monje v Paladin",
+   "Трон кубов: Первый сезон Перезагрузка – Монах vs Паладин",
+   "다이스 쓰론: 수도승 vs 성기사"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/FKxLKWq66W3eBUjKCFUkQw__original/img/Vwh4Ki5I2FAMgR0gVIOkJalghSI=/0x0/filters:format(png)/pic9731313.png",
+  "miniature": "https://cf.geekdo-images.com/FKxLKWq66W3eBUjKCFUkQw__small/img/rXy-oj0zetdwf_pzWXmyP-krmks=/fit-in/200x150/filters:strip_icc()/pic9731313.png",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 8,
+  "poids": 2.0,
+  "votes": 1185,
+  "confiance": "probable",
+  "autres": []
+ },
+ "dig-your-way-out": {
+  "bgg_id": 266504,
+  "type": "boardgame",
+  "nom": "Dig Your Way Out",
+  "noms": [
+   "Dig Your Way Out",
+   "Graaf je Vrij",
+   "Grab' dich Frei",
+   "Útěk z vězení",
+   "掘地出笼"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/m8RjZOpdSRKCaiZkf7_w2g__original/img/V2yWPI3cdRnuknA3I2O_kgVMYcM=/0x0/filters:format(jpeg)/pic5194214.jpg",
+  "miniature": "https://cf.geekdo-images.com/m8RjZOpdSRKCaiZkf7_w2g__small/img/eG96Tx3i4L0Q8JD3JRHxtMRAoCU=/fit-in/200x150/filters:strip_icc()/pic5194214.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   40,
+   45
+  ],
+  "age": 14,
+  "poids": 2.08,
+  "votes": 1475,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "dix": {
+  "bgg_id": 335609,
+  "type": "boardgame",
+  "nom": "TEN",
+  "noms": [
+   "TEN",
+   "DIX",
+   "Ten, czyli dycha",
+   "텐텐텐"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__original/img/nJV7yhQ49Y0AxSoq3Z0ML3ZFg8Y=/0x0/filters:format(png)/pic6109559.png",
+  "miniature": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__small/img/pDsxBxqBHtML4GYSskmpGJ4qp3o=/fit-in/200x150/filters:strip_icc()/pic6109559.png",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   15,
+   30
+  ],
+  "age": 10,
+  "poids": 1.45,
+  "votes": 3839,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 154299,
+    "nom": "200",
+    "annee": 0,
+    "votes": 10
+   }
+  ]
+ },
+ "dj-set": {
+  "bgg_id": 456055,
+  "type": "boardgame",
+  "nom": "DJ Set",
+  "noms": [
+   "DJ Set",
+   "Soundcheck"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/QVL5l0IUjRSxZUpic7xUaA__original/img/tHJCpKnr6C3nN3_HFrqdyJYbWCw=/0x0/filters:format(jpeg)/pic9585224.jpg",
+  "miniature": "https://cf.geekdo-images.com/QVL5l0IUjRSxZUpic7xUaA__small/img/6IWWPZfTjiPXZ2LLumcu5Q8v4vY=/fit-in/200x150/filters:strip_icc()/pic9585224.jpg",
+  "joueurs": [
+   3,
+   16
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 12,
+  "poids": 1.0,
+  "votes": 253,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "dominion": {
+  "bgg_id": 36218,
+  "type": "boardgame",
+  "nom": "Dominion",
+  "noms": [
+   "Dominion",
+   "Dominion: Basisspiel",
+   "Dominion: In naam van de koning",
+   "Dominion: Rozdarte Królestwo",
+   "Dominion: Tweede Editie",
+   "Dominion: Valtakunta",
+   "Dominion: Ο κυρίαρχος",
+   "Доминион",
+   "ドミニオン",
+   "皇舆争霸",
+   "도미니언"
+  ],
+  "annee": 2008,
+  "image": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__original/img/96COuakNiLRrjDLc1sM4Zxsw4WE=/0x0/filters:format(jpeg)/pic394356.jpg",
+  "miniature": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__small/img/B2u2ghwlmI_qsUtCwuvcbnBcIqU=/fit-in/200x150/filters:strip_icc()/pic394356.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 13,
+  "poids": 2.34,
+  "votes": 98111,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 64777,
+    "nom": "Dominion",
+    "annee": 2004,
+    "votes": 78
+   }
+  ]
+ },
+ "duck-cover": {
+  "bgg_id": 422019,
+  "type": "boardgame",
+  "nom": "Duck & Cover",
+  "noms": [
+   "Duck & Cover",
+   "Gumikacsák",
+   "Kvák & žbluňk",
+   "덕 & 커버"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/u6FSdD7Whz3YO0D4R96jKQ__original/img/fW93d24U5Rknba53QIlryN2rCbc=/0x0/filters:format(png)/pic8403387.png",
+  "miniature": "https://cf.geekdo-images.com/u6FSdD7Whz3YO0D4R96jKQ__small/img/81ye49Leb_0w7UvEBSLX5daaUEI=/fit-in/200x150/filters:strip_icc()/pic8403387.png",
+  "joueurs": [
+   2,
+   7
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 8,
+  "poids": 1.04,
+  "votes": 2572,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "enigma": {
+  "bgg_id": 1294,
+  "type": "boardgame",
+  "nom": "Clue",
+  "noms": [
+   "Clue",
+   "Clue Nostalgia Edition",
+   "Clue Signature Collection",
+   "Clue: Alfred Hitchcock Edition",
+   "Clue: Brooklyn Nine-Nine",
+   "Clue: Chilling Adventures of Sabrina",
+   "Clue: Giant Deluxe Edition",
+   "Clue: Juicy Couture",
+   "Clue: Murder at the Winery",
+   "Clue: Scooby-Doo! Where Are You?",
+   "Clue: The Classic Edition",
+   "Clue: The Simpsons",
+   "Cluedo",
+   "Cluedo Barcelona Edition",
+   "Cluedo Nostalgia Edition",
+   "Cluedo Premium Collection",
+   "Cluedo Signature Collection",
+   "Cluedo: Asterix und die Normannen",
+   "Cluedo: Bilbao Edition",
+   "Cluedo: Chi Ha Mangiato I Sofficini?",
+   "Cluedo: Detectives op reis!",
+   "Cluedo: Downton Abbey",
+   "Cluedo: Dracula",
+   "Cluedo: Edición Sevilla",
+   "Cluedo: El gran juego de detectives",
+   "Cluedo: English Heritage",
+   "Cluedo: FC Barcelona",
+   "Cluedo: Feyenoord Rotterdam",
+   "Cluedo: Le Bristol Paris",
+   "Cluedo: le jeu des grands détectives",
+   "Cluedo: Les Catacombes de Paris",
+   "Cluedo: Louvre",
+   "Cluedo: Meurtre au Louvre",
+   "Cluedo: Miss Fisher's Murder Mysteries Edition",
+   "Cluedo: München Edition",
+   "Cluedo: Sherlock Edition",
+   "Cluedo: The Mary Rose Edition",
+   "Cluedo: The Simpsons",
+   "Cluedo: The Tank Museum",
+   "Cluedo: The World of David Walliams",
+   "Cluedo: Velika detektivska igra",
+   "Cluedo: VfL Wolfsburg",
+   "Cluedo: Wien Edition",
+   "Cluedo: Μυστήριο στην Έπαυλη",
+   "Cluedo: Φόνος στην έπαυλη Τυδόρ",
+   "Cluedo?",
+   "Detective",
+   "O Detective Amador",
+   "Detectives",
+   "Detektyw",
+   "Detetive",
+   "Detetive: Os Simpsons",
+   "Enigma",
+   "The Golden Girls Clue",
+   "House of Psychotic Women Mystery Game",
+   "Inchiesta Aperta",
+   "Mayk Hammer",
+   "A Night at the Lizzie Borden House",
+   "Original Cluedo?",
+   "Sospecha",
+   "Wer ist Meisterdetektiv?",
+   "Коломбо: Классическая детективная игра",
+   "הרמז",
+   "클루"
+  ],
+  "annee": 1949,
+  "image": "https://cf.geekdo-images.com/wNcbhLJGGjakYjjm1gV_kQ__original/img/Ji1MKh8gogtczoDecOi5D5yo9hQ=/0x0/filters:format(png)/pic7563466.png",
+  "miniature": "https://cf.geekdo-images.com/wNcbhLJGGjakYjjm1gV_kQ__small/img/yaeAeMVffkAZEjgYs0DvT4Zk2z0=/fit-in/200x150/filters:strip_icc()/pic7563466.png",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "poids": 1.64,
+  "votes": 23023,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 127312,
+    "nom": "Enigma",
+    "annee": 2012,
+    "votes": 970
+   },
+   {
+    "bgg_id": 285570,
+    "nom": "Decipher",
+    "annee": 2020,
+    "votes": 262
+   },
+   {
+    "bgg_id": 9607,
+    "nom": "Enigma",
+    "annee": 1988,
+    "votes": 56
+   }
+  ]
+ },
+ "enquetes-a-los-angeles": {
+  "bgg_id": 218074,
+  "type": "boardgame",
+  "nom": "Detective: City of Angels",
+  "noms": [
+   "Detective: City of Angels",
+   "City of Angels",
+   "Detective: Ciudad de Ángeles",
+   "Detektiv: Město andělů",
+   "Detektyw. Miasto Aniołów",
+   "Enquêtes à Los Angeles",
+   "Детектив: Тайны Города ангелов",
+   "罪案疑云：天使之城",
+   "디텍티브: 천사들의 도시"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/xWdK1lL-2ZTdzBZGYjjqkw__original/img/952nbRCH-EE0TtcMD_Cpol0tRXQ=/0x0/filters:format(jpeg)/pic3469246.jpg",
+  "miniature": "https://cf.geekdo-images.com/xWdK1lL-2ZTdzBZGYjjqkw__small/img/wl_YxOhd-S6QbpyHAQZGhV109rw=/fit-in/200x150/filters:strip_icc()/pic3469246.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   150
+  ],
+  "age": 14,
+  "poids": 2.35,
+  "votes": 3696,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "escape-tales-the-awakening": {
+  "bgg_id": 253214,
+  "type": "boardgame",
+  "nom": "Escape Tales: The Awakening",
+  "noms": [
+   "Escape Tales: The Awakening",
+   "Escape Tales: El Despertar",
+   "Escape Tales: Het Ritueel",
+   "Escape Tales: Il Risveglio",
+   "Escape Tales: O Despertar",
+   "Escape Tales: Rytuał przebudzenia",
+   "Únikové příběhy: Procitnutí",
+   "Клаустрофобия: Пробуждение",
+   "이스케이프 테일즈: 어웨이크닝"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/EaijNcf2ENk7n7IOmCm6EA__original/img/jS9_6knUc_3jdBRUXylVmKDsQB8=/0x0/filters:format(jpeg)/pic4263295.jpg",
+  "miniature": "https://cf.geekdo-images.com/EaijNcf2ENk7n7IOmCm6EA__small/img/4PatQS7BRJo3gfK6C51nlhjjjDQ=/fit-in/200x150/filters:strip_icc()/pic4263295.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   180,
+   360
+  ],
+  "age": 16,
+  "poids": 2.16,
+  "votes": 2951,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "esquisse-8-joueurs": null,
+ "exploding-kittens-party-pack": {
+  "bgg_id": 256804,
+  "type": "boardgame",
+  "nom": "Exploding Kittens: Party Pack",
+  "noms": [
+   "Exploding Kittens: Party Pack",
+   "Eksplodujące Kotki: Imprezka",
+   "Exploding Kittens Party Pack Editie",
+   "Exploding Kittens: Édition Festive",
+   "Exploding Kittens: Para a Galera",
+   "Robbanó cicák: Partipakk",
+   "Výbušná koťátka: Párty karty",
+   "Výbušná koťátka: Párty karty",
+   "Вибухові кошенята: Паті-пак",
+   "เหมียวระเบิดปาร์ตี้แพ็ค",
+   "爆炸貓：狂歡派對包"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/TTsbFSWQjf6ALCmct9Q02g__original/img/X5tRRwzB7DK-hkna5VocAS6Kx0w=/0x0/filters:format(png)/pic5940391.png",
+  "miniature": "https://cf.geekdo-images.com/TTsbFSWQjf6ALCmct9Q02g__small/img/A7iYWe-75YPppgCss4YelSjrPQs=/fit-in/200x150/filters:strip_icc()/pic5940391.png",
+  "joueurs": [
+   2,
+   10
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 7,
+  "poids": 1.06,
+  "votes": 3145,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "fantasy-realms": {
+  "bgg_id": 223040,
+  "type": "boardgame",
+  "nom": "Fantasy Realms",
+  "noms": [
+   "Fantasy Realms",
+   "Fantastische Reiche",
+   "Fantastyczne światy",
+   "Mesebeli Birodalmak",
+   "Tajuplné říše",
+   "Волшебные королевства",
+   "Казкові Краї",
+   "ファンタジー・レルムズ",
+   "幻想國度",
+   "판타지 왕국"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__original/img/kaYIVoFZkbWe0z80bvcqJdFCNlo=/0x0/filters:format(jpeg)/pic6177962.jpg",
+  "miniature": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__small/img/XoD3fXgApfY7-dfYyFeE6FVkbfY=/fit-in/200x150/filters:strip_icc()/pic6177962.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 14,
+  "poids": 1.83,
+  "votes": 19078,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "fiesta-de-los-muertos": {
+  "bgg_id": 285253,
+  "type": "boardgame",
+  "nom": "Fiesta de los Muertos",
+  "noms": [
+   "Fiesta de los Muertos",
+   "Карнавал на мъртвите",
+   "Фиеста: Карнавал мёртвых",
+   "亡靈盛宴",
+   "亡靈盛會",
+   "피에스타"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/cbcG9UP9T430LZqV3aVVEg__original/img/Ya4qle3r-Sr2ZV3RS0tyPwpLcf4=/0x0/filters:format(png)/pic4868417.png",
+  "miniature": "https://cf.geekdo-images.com/cbcG9UP9T430LZqV3aVVEg__small/img/HOOZx_4zpZCajwEsEJ43GLEmkBk=/fit-in/200x150/filters:strip_icc()/pic4868417.png",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 12,
+  "poids": 1.09,
+  "votes": 1962,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "five-tribes": {
+  "bgg_id": 167309,
+  "type": "boardgameexpansion",
+  "nom": "Five Tribes: Dhenim",
+  "noms": [
+   "Five Tribes: Dhenim"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/iUTsaD_zQ95lkATsoSjiHQ__original/img/jJ02nE1YTcf9fh1ycRnJAImf8QU=/0x0/filters:format(jpeg)/pic2262914.jpg",
+  "miniature": "https://cf.geekdo-images.com/iUTsaD_zQ95lkATsoSjiHQ__small/img/eGsLXsIqAaa9rUHdJ99gX07kzTw=/fit-in/200x150/filters:strip_icc()/pic2262914.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   40,
+   80
+  ],
+  "age": 13,
+  "poids": 2.17,
+  "votes": 615,
+  "confiance": "probable",
+  "autres": [
+   {
+    "bgg_id": 176234,
+    "nom": "Five Tribes: Wilwit",
+    "annee": 2015,
+    "votes": 391
+   },
+   {
+    "bgg_id": 157354,
+    "nom": "Five Tribes: The Djinns of Naqala",
+    "annee": 2014,
+    "votes": 46090
+   },
+   {
+    "bgg_id": 220551,
+    "nom": "Five Tribes: Galbells",
+    "annee": 2017,
+    "votes": 145
+   }
+  ]
+ },
+ "flip-7": {
+  "bgg_id": 420087,
+  "type": "boardgame",
+  "nom": "Flip 7",
+  "noms": [
+   "Flip 7",
+   "7连翻",
+   "Flip 7: Grinch",
+   "Flip 7: The Nightmare Before Christmas",
+   "Лови 7",
+   "שלוף 7",
+   "اقلب 7",
+   "フリップ７",
+   "七翻天",
+   "플립 7"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__original/img/hK6k-x_GYfooemrkkRuF0bTvKxE=/0x0/filters:format(jpeg)/pic8780246.jpg",
+  "miniature": "https://cf.geekdo-images.com/YrQxEB9Ef0kQorRApzG5vQ__small/img/_dNNsSelyw9qUEOIXBRt6PE_1us=/fit-in/200x150/filters:strip_icc()/pic8780246.jpg",
+  "joueurs": [
+   3,
+   18
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.04,
+  "votes": 28953,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "flotilla": {
+  "bgg_id": 275969,
+  "type": "boardgame",
+  "nom": "Flotilla",
+  "noms": [
+   "Flotilla"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/ldSFIyYArYU_iXHRnOF7iA__original/img/xCC6KPlFqBps5Z9UJuIJfZaWE74=/0x0/filters:format(jpeg)/pic4653762.jpg",
+  "miniature": "https://cf.geekdo-images.com/ldSFIyYArYU_iXHRnOF7iA__small/img/Uuhmrda91vHNrI0qVMZCEw6c5eQ=/fit-in/200x150/filters:strip_icc()/pic4653762.jpg",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   90,
+   150
+  ],
+  "age": 14,
+  "poids": 3.83,
+  "votes": 856,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 16287,
+    "nom": "Flotilla",
+    "annee": 2004,
+    "votes": 2
+   },
+   {
+    "bgg_id": 32956,
+    "nom": "Flotilla",
+    "annee": 1940,
+    "votes": 1
+   },
+   {
+    "bgg_id": 52658,
+    "nom": "Flotilla",
+    "annee": 1989,
+    "votes": 0
+   }
+  ]
+ },
+ "fog-of-love": {
+  "bgg_id": 175324,
+  "type": "boardgame",
+  "nom": "Fog of Love",
+  "noms": [
+   "Fog of Love",
+   "W oparach miłości",
+   "愛霧"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/FDOlU-KIv3iRKqHzC57-Qg__original/img/8QVHmUJv4t1bq_4mEiOQ6RHIXNM=/0x0/filters:format(jpeg)/pic6353234.jpg",
+  "miniature": "https://cf.geekdo-images.com/FDOlU-KIv3iRKqHzC57-Qg__small/img/mIpM0XTT_9GvRvCAPmXfRG-sGtw=/fit-in/200x150/filters:strip_icc()/pic6353234.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 17,
+  "poids": 2.25,
+  "votes": 8856,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "fort": {
+  "bgg_id": 296912,
+  "type": "boardgame",
+  "nom": "Fort",
+  "noms": [
+   "Fort",
+   "Erőd",
+   "Форт",
+   "捣蛋王国"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/hAsqLdANmtExR5Zi41v94Q__original/img/YSzUnMqcnTg-mSk8VEnBQaRRmJU=/0x0/filters:format(png)/pic5241325.png",
+  "miniature": "https://cf.geekdo-images.com/hAsqLdANmtExR5Zi41v94Q__small/img/YqmIsRVLpQqM-r5i1rsN91Q6fzg=/fit-in/200x150/filters:strip_icc()/pic5241325.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "poids": 2.44,
+  "votes": 12268,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "full-metal-planete": {
+  "bgg_id": 20,
+  "type": "boardgame",
+  "nom": "Full Metal Planète",
+  "noms": [
+   "Full Metal Planète"
+  ],
+  "annee": 1988,
+  "image": "https://cf.geekdo-images.com/X6ExuMeF_c5xjPQrbEo0Cw__original/img/LlXcdIPs6kgoOpArORy2ymYU02M=/0x0/filters:format(jpeg)/pic451783.jpg",
+  "miniature": "https://cf.geekdo-images.com/X6ExuMeF_c5xjPQrbEo0Cw__small/img/xRvm4g8LUnrq7CUB9esYyha_ZNA=/fit-in/200x150/filters:strip_icc()/pic451783.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "poids": 3.14,
+  "votes": 806,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "galaxy-trucker": {
+  "bgg_id": 31481,
+  "type": "boardgame",
+  "nom": "Galaxy Trucker",
+  "noms": [
+   "Galaxy Trucker",
+   "Ciężarówką przez Galaktykę",
+   "Galaxis Roncsderbi",
+   "Galaxy Trucker: Aventuras en el Espacio",
+   "Galaxy Trucker: Aventuri în spațiu",
+   "Космические дальнобойщики",
+   "銀河卡車司機"
+  ],
+  "annee": 2007,
+  "image": "https://cf.geekdo-images.com/gLFt1Kif5Cfag505_COYYw__original/img/5vUNCkVDoQpcTfmlhFzkS4e1EaQ=/0x0/filters:format(jpeg)/pic3926631.jpg",
+  "miniature": "https://cf.geekdo-images.com/gLFt1Kif5Cfag505_COYYw__small/img/WOW_QsRuV1KyP8dLjP0yH6TlpvU=/fit-in/200x150/filters:strip_icc()/pic3926631.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 10,
+  "poids": 2.33,
+  "votes": 36112,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "galerapagos": {
+  "bgg_id": 224272,
+  "type": "boardgame",
+  "nom": "Hellapagos",
+  "noms": [
+   "Hellapagos",
+   "Galèrapagos",
+   "Survivors of Hellapagos",
+   "Trosečníci",
+   "Οι Ναυαγοί",
+   "Гибелапагос",
+   "Пекельний Острів",
+   "РобинзонАда",
+   "ヘルパゴス"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/2OjDcY1_CIvjKT-kvyb9Lw__original/img/cx9mQfnLgYqYWmbquP4jRKYP20A=/0x0/filters:format(jpeg)/pic3484991.jpg",
+  "miniature": "https://cf.geekdo-images.com/2OjDcY1_CIvjKT-kvyb9Lw__small/img/eK4AY-YtrMfORTGUp44mSp6ves4=/fit-in/200x150/filters:strip_icc()/pic3484991.jpg",
+  "joueurs": [
+   3,
+   12
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.33,
+  "votes": 4332,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "glasgow": {
+  "bgg_id": 301716,
+  "type": "boardgame",
+  "nom": "Glasgow",
+  "noms": [
+   "Glasgow",
+   "グラスゴー"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/jf8tzy1AGz0hXF4_tre32A__original/img/-cPQmUylzHCkpMRh3FBDMrQbh4E=/0x0/filters:format(jpeg)/pic5413002.jpg",
+  "miniature": "https://cf.geekdo-images.com/jf8tzy1AGz0hXF4_tre32A__small/img/FnYsm9_z8Q2LwC-2ZpSGr_1zyKY=/fit-in/200x150/filters:strip_icc()/pic5413002.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 2.02,
+  "votes": 2505,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 224600,
+    "nom": "Glasgow",
+    "annee": 2016,
+    "votes": 3
+   }
+  ]
+ },
+ "gloomhaven": {
+  "bgg_id": 174430,
+  "type": "boardgame",
+  "nom": "Gloomhaven",
+  "noms": [
+   "Gloomhaven",
+   "Gloomhaven: Aventures à Havrenuit",
+   "Gloomhaven: Мрачная Гавань",
+   "Homályrév",
+   "グルームヘイヴン",
+   "幽港迷城",
+   "글룸헤이븐"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/sZYp_3BTDGjh2unaZfZmuA__original/img/7d-lj5Gd1e8PFnD97LYFah2c45M=/0x0/filters:format(jpeg)/pic2437871.jpg",
+  "miniature": "https://cf.geekdo-images.com/sZYp_3BTDGjh2unaZfZmuA__small/img/veqFeP4d_3zNhFc3GNBkV95rBEQ=/fit-in/200x150/filters:strip_icc()/pic2437871.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 14,
+  "poids": 3.92,
+  "votes": 68196,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "gods-love-dinosaurs": {
+  "bgg_id": 316622,
+  "type": "boardgame",
+  "nom": "Gods Love Dinosaurs",
+  "noms": [
+   "Gods Love Dinosaurs",
+   "Dinoparadijs",
+   "Ein Paradies für Dinosaurier",
+   "Paraíso dos Dinossauros",
+   "Динозавры: любимцы богов"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/0-D0fyKt7-_WzmuGGqN-Ag__original/img/m88IsXxkz--N2TXG2OHhQPlXnVw=/0x0/filters:format(png)/pic5585737.png",
+  "miniature": "https://cf.geekdo-images.com/0-D0fyKt7-_WzmuGGqN-Ag__small/img/LSXue4qRfjykYuTo_kVpFjZd4c8=/fit-in/200x150/filters:strip_icc()/pic5585737.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 10,
+  "poids": 2.26,
+  "votes": 1863,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "greenville-1989": {
+  "bgg_id": 265249,
+  "type": "boardgame",
+  "nom": "Greenville 1989",
+  "noms": [
+   "Greenville 1989"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/7pjsBh-zmj6Ut-Z46GXh9w__original/img/_RJBX5VgASkLPuA3SiFs3otDJgQ=/0x0/filters:format(jpeg)/pic4412089.jpg",
+  "miniature": "https://cf.geekdo-images.com/7pjsBh-zmj6Ut-Z46GXh9w__small/img/3wD3pzVi75ly0f4YbUzawdft57I=/fit-in/200x150/filters:strip_icc()/pic4412089.jpg",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   20,
+   45
+  ],
+  "age": 16,
+  "poids": 1.67,
+  "votes": 457,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "gutenberg": {
+  "bgg_id": 339958,
+  "type": "boardgame",
+  "nom": "Gutenberg",
+  "noms": [
+   "Gutenberg",
+   "구텐베르크: 활자의 혁명"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/bDUgQ1CfnrTniZytZ5UlQA__original/img/s7VbTdeob5YJVueIOWVn2gyJ90o=/0x0/filters:format(jpeg)/pic6618432.jpg",
+  "miniature": "https://cf.geekdo-images.com/bDUgQ1CfnrTniZytZ5UlQA__small/img/M1mWVYtIfyKxWFO8Pn4KH3aS1-c=/fit-in/200x150/filters:strip_icc()/pic6618432.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   120
+  ],
+  "age": 10,
+  "poids": 2.72,
+  "votes": 2909,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 294294,
+    "nom": "Letterpress",
+    "annee": 2020,
+    "votes": 344
+   }
+  ]
+ },
+ "happy-city": {
+  "bgg_id": 319793,
+  "type": "boardgame",
+  "nom": "Happy City",
+  "noms": [
+   "Happy City",
+   "Šťastné městečko",
+   "Szczęśliwice Wielkie",
+   "Город счастья",
+   "Місто щастя",
+   "彩虹小鎮",
+   "웰컴 투 행복특별시"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/LKCjDd_tqDPpUdCOM6i9Qg__original/img/ndgLsawgZd-9Y8933oU268V8y4Y=/0x0/filters:format(jpeg)/pic6256486.jpg",
+  "miniature": "https://cf.geekdo-images.com/LKCjDd_tqDPpUdCOM6i9Qg__small/img/Un5-NmBFbY3wo9IpUy-oNYoq1Qg=/fit-in/200x150/filters:strip_icc()/pic6256486.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 10,
+  "poids": 1.26,
+  "votes": 2931,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "harry-potter-bataille-a-poudlard": {
+  "bgg_id": 199042,
+  "type": "boardgame",
+  "nom": "Harry Potter: Hogwarts Battle",
+  "noms": [
+   "Harry Potter: Hogwarts Battle",
+   "Harry Potter: Bataille à Poudlard",
+   "Harry Potter: Batalha de Hogwarts",
+   "Harry Potter: Bătălia de la Hogwarts",
+   "Harry Potter: Boj o Bradavice",
+   "Harry Potter: Boj o Rokfort",
+   "Harry Potter: Kampf um Hogwarts",
+   "Harry Potter: Roxforti Csata",
+   "Гарри Поттер: Битва за Хогвартс"
+  ],
+  "annee": 2016,
+  "image": "https://cf.geekdo-images.com/ugYBvYxyWyx8_BqaFKZlGw__original/img/7ifajkbPyvyn8GUavbNOjWZbNYU=/0x0/filters:format(jpeg)/pic3518231.jpg",
+  "miniature": "https://cf.geekdo-images.com/ugYBvYxyWyx8_BqaFKZlGw__small/img/dMUeyEvlaSp_x0EoQBuCHfwFCtM=/fit-in/200x150/filters:strip_icc()/pic3518231.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 11,
+  "poids": 2.08,
+  "votes": 22576,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 216011,
+    "nom": "Harry Potter: Hogwarts Battle – Ally: The Dursleys",
+    "annee": 2016,
+    "votes": 165
+   },
+   {
+    "bgg_id": 304297,
+    "nom": "Harry Potter: Hogwarts Battle – The Charms and Potions Expansion",
+    "annee": 2020,
+    "votes": 1610
+   },
+   {
+    "bgg_id": 254192,
+    "nom": "Harry Potter: Hogwarts Battle – Defence Against the Dark Arts",
+    "annee": 2019,
+    "votes": 3052
+   }
+  ]
+ },
+ "hidden-leaders": {
+  "bgg_id": 320718,
+  "type": "boardgame",
+  "nom": "Hidden Leaders",
+  "noms": [
+   "Hidden Leaders",
+   "Dědicové trůnu",
+   "Heimliche Herrschaft",
+   "Ukryci liderzy",
+   "Vezércsel",
+   "Κρυφοί Ηγέτες",
+   "Таємні лідери",
+   "Тайные Лидеры",
+   "王权暗战",
+   "王權暗戰",
+   "히든 리더스"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__original/img/SP1CFuPlOKKOVtz66o1nKQwBS3o=/0x0/filters:format(jpeg)/pic5845169.jpg",
+  "miniature": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__small/img/3AcQZQ_MB1dJiQlQzcJMjDK637M=/fit-in/200x150/filters:strip_icc()/pic5845169.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "poids": 1.84,
+  "votes": 4230,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "hit": {
+  "bgg_id": 590,
+  "type": "boardgame",
+  "nom": "Mille Bornes",
+  "noms": [
+   "Mille Bornes",
+   "1000 Bornes",
+   "1000 Bornes",
+   "1000 HITOS",
+   "1000 Kilométer",
+   "1000 Kilometer",
+   "1000 Kilometers",
+   "1000 Kilómetros",
+   "1000 km",
+   "1000 km Mariokart",
+   "1000 KM: Juego de mesa",
+   "1000 Meilen",
+   "1000 Miles",
+   "1000 Millas",
+   "1000 Χιλιόμετρα",
+   "1000km Mariokart World",
+   "El As de la Carretera",
+   "Fast and Furious",
+   "Michael Schumacher Formel 1: Gib Gas!",
+   "Mil Kilómetros: Fun & Speed",
+   "Mil Millas",
+   "Mille Bornes Green",
+   "Mille Bornes Tintin",
+   "Mille Bornes: Sur un Plateau",
+   "Millemiglia",
+   "Routes du Monde",
+   "Ruta",
+   "La Ruta del Fantasma",
+   "Speed 1200km",
+   "Super Race: 1000 Kilometer",
+   "Super Race: Cars 2",
+   "Αγώνας: 1.000 χλμ.",
+   "ミール・ボーンズ"
+  ],
+  "annee": 1954,
+  "image": "https://cf.geekdo-images.com/kzLZY_DHTh-hBcqXP34a5w__original/img/v5fEmVXDcDomVNhd9O02bGsVskI=/0x0/filters:format(jpeg)/pic4330533.jpg",
+  "miniature": "https://cf.geekdo-images.com/kzLZY_DHTh-hBcqXP34a5w__small/img/82b4hCqE8tTLkwexnLrp3ubGU_c=/fit-in/200x150/filters:strip_icc()/pic4330533.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "poids": 1.25,
+  "votes": 9188,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 11749,
+    "nom": "My First Board Games",
+    "annee": 1995,
+    "votes": 14
+   },
+   {
+    "bgg_id": 39180,
+    "nom": "Wordquest",
+    "annee": 2009,
+    "votes": 209
+   },
+   {
+    "bgg_id": 2487,
+    "nom": "Why",
+    "annee": 1958,
+    "votes": 119
+   }
+  ]
+ },
+ "hit-extreme": {
+  "bgg_id": 435979,
+  "type": "boardgame",
+  "nom": "HIT! Extreme",
+  "noms": [
+   "HIT! Extreme",
+   "MEGA Abgestaubt!",
+   "Pelusas: Revolution"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/mCtomH-aFmtEvL0aVJ-7pQ__original/img/ccmax3aCqcMZiw98oZAX1EvGAxI=/0x0/filters:format(png)/pic8772408.png",
+  "miniature": "https://cf.geekdo-images.com/mCtomH-aFmtEvL0aVJ-7pQ__small/img/Hk51nQWkmPDsA5zx2_vVdVQIxKA=/fit-in/200x150/filters:strip_icc()/pic8772408.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "poids": 1.1,
+  "votes": 622,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "hula-hoo": {
+  "bgg_id": 328859,
+  "type": "boardgame",
+  "nom": "Hula-Hoo!",
+  "noms": [
+   "Hula-Hoo!",
+   "¡Hula-Hula!",
+   "Hula-hoppá!",
+   "Hula-Hula",
+   "フラフー！",
+   "呼拉大師",
+   "훌라 후!"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/M8nFMWiTY-8YEddJ3hFYzQ__original/img/YcuDkSJXzdeiE7IqmQ4UAuFQrVg=/0x0/filters:format(jpeg)/pic7524685.jpg",
+  "miniature": "https://cf.geekdo-images.com/M8nFMWiTY-8YEddJ3hFYzQ__small/img/x5JCZHfExQ_1DeEeQjFpCvpRHuw=/fit-in/200x150/filters:strip_icc()/pic7524685.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 8,
+  "poids": 1.14,
+  "votes": 491,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "humanity": {
+  "bgg_id": 379633,
+  "type": "boardgame",
+  "nom": "Humanity",
+  "noms": [
+   "Humanity",
+   "ヒューマニティ計画"
+  ],
+  "annee": 2023,
+  "image": "https://cf.geekdo-images.com/jhS92fbGyfajIZ_zPK9-rA__original/img/egJsTkmxK7zgVtZMVDmP5CE6Fj4=/0x0/filters:format(jpeg)/pic7682588.jpg",
+  "miniature": "https://cf.geekdo-images.com/jhS92fbGyfajIZ_zPK9-rA__small/img/bNocOwRTuluYcs_RQAugIws1MqI=/fit-in/200x150/filters:strip_icc()/pic7682588.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 14,
+  "poids": 2.6,
+  "votes": 349,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "iki": {
+  "bgg_id": 177478,
+  "type": "boardgame",
+  "nom": "IKI",
+  "noms": [
+   "IKI",
+   "IKI: Die Handwerker und Händler von Edo",
+   "IKI: El juego de los artesanos de Edo",
+   "IKI. Игра о мастерах эпохи Эдо",
+   "Ікі",
+   "江戶職人物語"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/ypE6HrTY1Xvpt1XCpKlMBw__original/img/G4-gFXe9tKgnkgJOFTVO2A-Wbm4=/0x0/filters:format(png)/pic5960068.png",
+  "miniature": "https://cf.geekdo-images.com/ypE6HrTY1Xvpt1XCpKlMBw__small/img/25aN_TPIrOU6S7_1V31lVwsr3iA=/fit-in/200x150/filters:strip_icc()/pic5960068.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "poids": 3.05,
+  "votes": 7121,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "isle-of-skye": {
+  "bgg_id": 176494,
+  "type": "boardgame",
+  "nom": "Isle of Skye: From Chieftain to King",
+  "noms": [
+   "Isle of Skye: From Chieftain to King",
+   "Insula Skye: De la Căpetenie la Rege",
+   "Isla de Skye: De Líder a Rey",
+   "Isle of Skye: Agli Albori del Regno",
+   "Isle of Skye: De Laird à Roi",
+   "Isle of Skye: De Líder a Rei",
+   "Isle of Skye: Vom Häuptling zum König",
+   "Isle of Skye: Ο Βασιλιάς της Σκωτίας",
+   "Ostrov Skye: Jak se náčelník stal králem",
+   "Skye",
+   "Skye szigete",
+   "Skye: Breng je eiland tot bloei",
+   "Wyspa Skye: Od Lairda do Króla",
+   "Остров скай: Из вождей в короли",
+   "アイル・オブ・スカイ:族長から王へ 日本語版",
+   "斯凱島"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/GCxsnITFBO1pNXiBYkq_qA__original/img/8uoTbz4B_M1GbT4N3vGN-bhZF2Q=/0x0/filters:format(jpeg)/pic2524838.jpg",
+  "miniature": "https://cf.geekdo-images.com/GCxsnITFBO1pNXiBYkq_qA__small/img/0BJUretj0lJj09f2JjDGrQzmakI=/fit-in/200x150/filters:strip_icc()/pic2524838.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   50
+  ],
+  "age": 8,
+  "poids": 2.26,
+  "votes": 27680,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 246646,
+    "nom": "Isle of Skye: Druids",
+    "annee": 2018,
+    "votes": 1101
+   },
+   {
+    "bgg_id": 369258,
+    "nom": "Isle of Skye: Big Box",
+    "annee": 2022,
+    "votes": 651
+   },
+   {
+    "bgg_id": 186067,
+    "nom": "Isle of Skye: From Chieftain to King – Brettspiel Adventskalender 2015 Promo Tiles",
+    "annee": 2015,
+    "votes": 144
+   }
+  ]
+ },
+ "it-s-a-wonderful-world": {
+  "bgg_id": 271324,
+  "type": "boardgame",
+  "nom": "It's a Wonderful World",
+  "noms": [
+   "It's a Wonderful World",
+   "É Um Maravilhoso Mundo",
+   "Nowy wspaniały świat",
+   "Svět divů",
+   "Egy szép új világ",
+   "Eine wundervolle Welt",
+   "Един прекрасен свят",
+   "Цей дивовижний світ",
+   "Этот безумный мир",
+   "สร้างโลกมหัศจรรย์",
+   "イッツアワンダフルワールド",
+   "美丽新世界",
+   "원더풀 월드"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/od4vDTdXGPSVc-kjLqM11w__original/img/sN8TnSkFGCzNM01b_drFxwYnqlM=/0x0/filters:format(jpeg)/pic4651175.jpg",
+  "miniature": "https://cf.geekdo-images.com/od4vDTdXGPSVc-kjLqM11w__small/img/T2ukKoCUNv2LMxg5GOlOb8WTzNI=/fit-in/200x150/filters:strip_icc()/pic4651175.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 14,
+  "poids": 2.32,
+  "votes": 24172,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "jaipur": {
+  "bgg_id": 54043,
+  "type": "boardgame",
+  "nom": "Jaipur",
+  "noms": [
+   "Jaipur",
+   "Джайпур",
+   "جايبور",
+   "ชัยปุระ",
+   "ジャイプル",
+   "齋普爾",
+   "자이푸르"
+  ],
+  "annee": 2009,
+  "image": "https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__original/img/zUnAdsgt4dCxvtoRDc_9DHbic0M=/0x0/filters:format(jpeg)/pic5100947.jpg",
+  "miniature": "https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__small/img/82vhODfpxIT03BzW4NkisJ5Unzs=/fit-in/200x150/filters:strip_icc()/pic5100947.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 1.46,
+  "votes": 59672,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "jamaica": {
+  "bgg_id": 28023,
+  "type": "boardgame",
+  "nom": "Jamaica",
+  "noms": [
+   "Jamaica",
+   "Jamajka",
+   "Ямайка",
+   "자메이카"
+  ],
+  "annee": 2007,
+  "image": "https://cf.geekdo-images.com/jZRfv3isrBG5waCzEx60Cw__original/img/aLqKSqw-RWyR4wyfFUywWMQXUTc=/0x0/filters:format(png)/pic6434838.png",
+  "miniature": "https://cf.geekdo-images.com/jZRfv3isrBG5waCzEx60Cw__small/img/6q5nirF5yn1d0qtjm2UEI5HV874=/fit-in/200x150/filters:strip_icc()/pic6434838.png",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 8,
+  "poids": 1.66,
+  "votes": 22711,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 89443,
+    "nom": "Jamaica",
+    "annee": 2006,
+    "votes": 25
+   }
+  ]
+ },
+ "k3": {
+  "bgg_id": 341931,
+  "type": "boardgame",
+  "nom": "K3",
+  "noms": [
+   "K3"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/5P_nF4GmvwqFYPIUW9PMPA__original/img/WPdtiKJ4syUT1TYIOxtZylaKXx4=/0x0/filters:format(png)/pic6279054.png",
+  "miniature": "https://cf.geekdo-images.com/5P_nF4GmvwqFYPIUW9PMPA__small/img/HWBbnp4DNE638d1gbsL_-XkYVUc=/fit-in/200x150/filters:strip_icc()/pic6279054.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.36,
+  "votes": 497,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "khora-l-apogee-d-un-empire": {
+  "bgg_id": 299684,
+  "type": "boardgame",
+  "nom": "Khôra: Rise of an Empire",
+  "noms": [
+   "Khôra: Rise of an Empire",
+   "KHÔRA: Ascensão de um Império",
+   "Khôra: Aufstieg eines Imperiums",
+   "Khôra: El Nacimiento de un Imperio",
+   "Khôra: L'apogée d'un empire",
+   "Khôra: Rozkwit Imperium",
+   "Khôra: Zlatý věk",
+   "Хора: Розквіт імперії",
+   "Хора: Становление империи",
+   "코라: 제국의 번성"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/Bo-JkTTZmznNwVPg9AMb5w__original/img/WDG19Q0xjPkotJH0fKsazlKZXSs=/0x0/filters:format(jpeg)/pic6078973.jpg",
+  "miniature": "https://cf.geekdo-images.com/Bo-JkTTZmznNwVPg9AMb5w__small/img/2v5fHaKMLng-tFw7cMl0WugkPJE=/fit-in/200x150/filters:strip_icc()/pic6078973.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   75,
+   75
+  ],
+  "age": 14,
+  "poids": 2.74,
+  "votes": 4980,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "king-of-tokyo-dark-edition": {
+  "bgg_id": 293141,
+  "type": "boardgame",
+  "nom": "King of Tokyo: Dark Edition",
+  "noms": [
+   "King of Tokyo: Dark Edition",
+   "King of Tokyo: Edición Oscura",
+   "Potwory w Tokio: Mroczna Edycja",
+   "Tokió királya: A pusztítás éjszakája",
+   "Повелитель Токио: Темное издание",
+   "ราชันแห่งโตเกียว Dark Edition",
+   "キング・オブ・トーキョー：ダークエディション",
+   "东京之王：暗黑无界"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/mTn-dbIPgdf-_l668UGi_g__original/img/XRQlT7QoF2oXrXxv_vlvoIRjd4U=/0x0/filters:format(jpeg)/pic5031257.jpg",
+  "miniature": "https://cf.geekdo-images.com/mTn-dbIPgdf-_l668UGi_g__small/img/yxdiI1ZfNRlXmO_GQr8dFqBnxIs=/fit-in/200x150/filters:strip_icc()/pic5031257.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "poids": 1.62,
+  "votes": 6251,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 343030,
+    "nom": "King of Tokyo: Dark Edition – Promo Cards for 2nd Edition",
+    "annee": 2021,
+    "votes": 13
+   },
+   {
+    "bgg_id": 318580,
+    "nom": "King of Tokyo: Dark Edition – Super Jump Goodie Card",
+    "annee": 2020,
+    "votes": 22
+   }
+  ]
+ },
+ "kitara": {
+  "bgg_id": 293267,
+  "type": "boardgame",
+  "nom": "Kitara",
+  "noms": [
+   "Kitara",
+   "Savana"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/zz0xdVm4LF627Tk7wMpaQw__original/img/QW2Rw7Dabm3bP90D2T6KVQasLq4=/0x0/filters:format(png)/pic5335779.png",
+  "miniature": "https://cf.geekdo-images.com/zz0xdVm4LF627Tk7wMpaQw__small/img/zm3XpxMI5XBgH7dYqzbYvkp-ihk=/fit-in/200x150/filters:strip_icc()/pic5335779.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   40,
+   40
+  ],
+  "age": 10,
+  "poids": 2.15,
+  "votes": 711,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "kosmopoli-t": {
+  "bgg_id": 297658,
+  "type": "boardgame",
+  "nom": "[kosmopoli:t]",
+  "noms": [
+   "[kosmopoli:t]",
+   "[космополит]",
+   "Kosmopolit",
+   "kosmopolit"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/YcwgMFTXc2Xm6uzz0sxEIQ__original/img/Tgvl0JDTK0v6Bdl5Fl1Z_yfuFxs=/0x0/filters:format(png)/pic5156649.png",
+  "miniature": "https://cf.geekdo-images.com/YcwgMFTXc2Xm6uzz0sxEIQ__small/img/wBMVH_E33_ukgGR0HekNOHZKixg=/fit-in/200x150/filters:strip_icc()/pic5156649.png",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   6,
+   6
+  ],
+  "age": 10,
+  "poids": 1.3,
+  "votes": 908,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "kronologic-paris-1920": {
+  "bgg_id": 402111,
+  "type": "boardgame",
+  "nom": "Kronologic: Paris 1920",
+  "noms": [
+   "Kronologic: Paris 1920",
+   "Kronologic: Paryż 1920",
+   "Детективы: Париж 1920",
+   "时空神探：巴黎1920",
+   "크로놀로직: 파리 1920"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__original/img/BagaofOFwLoN8hOqY3AKd6ij7Lk=/0x0/filters:format(png)/pic7963849.png",
+  "miniature": "https://cf.geekdo-images.com/BTLIJvNhaROMzo6cqP0aNw__small/img/pZ40LewUI2fCRrpd3-0sKELUG4I=/fit-in/200x150/filters:strip_icc()/pic7963849.png",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 2.03,
+  "votes": 2410,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 425970,
+    "nom": "Kronologic: Paris 1920 – Panique à l'Opera",
+    "annee": 2024,
+    "votes": 38
+   },
+   {
+    "bgg_id": 425974,
+    "nom": "Kronologic: Paris 1920 – Les Amants Maudits",
+    "annee": 2024,
+    "votes": 33
+   },
+   {
+    "bgg_id": 453011,
+    "nom": "Kronologic: Paris 1920 – L'Invité Mystère",
+    "annee": 2025,
+    "votes": 13
+   }
+  ]
+ },
+ "l-auberge-sanglante": {
+  "bgg_id": 180593,
+  "type": "boardgame",
+  "nom": "The Bloody Inn",
+  "noms": [
+   "The Bloody Inn",
+   "O Albergue Sangrento",
+   "L'Auberge Sanglante",
+   "Die Blutige Herberge",
+   "Krwawa Oberża",
+   "La Posada Sangrienta",
+   "Красная таверна",
+   "โรงแรมสีเลือด",
+   "ブラッディ・イン",
+   "더 블러디 인"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/GTUmt2ViVzJOT4ZKXbq2Zg__original/img/8dJoI4olAHxnPu7n4PiXTmyGJ20=/0x0/filters:format(jpeg)/pic2618699.jpg",
+  "miniature": "https://cf.geekdo-images.com/GTUmt2ViVzJOT4ZKXbq2Zg__small/img/h-GMHsoeG4S6wRVjzlMGmP0UmQE=/fit-in/200x150/filters:strip_icc()/pic2618699.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 14,
+  "poids": 2.33,
+  "votes": 11789,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "l-insondable": {
+  "bgg_id": 340466,
+  "type": "boardgame",
+  "nom": "Unfathomable",
+  "noms": [
+   "Unfathomable",
+   "Abgrundtief",
+   "Insondabili",
+   "Insondable",
+   "L'Insondable",
+   "Insondável",
+   "Kifürkészhetetlen",
+   "Nevyzpytatelní",
+   "Odmęty grozy",
+   "Незбагненне",
+   "Непостижимое",
+   "深淵之中",
+   "深渊之中"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/_kZDRdv3tONk9vTcA_OwSA__original/img/oEyl7gbuPch1ZM8H8e47XEOb_rs=/0x0/filters:format(png)/pic8317346.png",
+  "miniature": "https://cf.geekdo-images.com/_kZDRdv3tONk9vTcA_OwSA__small/img/_8WyQKScotYGRBbKT1ypXnH2YiA=/fit-in/200x150/filters:strip_icc()/pic8317346.png",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   120,
+   240
+  ],
+  "age": 14,
+  "poids": 3.12,
+  "votes": 7708,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "la-baie-des-marchands": {
+  "bgg_id": 277700,
+  "type": "boardgame",
+  "nom": "Merchants Cove",
+  "noms": [
+   "Merchants Cove",
+   "La Baie des Marchands",
+   "Enseada dos Mercadores",
+   "Zatoka kupców",
+   "Zátoka Obchodníků",
+   "Бухта торговцев",
+   "상인들의 항구"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/-JD8JLncWYMes9Q6YIgorg__original/img/HkR7hlj4qqYD1oUvKXeyCLKjsKE=/0x0/filters:format(jpeg)/pic6136538.jpg",
+  "miniature": "https://cf.geekdo-images.com/-JD8JLncWYMes9Q6YIgorg__small/img/Ce6a64m5DxVae_ZXnAsrgdEnqBQ=/fit-in/200x150/filters:strip_icc()/pic6136538.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "poids": 2.76,
+  "votes": 4309,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "las-vegas": {
+  "bgg_id": 117959,
+  "type": "boardgame",
+  "nom": "Las Vegas",
+  "noms": [
+   "Las Vegas",
+   "Casino: Welcome to Fabulous Las Vegas, Nevada",
+   "Vegas",
+   "Vegas Dice Game",
+   "拉斯維加斯 Las Vegas",
+   "라스베가스"
+  ],
+  "annee": 2012,
+  "image": "https://cf.geekdo-images.com/aQJ0HRKx2mobP0g3FCeR_Q__original/img/0lvxwLBBElto13XPMisB0ZCTSkA=/0x0/filters:format(jpeg)/pic1261796.jpg",
+  "miniature": "https://cf.geekdo-images.com/aQJ0HRKx2mobP0g3FCeR_Q__small/img/7g-l6beAu5RtsAykBhoO7kMWexc=/fit-in/200x150/filters:strip_icc()/pic1261796.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "poids": 1.17,
+  "votes": 12701,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 463783,
+    "nom": "Las Vegas",
+    "annee": 2026,
+    "votes": 507
+   },
+   {
+    "bgg_id": 24949,
+    "nom": "Vegas",
+    "annee": 1985,
+    "votes": 5
+   },
+   {
+    "bgg_id": 40356,
+    "nom": "Las Vegas",
+    "annee": 0,
+    "votes": 3
+   }
+  ]
+ },
+ "le-dilemme-du-roi": {
+  "bgg_id": 245655,
+  "type": "boardgame",
+  "nom": "The King's Dilemma",
+  "noms": [
+   "The King's Dilemma",
+   "El Dilema del Rey",
+   "O Dilema do Rei",
+   "Le Dilemme du Roi",
+   "Dylematy Króla",
+   "A király dilemmája",
+   "Дилемма Короля",
+   "キングスジレンマ",
+   "王权困境",
+   "더 킹스 딜레마"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/FJlTdSMkK5hMNtCympJFmg__original/img/pr_jKPa74JjBBm30Mo9Uj9Jq1-w=/0x0/filters:format(jpeg)/pic5429837.jpg",
+  "miniature": "https://cf.geekdo-images.com/FJlTdSMkK5hMNtCympJFmg__small/img/WqPUfQOfiIe5FnBXz-EAavw5jCs=/fit-in/200x150/filters:strip_icc()/pic5429837.jpg",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 14,
+  "poids": 2.26,
+  "votes": 7459,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "le-roi-des-12": {
+  "bgg_id": 302917,
+  "type": "boardgame",
+  "nom": "King of 12",
+  "noms": [
+   "King of 12",
+   "12 říší",
+   "Rei de 12",
+   "Rey de 12",
+   "Le Roi des 12",
+   "Дюжина короля",
+   "魔石之王",
+   "킹오브12"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/scEKDr-EcEK5a70OydyDKg__original/img/9C0W-es1uo1xybjru9N1bUlxjVw=/0x0/filters:format(jpeg)/pic5399079.jpg",
+  "miniature": "https://cf.geekdo-images.com/scEKDr-EcEK5a70OydyDKg__small/img/YXX83vnJqw1j6jSjEDXV5gqw2xA=/fit-in/200x150/filters:strip_icc()/pic5399079.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 10,
+  "poids": 1.4,
+  "votes": 1707,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "le-trone-de-fer-b-twix": {
+  "bgg_id": 346199,
+  "type": "boardgame",
+  "nom": "A Game of Thrones: B'Twixt",
+  "noms": [
+   "A Game of Thrones: B'Twixt",
+   "Gra o Tron: Sojusze",
+   "Hra o trůny: Spiknutí",
+   "Juego de Tronos: Tierra de Nadie",
+   "Le Trône de Fer: B'Twixt",
+   "Il Trono di Spade: Terre di Nessuno",
+   "Trónok harca: Nincs középút",
+   "Игра престолов: Меж двух королей"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/QhHDH3bgRGW9KU5QhW8UwA__original/img/ukmXGYTZgJhkoNGQBIH4ymtJ2BA=/0x0/filters:format(jpeg)/pic6702286.jpg",
+  "miniature": "https://cf.geekdo-images.com/QhHDH3bgRGW9KU5QhW8UwA__small/img/EdNFo_FyWjenNnDbs5A06RIQ2Mw=/fit-in/200x150/filters:strip_icc()/pic6702286.jpg",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 14,
+  "poids": 2.15,
+  "votes": 720,
+  "confiance": "probable",
+  "autres": []
+ },
+ "les-chateaux-de-bourgogne": {
+  "bgg_id": 84876,
+  "type": "boardgame",
+  "nom": "The Castles of Burgundy",
+  "noms": [
+   "The Castles of Burgundy",
+   "Die Burgen von Burgund",
+   "I Castelli della Borgogna",
+   "Los Castillos de Borgoña",
+   "Les Châteaux de Bourgogne",
+   "Zamki Burgundii",
+   "Замки Бургундии",
+   "ブルゴーニュ",
+   "ブルゴーニュの城",
+   "勃根地城堡",
+   "버건디의 성"
+  ],
+  "annee": 2011,
+  "image": "https://cf.geekdo-images.com/sH2YTQ10dHj1ibfS-KKtGA__original/img/L_gsMsuhbAe0kyq1QLAmyeKOeSs=/0x0/filters:format(jpeg)/pic8745814.jpg",
+  "miniature": "https://cf.geekdo-images.com/sH2YTQ10dHj1ibfS-KKtGA__small/img/f5zFXdTcH9RNY0iMNBppd8D-_r0=/fit-in/200x150/filters:strip_icc()/pic8745814.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   90
+  ],
+  "age": 12,
+  "poids": 2.97,
+  "votes": 71361,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 271320,
+    "nom": "The Castles of Burgundy",
+    "annee": 2019,
+    "votes": 16075
+   }
+  ]
+ },
+ "les-loups-garous-de-thiercelieux-best-of": {
+  "bgg_id": 25821,
+  "type": "boardgame",
+  "nom": "The Werewolves of Miller's Hollow",
+  "noms": [
+   "The Werewolves of Miller's Hollow",
+   "Het Beste van Weerwolven van Wakkerdam",
+   "Els Homes Llop de Vallnegra",
+   "Els Homes Llop de Vallnegra",
+   "Hombres Lobo de Castronegro",
+   "Los Hombres Lobo de Castronegro",
+   "Os Lobisomens d'Aldeia Velha",
+   "Les Loups-Garous de Thiercelieux",
+   "Les Loups-Garous de Thiercelieux \"Ten Years After\"",
+   "Lupi Mannari di Roccascura",
+   "Mini Werewolves of Miller's Hollow",
+   "Vârcolacii",
+   "Varulv fra Theircelieux",
+   "Varulvarna i Klågerup",
+   "Vérfarkasok Miller's Hollow-ban",
+   "Vlkodlaci z Temného hvozdu",
+   "De Weerwolven van Wakkerdam",
+   "De Weerwolven van Wakkerdam Jubileumeditie",
+   "Werewolves of Miller's Hollow",
+   "Die Werwölfe von Düsterwald",
+   "Werwölfe von Düsterwald",
+   "Wilkołaki z Czarnego Lasu",
+   "Wilkołaki ze Srebrnej Góry",
+   "ミラーズホロウの人狼",
+   "米勒山谷狼人"
+  ],
+  "annee": 2001,
+  "image": "https://cf.geekdo-images.com/rZ0tOafAt1oue_7NKqELsg__original/img/Mxx1Abak0zV1FhoDr5HOnMirFAM=/0x0/filters:format(jpeg)/pic7203269.jpg",
+  "miniature": "https://cf.geekdo-images.com/rZ0tOafAt1oue_7NKqELsg__small/img/jqycRUhCBZjq1E87oQVIFb1_j0A=/fit-in/200x150/filters:strip_icc()/pic7203269.jpg",
+  "joueurs": [
+   8,
+   18
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 1.31,
+  "votes": 13183,
+  "confiance": "probable",
+  "autres": []
+ },
+ "les-petites-bourgades": {
+  "bgg_id": 265736,
+  "type": "boardgame",
+  "nom": "Tiny Towns",
+  "noms": [
+   "Tiny Towns",
+   "Městečka na dlani",
+   "Miasteczka",
+   "Les Petites Bourgades",
+   "Крихітні Містечка",
+   "Крошечные города",
+   "มหานครย่อส่วน",
+   "タイニータウン",
+   "小小城鎮",
+   "타이니 타운"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__original/img/-GDAsvmQ3wkuHaZ8h9G5Gk_nvVA=/0x0/filters:format(jpeg)/pic4460401.jpg",
+  "miniature": "https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__small/img/AI-Ro3wLJtpyZLmCMNywOlpz0S8=/fit-in/200x150/filters:strip_icc()/pic4460401.jpg",
+  "joueurs": [
+   1,
+   6
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 14,
+  "poids": 2.06,
+  "votes": 23077,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "les-ruines-perdues-de-narak": {
+  "bgg_id": 312484,
+  "type": "boardgame",
+  "nom": "Lost Ruins of Arnak",
+  "noms": [
+   "Lost Ruins of Arnak",
+   "Arnak elveszett romjai",
+   "Arnak Harabeleri",
+   "Arnak: Kadonneet rauniot",
+   "Izgubljene ruševine Arnaka",
+   "Le Rovine Perdute di Arnak",
+   "As Ruínas Perdidas de Arnak",
+   "Las Ruinas Perdidas de Arnak",
+   "Les Ruines Perdues de Narak",
+   "De verdwenen ruïnes van Arnak",
+   "Die verlorenen Ruinen von Arnak",
+   "Zaginiona wyspa Arnak",
+   "Ztracený ostrov Arnak",
+   "Τα Ερείπια του Άρνακ",
+   "Загублені руїни Арнаку",
+   "Изгубените руини на Арнак",
+   "Руины острова Арнак",
+   "חורבותיה של ארנאק",
+   "นครสาบสูญแห่งอาร์นัค",
+   "アルナックの失われし遺跡",
+   "阿納克遺蹟|阿纳克遗迹",
+   "아르낙의 잊혀진 유적"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__original/img/CXqwimJPonWy1oyXEMgPN_ZVmUI=/0x0/filters:format(jpeg)/pic5674958.jpg",
+  "miniature": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__small/img/J8SVmGOJXZGxNjkT3xYNQU7Haxg=/fit-in/200x150/filters:strip_icc()/pic5674958.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   120
+  ],
+  "age": 12,
+  "poids": 2.94,
+  "votes": 60240,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "ligretto": {
+  "bgg_id": 943,
+  "type": "boardgame",
+  "nom": "Ligretto",
+  "noms": [
+   "Ligretto",
+   "Star Wars Rebels Ligretto",
+   "Wijokapre",
+   "Блиц",
+   "Блиц! День",
+   "Блиц! Ночь",
+   "樂可多"
+  ],
+  "annee": 1988,
+  "image": "https://cf.geekdo-images.com/BQ6UyXXeivndO4F9Hu8CHw__original/img/vHmnrTRfyetzHO1iLIfRtF4Jv6I=/0x0/filters:format(jpeg)/pic1306961.jpg",
+  "miniature": "https://cf.geekdo-images.com/BQ6UyXXeivndO4F9Hu8CHw__small/img/2dXMh9HI7oiLw7ZGeLcrwfXLtjI=/fit-in/200x150/filters:strip_icc()/pic1306961.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 8,
+  "poids": 1.17,
+  "votes": 5440,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "little-town": {
+  "bgg_id": 241266,
+  "type": "boardgame",
+  "nom": "Little Town",
+  "noms": [
+   "Little Town",
+   "Little Town Builders",
+   "Naše osada",
+   "Городишко",
+   "Маленьке містечко",
+   "เมืองในฝัน",
+   "リトルタウンビルダーズ",
+   "小小村莊",
+   "리틀 타운"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/PhNY4VQAob6x4GjWHmbTsQ__original/img/dyyphqMmGF-imUTnPvyJQap3LoM=/0x0/filters:format(jpeg)/pic4624124.jpg",
+  "miniature": "https://cf.geekdo-images.com/PhNY4VQAob6x4GjWHmbTsQ__small/img/UCbbfnszecog0-L46xQVjMo_RTk=/fit-in/200x150/filters:strip_icc()/pic4624124.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 10,
+  "poids": 1.94,
+  "votes": 4939,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "llama-land": {
+  "bgg_id": 322039,
+  "type": "boardgame",
+  "nom": "The Key: Sabotage at Lucky Llama Land",
+  "noms": [
+   "The Key: Sabotage at Lucky Llama Land",
+   "The Key: Sabotage im Lucky Lama Land",
+   "The Key: Sabotage im Lucky Llama Land",
+   "The Key: Sabotage in Lucky Lama Land",
+   "The Key: Sabotages à Lucky Lama Land",
+   "The Key: Sabotaggio a Lucky Lama Land",
+   "The Key: Sabotaje en el Parque de Atracciones"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/Qo1Vz3qOdn-fgjLOacKDGg__original/img/viuZMlGIiCcirSH70l8qkDcGgwk=/0x0/filters:format(jpeg)/pic5714501.jpg",
+  "miniature": "https://cf.geekdo-images.com/Qo1Vz3qOdn-fgjLOacKDGg__small/img/jMn-dBR61lcKl4Qb7MXfynlTKCg=/fit-in/200x150/filters:strip_icc()/pic5714501.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.8,
+  "votes": 437,
+  "confiance": "douteux",
+  "autres": []
+ },
+ "loading": {
+  "bgg_id": 329293,
+  "type": "boardgame",
+  "nom": "Loading",
+  "noms": [
+   "Loading",
+   "UFO: Únosy fascinujících objektů",
+   "로오-딩"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/PXbD4l5NiUty2-qJ1zrT6g__original/img/dsOGNEq6Jmo-w9f57y4uaVgZZNY=/0x0/filters:format(jpeg)/pic6166241.jpg",
+  "miniature": "https://cf.geekdo-images.com/PXbD4l5NiUty2-qJ1zrT6g__small/img/sJIbGoeZCo6cukyanWV4AC7nTQI=/fit-in/200x150/filters:strip_icc()/pic6166241.jpg",
+  "joueurs": [
+   2,
+   7
+  ],
+  "duree": [
+   5,
+   5
+  ],
+  "age": 7,
+  "poids": 1.2,
+  "votes": 178,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "longueur-d-onde": {
+  "bgg_id": 262543,
+  "type": "boardgame",
+  "nom": "Wavelength",
+  "noms": [
+   "Wavelength",
+   "Frekans",
+   "Hullámhossz",
+   "Longueur d'Onde",
+   "Naladění",
+   "Pe aceeași lungime de undă",
+   "Perfect Match",
+   "Sintonia",
+   "Spektrum",
+   "Talasna dužina",
+   "Длина Волны",
+   "Довжина Хвилі",
+   "ウェーブレングス",
+   "心靈共感",
+   "电波同步",
+   "내 마음의 주파수"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__original/img/bP1gM8RC-o5iz20_WazBaBNDHnU=/0x0/filters:format(png)/pic4552862.png",
+  "miniature": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__small/img/bxLuHVLF-Y06jWRSKA-tuQ3YYcE=/fit-in/200x150/filters:strip_icc()/pic4552862.png",
+  "joueurs": [
+   2,
+   12
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 14,
+  "poids": 1.1,
+  "votes": 19780,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "lost-cities-le-duel": {
+  "bgg_id": 50,
+  "type": "boardgame",
+  "nom": "Lost Cities",
+  "noms": [
+   "Lost Cities",
+   "Les Cités Perdues",
+   "Città Perdute",
+   "Le Città Perdute",
+   "Elveszett Városok",
+   "Exploradores",
+   "Izgubljena Mesta",
+   "Kadonneet Kaupungit",
+   "Lost Cities Duel",
+   "Lost Cities: Das Duell",
+   "Lost Cities: Exploradores",
+   "Lost Cities: Le Duel",
+   "Lost Cities: Pojedynek",
+   "Zaginione Miasta",
+   "Zaginione Miasta: Pojedynek",
+   "Ztracená města",
+   "Χαμένες Πολιτείες",
+   "Затерянные города",
+   "شهرهای گمشده",
+   "ロストシティ",
+   "ロストシティ　オリジナル",
+   "失落的城市",
+   "山海再临",
+   "遗忘之城",
+   "로스트 시티"
+  ],
+  "annee": 1999,
+  "image": "https://cf.geekdo-images.com/AL5D-dXabY-Lk3PqIFk_0g__original/img/PdGBQ7xc0GA9ndKnnInx_sQwvl4=/0x0/filters:format(jpeg)/pic4597095.jpg",
+  "miniature": "https://cf.geekdo-images.com/AL5D-dXabY-Lk3PqIFk_0g__small/img/Q-76aN92M3OveMp26t7b0i7V-i4=/fit-in/200x150/filters:strip_icc()/pic4597095.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 1.47,
+  "votes": 52017,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "loups-garous-pour-une-nuit": null,
+ "love-letter": {
+  "bgg_id": 129622,
+  "type": "boardgame",
+  "nom": "Love Letter",
+  "noms": [
+   "Love Letter",
+   "Letters to Santa",
+   "List Miłosny",
+   "Lista Skarbów",
+   "Love Letter Kanai",
+   "Love Letter: Kanai Factory Big Game Night Edition",
+   "Love Letter: Kanai Factory Limited Edition",
+   "Love Letter: Legend of the Five Rings",
+   "Love Letter: Wedding Edition",
+   "Milostný dopis",
+   "Morgen kommt der Weihnachtsmann: Mein Wunschzettel",
+   "Munchkin Lista Skarbów",
+   "Munchkin Loot Letter",
+   "Pummeleinhorn: Der Superkeks",
+   "Szerelmes Levél",
+   "Welcome the Tzar",
+   "Манчкин: Тайная добыча",
+   "Тайное послание",
+   "เกมจดหมายรัก",
+   "ラブレター",
+   "ラブレター Love letter 恋文",
+   "ラブレター・フロム・ヨザクラ",
+   "情书",
+   "情書",
+   "有野課長の Love Letter",
+   "러브 레터"
+  ],
+  "annee": 2012,
+  "image": "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__original/img/xIAzJY7rl-mtPStRZSqnTVsAr8Y=/0x0/filters:format(jpeg)/pic1401448.jpg",
+  "miniature": "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 1.18,
+  "votes": 72789,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 277085,
+    "nom": "Love Letter",
+    "annee": 2019,
+    "votes": 17467
+   }
+  ]
+ },
+ "mafia-de-cuba": {
+  "bgg_id": 176558,
+  "type": "boardgame",
+  "nom": "Mafia de Cuba",
+  "noms": [
+   "Mafia de Cuba",
+   "Gangs of Cuba",
+   "マフィア・デ・クーバ",
+   "教父風雲"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/nvdogXld5bIr8uXIq2M-uA__original/img/6HP-3J1a88DCLg-yGZfmuhmBp28=/0x0/filters:format(jpeg)/pic2519675.jpg",
+  "miniature": "https://cf.geekdo-images.com/nvdogXld5bIr8uXIq2M-uA__small/img/j82wTfCvi4Cjq3Pa3aJDLS1nuRw=/fit-in/200x150/filters:strip_icc()/pic2519675.jpg",
+  "joueurs": [
+   6,
+   12
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 10,
+  "poids": 1.47,
+  "votes": 4673,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "maracaibo": {
+  "bgg_id": 276025,
+  "type": "boardgame",
+  "nom": "Maracaibo",
+  "noms": [
+   "Maracaibo",
+   "Маракайбо",
+   "マラカイボ",
+   "马拉开波",
+   "마라카이보"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__original/img/yhnCcq9UplffqjSCe08mjTFvgOM=/0x0/filters:format(jpeg)/pic4917407.jpg",
+  "miniature": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__small/img/lVlnhYyxlZb3WuKZJHLoJcFHEjs=/fit-in/200x150/filters:strip_icc()/pic4917407.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   120
+  ],
+  "age": 12,
+  "poids": 3.92,
+  "votes": 19154,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "mes-amis-sont": {
+  "bgg_id": 348517,
+  "type": "boardgame",
+  "nom": "Mes Amis Sont...",
+  "noms": [
+   "Mes Amis Sont..."
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__original/img/oWuNfs24wHrpZE0x5G71oIhqvWA=/0x0/filters:format(jpeg)/pic6432311.jpg",
+  "miniature": "https://cf.geekdo-images.com/nCwUm6P6blALxXruG1UBww__small/img/sPKcbFG6tGEuhackNWCzfU6Ltz8=/fit-in/200x150/filters:strip_icc()/pic6432311.jpg",
+  "joueurs": [
+   3,
+   11
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 16,
+  "poids": 1.0,
+  "votes": 49,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 409975,
+    "nom": "Mes Amis Sont...: Mini-Jeu",
+    "annee": 2023,
+    "votes": 0
+   }
+  ]
+ },
+ "micromacro-crime-city-2-full-house": {
+  "bgg_id": 338834,
+  "type": "boardgame",
+  "nom": "MicroMacro: Crime City – Full House",
+  "noms": [
+   "MicroMacro: Crime City – Full House",
+   "MicroMacro: A Cidade do Crime – Full House",
+   "MicroMacro: Crime City – True Detective",
+   "MicroMacro: Itse teossa",
+   "MicroMacro: Krimilinn 2",
+   "MicroMacro: Noziegumu pilsēta 2",
+   "MicroMacro: Nusikaltimų miestas 2",
+   "MikroMakro: Město zločinu 2",
+   "MikroMakro: Miejski poker",
+   "МикроМакро: Город улик. Надземка",
+   "МікроМакро: Вбивче місто – Аншлаг",
+   "เมืองอาชญากร นครย่อส่วน ฟูลเฮาส์",
+   "ミクロマクロ：クライムシティ フルハウス",
+   "미크로 마크로: 크라임 시티- 풀하우스"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/bNuZIssobDbFYaLbgMofgw__original/img/_UyVrUsVU_AZNO93QmcosKGs0TA=/0x0/filters:format(jpeg)/pic6242068.jpg",
+  "miniature": "https://cf.geekdo-images.com/bNuZIssobDbFYaLbgMofgw__small/img/VEB-DHKUWobYsUOFwuywHnsbF2k=/fit-in/200x150/filters:strip_icc()/pic6242068.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   15,
+   45
+  ],
+  "age": 10,
+  "poids": 1.17,
+  "votes": 5643,
+  "confiance": "probable",
+  "autres": [
+   {
+    "bgg_id": 318977,
+    "nom": "MicroMacro: Crime City",
+    "annee": 2020,
+    "votes": 20614
+   },
+   {
+    "bgg_id": 364766,
+    "nom": "MicroMacro: Crime City – All In",
+    "annee": 2022,
+    "votes": 1809
+   },
+   {
+    "bgg_id": 346633,
+    "nom": "MicroMacro: Crime City – Full House: Another Bank Robbery",
+    "annee": 2021,
+    "votes": 91
+   }
+  ]
+ },
+ "minuit-meurtre-en-mer": {
+  "bgg_id": 223996,
+  "type": "boardgame",
+  "nom": "Minuit, Meurtre en Mer",
+  "noms": [
+   "Minuit, Meurtre en Mer",
+   "Mezzanotte, Mistero in Alto Mare"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/QeJm2AZ3KC7PUQkEjZNPvg__original/img/3uIA8M_P8ImE46Jg649cbj6NY10=/0x0/filters:format(png)/pic3487037.png",
+  "miniature": "https://cf.geekdo-images.com/QeJm2AZ3KC7PUQkEjZNPvg__small/img/ylBz6eFcEu4Pg1bsZS1pKMc0lXM=/fit-in/200x150/filters:strip_icc()/pic3487037.png",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 12,
+  "poids": 2.0,
+  "votes": 233,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "mission-pas-possible": {
+  "bgg_id": 171273,
+  "type": "boardgame",
+  "nom": "FUSE",
+  "noms": [
+   "FUSE",
+   "Mission Pas Possible",
+   "导火线"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/q6V72bfqeoKi3bfThY3XfQ__original/img/WpL6_RxwhMEZJrS3Z4-DztN78l0=/0x0/filters:format(jpeg)/pic5172335.jpg",
+  "miniature": "https://cf.geekdo-images.com/q6V72bfqeoKi3bfThY3XfQ__small/img/dUvznEJMuiiQvA729qtAa6iA40g=/fit-in/200x150/filters:strip_icc()/pic5172335.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 10,
+  "poids": 1.66,
+  "votes": 9363,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "moon-colony-bloodbath": {
+  "bgg_id": 425549,
+  "type": "boardgame",
+  "nom": "Moon Colony Bloodbath",
+  "noms": [
+   "Moon Colony Bloodbath",
+   "Kanlı Ay Kolonisi",
+   "Kolonia Księżycowa: Krwawa Jatka",
+   "Kolonia Księżycowa: Krwawa Jatka",
+   "Лунная колония: Кровавая баня",
+   "月球殖民：浴血求生",
+   "月面コロニー大惨事",
+   "문 콜로니 블러드배스"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__original/img/XD-aeaMShk-TN_n0n6O9kbczxNY=/0x0/filters:format(jpeg)/pic8638247.jpg",
+  "miniature": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__small/img/EusjojuWYxwkxaP7eAnaBn1QzLg=/fit-in/200x150/filters:strip_icc()/pic8638247.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   45,
+   90
+  ],
+  "age": 14,
+  "poids": 2.18,
+  "votes": 8662,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "mot-malin": {
+  "bgg_id": 300753,
+  "type": "boardgame",
+  "nom": "Cross Clues",
+  "noms": [
+   "Cross Clues",
+   "Daj namiar",
+   "Entre Linhas",
+   "Kreuzweise",
+   "Mot Malin",
+   "Pistas Cruzadas",
+   "Szókapocs",
+   "Zadaj reč",
+   "Влучні підказки",
+   "Ключевые слова",
+   "Кодовые слова",
+   "Кръстосмислици",
+   "크로스 클루"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/ZN2V2U-Ng_nyBgsg9dxWCg__original/img/nZVqYbJ4vtNQnm58R20kmKlDlp0=/0x0/filters:format(jpeg)/pic5532617.jpg",
+  "miniature": "https://cf.geekdo-images.com/ZN2V2U-Ng_nyBgsg9dxWCg__small/img/Nwo-Ur7atIZiV5Y1nL9STHw5sVg=/fit-in/200x150/filters:strip_icc()/pic5532617.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   5,
+   10
+  ],
+  "age": 7,
+  "poids": 1.09,
+  "votes": 5228,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "mysterium": {
+  "bgg_id": 181304,
+  "type": "boardgame",
+  "nom": "Mysterium",
+  "noms": [
+   "Mysterium",
+   "ミステリウム",
+   "詭祕莊園"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/1nQ3ZKudtDeAP7IiKE-kNg__original/img/6igmXolQesapNU9yEnexip6m9B8=/0x0/filters:format(jpeg)/pic8625343.jpg",
+  "miniature": "https://cf.geekdo-images.com/1nQ3ZKudtDeAP7IiKE-kNg__small/img/sW38512N2r1ZuuPE2TUD2LNfoxM=/fit-in/200x150/filters:strip_icc()/pic8625343.jpg",
+  "joueurs": [
+   2,
+   7
+  ],
+  "duree": [
+   42,
+   42
+  ],
+  "age": 10,
+  "poids": 1.89,
+  "votes": 50410,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 113997,
+    "nom": "Tajemnicze Domostwo",
+    "annee": 2013,
+    "votes": 5578
+   }
+  ]
+ },
+ "near-and-far": {
+  "bgg_id": 195421,
+  "type": "boardgame",
+  "nom": "Near and Far",
+  "noms": [
+   "Near and Far",
+   "Bliżej i Dalej",
+   "Cerca y Lejos",
+   "Cestou necestou",
+   "Nah und Fern",
+   "Near and Far: Les Royaumes du lointain",
+   "Дальше и Ближе",
+   "니어 앤 파"
+  ],
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/lm8OOgJupqd3Q-fZ3DsQhw__original/img/hTV2P_-UPntaLbQB3Dl17LYz42A=/0x0/filters:format(jpeg)/pic3605785.jpg",
+  "miniature": "https://cf.geekdo-images.com/lm8OOgJupqd3Q-fZ3DsQhw__small/img/mZV5Pve42U5PlK-GkFSDTDXCzdg=/fit-in/200x150/filters:strip_icc()/pic3605785.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   120
+  ],
+  "age": 13,
+  "poids": 2.9,
+  "votes": 11315,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "nouvelles-contrees": {
+  "bgg_id": 347505,
+  "type": "boardgame",
+  "nom": "Nouvelles ContRées",
+  "noms": [
+   "Nouvelles ContRées",
+   "Aventuras y Paisajes",
+   "Expedition ins WortReich",
+   "Mezi řádky",
+   "Nowe strony"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/ZPeslc38F_R4oz94jJlEzA__original/img/pR1PeHiHfojg9kLLZ5UkpzPCIlM=/0x0/filters:format(jpeg)/pic6653334.jpg",
+  "miniature": "https://cf.geekdo-images.com/ZPeslc38F_R4oz94jJlEzA__small/img/K_vZYzm3zTwb4F10gRjHQRwuoK0=/fit-in/200x150/filters:strip_icc()/pic6653334.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 10,
+  "poids": 2.08,
+  "votes": 370,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "ole-guacamole": {
+  "bgg_id": 341315,
+  "type": "boardgame",
+  "nom": "Olé Guacamole",
+  "noms": [
+   "Olé Guacamole",
+   "Olé Guacamolé"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/gOpT6uyjPdS8zSKH1BdZaw__original/img/-44KyiKViBQeqn0dH1sL9IWYG-U=/0x0/filters:format(png)/pic6863272.png",
+  "miniature": "https://cf.geekdo-images.com/gOpT6uyjPdS8zSKH1BdZaw__small/img/KgLQCc2gd8PERxKfRdi93fK-AZk=/fit-in/200x150/filters:strip_icc()/pic6863272.png",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   15,
+   0
+  ],
+  "age": 10,
+  "poids": 1.14,
+  "votes": 282,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "oltree": {
+  "bgg_id": 293835,
+  "type": "boardgame",
+  "nom": "Oltréé",
+  "noms": [
+   "Oltréé",
+   "Oltre",
+   "Oltréé: Az őrszemek krónikái",
+   "Ольтре"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/oRvBhsKMNDWdGtfccvGANg__original/img/rGqtpDXQ2OQaw9Pp52mBswW7SJY=/0x0/filters:format(png)/pic6452865.png",
+  "miniature": "https://cf.geekdo-images.com/oRvBhsKMNDWdGtfccvGANg__small/img/ERE-7EhwiZ0fGp_I3zylLft9_Rk=/fit-in/200x150/filters:strip_icc()/pic6452865.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 10,
+  "poids": 2.24,
+  "votes": 2637,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "operation-zebre": {
+  "bgg_id": 436804,
+  "type": "boardgame",
+  "nom": "Opération Zèbre",
+  "noms": [
+   "Opération Zèbre"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/SD4tFa8uKJ-b1Nhoyz3P6w__original/img/rHBLffHAjq_IRsOqzaSDY-YcTWE=/0x0/filters:format(jpeg)/pic8645891.jpg",
+  "miniature": "https://cf.geekdo-images.com/SD4tFa8uKJ-b1Nhoyz3P6w__small/img/9d0qbzo-J4lwlmBYLYt0s8VG7kE=/fit-in/200x150/filters:strip_icc()/pic8645891.jpg",
+  "joueurs": [
+   2,
+   12
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 14,
+  "poids": 1.0,
+  "votes": 153,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "oriflamme": {
+  "bgg_id": 287084,
+  "type": "boardgame",
+  "nom": "Oriflamme",
+  "noms": [
+   "Oriflamme",
+   "Estandarte",
+   "Feud",
+   "Krvavý trůn",
+   "Orifiamma",
+   "Oriflamme Το Λάβαρο του Βασιλιά",
+   "Орифлама",
+   "Орифламма",
+   "オリフラム",
+   "富饒之城2",
+   "제왕의 깃발"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/8MpTeqlzyIupMpSSxP3PAw__original/img/XoqLo4dQlXvFHZBAcKbZheA8NHA=/0x0/filters:format(jpeg)/pic4949335.jpg",
+  "miniature": "https://cf.geekdo-images.com/8MpTeqlzyIupMpSSxP3PAw__small/img/NACmpm6Pzd2IrmAq9teXwLlmKqA=/fit-in/200x150/filters:strip_icc()/pic4949335.jpg",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   15,
+   30
+  ],
+  "age": 10,
+  "poids": 1.69,
+  "votes": 5433,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "orleans": {
+  "bgg_id": 164928,
+  "type": "boardgame",
+  "nom": "Orléans",
+  "noms": [
+   "Orléans",
+   "Orlean",
+   "Орлеан",
+   "オルレアン",
+   "奥尔良",
+   "奧爾良",
+   "오를레앙"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__original/img/Qn6vlBaTUaHNFsqohIUjd0EA4z0=/0x0/filters:format(jpeg)/pic6228507.jpg",
+  "miniature": "https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__small/img/ykeqdM_Naz4IiqOgyB1arzteOiU=/fit-in/200x150/filters:strip_icc()/pic6228507.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "poids": 3.01,
+  "votes": 36608,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "paleo": {
+  "bgg_id": 300531,
+  "type": "boardgame",
+  "nom": "Paleo",
+  "noms": [
+   "Paleo",
+   "Палео",
+   "パレオ ～人類の黎明～",
+   "石器時代2.0史前部落",
+   "팔레오"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/85t1wkwgvh3d2mmjsRcDrw__original/img/ejYTb1MVpf9optjLWlwbYua0TMk=/0x0/filters:format(jpeg)/pic6039256.jpg",
+  "miniature": "https://cf.geekdo-images.com/85t1wkwgvh3d2mmjsRcDrw__small/img/K1IMVdd39Or51HpLAfiXz3JNUvI=/fit-in/200x150/filters:strip_icc()/pic6039256.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   60
+  ],
+  "age": 10,
+  "poids": 2.66,
+  "votes": 16922,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 38865,
+    "nom": "Paleo",
+    "annee": 2008,
+    "votes": 30
+   },
+   {
+    "bgg_id": 305096,
+    "nom": "Endless Winter: Paleoamericans",
+    "annee": 2022,
+    "votes": 10326
+   },
+   {
+    "bgg_id": 462464,
+    "nom": "First Giants",
+    "annee": 2026,
+    "votes": 998
+   }
+  ]
+ },
+ "palm-island": {
+  "bgg_id": 239464,
+  "type": "boardgame",
+  "nom": "Palm Island",
+  "noms": [
+   "Palm Island",
+   "Samotna wyspa",
+   "棕櫚島"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/CPJhhXGPCPIIpsTh-p3UQQ__original/img/o0OXnGNtsBkYd4lupJxcZPpNJgU=/0x0/filters:format(png)/pic3995767.png",
+  "miniature": "https://cf.geekdo-images.com/CPJhhXGPCPIIpsTh-p3UQQ__small/img/2N2T0qeyGfqLCy7egIYquhGhhHU=/fit-in/200x150/filters:strip_icc()/pic3995767.png",
+  "joueurs": [
+   1,
+   2
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 10,
+  "poids": 1.75,
+  "votes": 7330,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "paris-new-eden": {
+  "bgg_id": 284429,
+  "type": "boardgame",
+  "nom": "Paris: New Eden",
+  "noms": [
+   "Paris: New Eden",
+   "París: Nuevo Edén"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/hIg0m-WymvmtFhNW7te5aw__original/img/8V0xF-Z-rEG9sraV1CcHZhSOoe8=/0x0/filters:format(jpeg)/pic4870350.jpg",
+  "miniature": "https://cf.geekdo-images.com/hIg0m-WymvmtFhNW7te5aw__small/img/J9mFBk2a-Jy3XFqEDZLQ4FdItKc=/fit-in/200x150/filters:strip_icc()/pic4870350.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "poids": 2.19,
+  "votes": 864,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "parks": {
+  "bgg_id": 266524,
+  "type": "boardgame",
+  "nom": "Parks",
+  "noms": [
+   "Parks",
+   "Parki",
+   "Parky",
+   "Парки",
+   "國家公園：自然之旅"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/mF2cSNRk2O6HtE45Sl9TcA__original/img/_KNgPoC_4l7iN0ntbFILexOJpfc=/0x0/filters:format(jpeg)/pic4852372.jpg",
+  "miniature": "https://cf.geekdo-images.com/mF2cSNRk2O6HtE45Sl9TcA__small/img/K2AgL-KE_CTcvwahWd7zlt9YR0U=/fit-in/200x150/filters:strip_icc()/pic4852372.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 10,
+  "poids": 2.13,
+  "votes": 31547,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 196238,
+    "nom": "Parks",
+    "annee": 2016,
+    "votes": 12
+   }
+  ]
+ },
+ "perspectives": {
+  "bgg_id": 400995,
+  "type": "boardgame",
+  "nom": "Perspectives",
+  "noms": [
+   "Perspectives",
+   "Перспективы (оранжевая коробка)",
+   "パースペクティブ",
+   "전지적 추리시점"
+  ],
+  "annee": 2023,
+  "image": "https://cf.geekdo-images.com/2rDKsXHGRLNdoXb0K48HcQ__original/img/OJwtgdcPT9ETiUXt4NnRd4AiAVI=/0x0/filters:format(jpeg)/pic7723935.jpg",
+  "miniature": "https://cf.geekdo-images.com/2rDKsXHGRLNdoXb0K48HcQ__small/img/gNA4Q5pFNki09PoMTOOBEm__k94=/fit-in/200x150/filters:strip_icc()/pic7723935.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 12,
+  "poids": 1.82,
+  "votes": 1453,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 168325,
+    "nom": "Perspectives",
+    "annee": 2013,
+    "votes": 3
+   }
+  ]
+ },
+ "pessoa": {
+  "bgg_id": 309728,
+  "type": "boardgame",
+  "nom": "Pessoa",
+  "noms": [
+   "Pessoa",
+   "佩索阿"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/xZA17IBD4W5h5AybG5wVSg__original/img/sH06hAdCPFqIG5l8HffGKPnyiqk=/0x0/filters:format(jpeg)/pic6255216.jpg",
+  "miniature": "https://cf.geekdo-images.com/xZA17IBD4W5h5AybG5wVSg__small/img/KVmotBr3JfxRJQyjl1cmaN1SXNE=/fit-in/200x150/filters:strip_icc()/pic6255216.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   45,
+   75
+  ],
+  "age": 10,
+  "poids": 2.64,
+  "votes": 533,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "petits-meurtres-faits-divers": {
+  "bgg_id": 29805,
+  "type": "boardgame",
+  "nom": "Petits Meurtres & Faits Divers",
+  "noms": [
+   "Petits Meurtres & Faits Divers",
+   "Ein bisschen Mord muss sein"
+  ],
+  "annee": 2007,
+  "image": "https://cf.geekdo-images.com/b83e8YY4kwg6YZ6nMYQqRA__original/img/y-q2recdQ3TN-aaF7IxQwpf6_hg=/0x0/filters:format(jpeg)/pic575745.jpg",
+  "miniature": "https://cf.geekdo-images.com/b83e8YY4kwg6YZ6nMYQqRA__small/img/64TZ_KOP9OZzIsbN7ko73Hb5oPE=/fit-in/200x150/filters:strip_icc()/pic575745.jpg",
+  "joueurs": [
+   4,
+   7
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 12,
+  "poids": 1.74,
+  "votes": 619,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "pili-pili": {
+  "bgg_id": 453584,
+  "type": "boardgame",
+  "nom": "Pili Pili",
+  "noms": [
+   "Pili Pili"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/6-zP899RfG38NtabuFPLxA__original/img/PCKxK1gMAXu2JFS6gc7HsDAZKZg=/0x0/filters:format(jpeg)/pic9414140.jpg",
+  "miniature": "https://cf.geekdo-images.com/6-zP899RfG38NtabuFPLxA__small/img/Wrajabcikz78Chy1DeFwY3zZR1k=/fit-in/200x150/filters:strip_icc()/pic9414140.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 8,
+  "poids": 1.17,
+  "votes": 1087,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "port-royal": {
+  "bgg_id": 156009,
+  "type": "boardgame",
+  "nom": "Port Royal",
+  "noms": [
+   "Port Royal",
+   "Port Rojal",
+   "Πορτ Ρουαγιάλ",
+   "Порт Роял",
+   "Порт-Ройал",
+   "ポートロイヤル",
+   "皇家港",
+   "포트 로얄"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__original/img/NglW8f48YV2Guo7yAcHjPc-wKMM=/0x0/filters:format(jpeg)/pic1949286.jpg",
+  "miniature": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__small/img/uiCYTRqVF3TMqfpFGM-O0az_Q4A=/fit-in/200x150/filters:strip_icc()/pic1949286.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   50
+  ],
+  "age": 8,
+  "poids": 1.64,
+  "votes": 19507,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 565,
+    "nom": "Port Royal",
+    "annee": 2000,
+    "votes": 162
+   }
+  ]
+ },
+ "port-royal-big-box": {
+  "bgg_id": 331265,
+  "type": "boardgame",
+  "nom": "Port Royal: Big Box",
+  "noms": [
+   "Port Royal: Big Box",
+   "Порт Ройал: полное издание",
+   "Порт Роял: голяма кутия",
+   "Порт-Роял. Повне видання",
+   "皇家港大盒版"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/T2czH3s3vbNV0pf1bZhhQQ__original/img/JjOQBblshAUuKKtYxIqQ3CKM4bM=/0x0/filters:format(jpeg)/pic6265475.jpg",
+  "miniature": "https://cf.geekdo-images.com/T2czH3s3vbNV0pf1bZhhQQ__small/img/NXTT9UmuP8b6xTn0_6kSF7bcRB8=/fit-in/200x150/filters:strip_icc()/pic6265475.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   20,
+   50
+  ],
+  "age": 8,
+  "poids": 1.76,
+  "votes": 4246,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 356484,
+    "nom": "Port Royal: Big Box – The Instructor Promo Pack",
+    "annee": 2022,
+    "votes": 99
+   }
+  ]
+ },
+ "presages": {
+  "bgg_id": 428787,
+  "type": "boardgame",
+  "nom": "Omens",
+  "noms": [
+   "Omens",
+   "Oméa",
+   "Présages",
+   "Presagi",
+   "Vision",
+   "Znamení",
+   "Знамения",
+   "奧秘小隊",
+   "프리세이지"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/WU7pL8cFTYx7iDVU_UtOzw__original/img/X24PD_1CpCqsmGBSgwPnTB6QhOY=/0x0/filters:format(png)/pic9504349.png",
+  "miniature": "https://cf.geekdo-images.com/WU7pL8cFTYx7iDVU_UtOzw__small/img/X8kd447bN17NIEmeU2GqkLeZ3ac=/fit-in/200x150/filters:strip_icc()/pic9504349.png",
+  "joueurs": [
+   4,
+   6
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 8,
+  "poids": 1.83,
+  "votes": 894,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "q-e-quantitative-easing": {
+  "bgg_id": 266830,
+  "type": "boardgame",
+  "nom": "QE",
+  "noms": [
+   "QE",
+   "Q.E.",
+   "量化寬鬆"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/47o_swlkRbfpMH3hnFZgtA__original/img/V6-uacjfLFXQyOVHcLmEOVoZgf8=/0x0/filters:format(png)/pic4383594.png",
+  "miniature": "https://cf.geekdo-images.com/47o_swlkRbfpMH3hnFZgtA__small/img/gT07BJ5Ynlopp-UIQRIySERKUmI=/fit-in/200x150/filters:strip_icc()/pic4383594.png",
+  "joueurs": [
+   3,
+   5
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 8,
+  "poids": 1.55,
+  "votes": 8326,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 209136,
+    "nom": "Q.E.",
+    "annee": 2017,
+    "votes": 345
+   }
+  ]
+ },
+ "res-arcana": {
+  "bgg_id": 262712,
+  "type": "boardgame",
+  "nom": "Res Arcana",
+  "noms": [
+   "Res Arcana",
+   "Рес Аркана",
+   "レス・アルカナ",
+   "奧法之戰",
+   "레즈 아르카나"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/gcALy45JfcjyKUn6T3mBIQ__original/img/YLSAurBSWEGi3PHsuQWi8St_0Yg=/0x0/filters:format(jpeg)/pic4422847.jpg",
+  "miniature": "https://cf.geekdo-images.com/gcALy45JfcjyKUn6T3mBIQ__small/img/5cPMxq_X6VIO8l2t1_6H7C_KqrU=/fit-in/200x150/filters:strip_icc()/pic4422847.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 12,
+  "poids": 2.66,
+  "votes": 26481,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "revelations": {
+  "bgg_id": 92098,
+  "type": "boardgame",
+  "nom": "Revelations",
+  "noms": [
+   "Revelations"
+  ],
+  "annee": 0,
+  "image": "https://cf.geekdo-images.com/XeuenBUXNbOG8WrbWrVLUg__original/img/F8WoOrOr9EQKRsSuaNM_6B2tNLs=/0x0/filters:format(jpeg)/pic963207.jpg",
+  "miniature": "https://cf.geekdo-images.com/XeuenBUXNbOG8WrbWrVLUg__small/img/v9bianJNnyX_IOKcuVRR-XxsZSg=/fit-in/200x150/filters:strip_icc()/pic963207.jpg",
+  "joueurs": [
+   5,
+   10
+  ],
+  "duree": [
+   0,
+   0
+  ],
+  "age": 18,
+  "poids": 1.0,
+  "votes": 8,
+  "confiance": "probable",
+  "autres": [
+   {
+    "bgg_id": 205761,
+    "nom": "Dixit: Revelations",
+    "annee": 2016,
+    "votes": 2305
+   },
+   {
+    "bgg_id": 269072,
+    "nom": "Feelinks Revelations",
+    "annee": 2019,
+    "votes": 89
+   },
+   {
+    "bgg_id": 284695,
+    "nom": "Legendary: A Marvel Deck Building Game – Revelations",
+    "annee": 2019,
+    "votes": 547
+   }
+  ]
+ },
+ "ricochet-a-la-poursuite-du-comte-courant": {
+  "bgg_id": 319604,
+  "type": "boardgame",
+  "nom": "Ricochet: A la poursuite du Comte courant",
+  "noms": [
+   "Ricochet: A la poursuite du Comte courant"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/1pTVunrFgUq9mTNLJjF6mw__original/img/ztnoUhyrXrfbqWOnODlOKNwqKnk=/0x0/filters:format(jpeg)/pic5657959.jpg",
+  "miniature": "https://cf.geekdo-images.com/1pTVunrFgUq9mTNLJjF6mw__small/img/g5_hXavEpGWswG-Pb-75fV1DcCc=/fit-in/200x150/filters:strip_icc()/pic5657959.jpg",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 14,
+  "poids": 1.36,
+  "votes": 261,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "riftforce": {
+  "bgg_id": 291859,
+  "type": "boardgame",
+  "nom": "Riftforce",
+  "noms": [
+   "Riftforce",
+   "Riftforce. Битва Стихий",
+   "Riftforce. Сила розлому",
+   "リフトフォース",
+   "决斗裂谷"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/nq48jZJYZkp96pe1URln1w__original/img/PKVINbrGTn1-_Egxn2lukaSe5Lw=/0x0/filters:format(png)/pic6205691.png",
+  "miniature": "https://cf.geekdo-images.com/nq48jZJYZkp96pe1URln1w__small/img/2P7n0MozONuD7pRMSzyUmZ-f44E=/fit-in/200x150/filters:strip_icc()/pic6205691.png",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 10,
+  "poids": 2.12,
+  "votes": 3690,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "romeo-et-juliette": null,
+ "root": {
+  "bgg_id": 237182,
+  "type": "boardgame",
+  "nom": "Root",
+  "noms": [
+   "Root",
+   "Root Macht und Recht im Waldland",
+   "Root: A Game of Woodland Might and Right",
+   "Корни",
+   "ルート ～はるけき森のどうぶつ戦記～",
+   "茂林源記",
+   "루트"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__original/img/E0s2LvtFA1L5YKk-_44D4u2VD2s=/0x0/filters:format(jpeg)/pic4254509.jpg",
+  "miniature": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__small/img/ACovMZzGGIsBRyEQXFnsT8282NM=/fit-in/200x150/filters:strip_icc()/pic4254509.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 14,
+  "poids": 3.84,
+  "votes": 67633,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "schotten-totten": {
+  "bgg_id": 372,
+  "type": "boardgame",
+  "nom": "Schotten Totten",
+  "noms": [
+   "Schotten Totten",
+   "Ludi Škoti",
+   "Schotten-Totten",
+   "Skol ty Skoty!",
+   "Spór o Bór",
+   "Шотен Тотен",
+   "쇼텐 토텐"
+  ],
+  "annee": 1999,
+  "image": "https://cf.geekdo-images.com/69mwXe7c6HNYmT6S35Y4zg__original/img/C5YBiD7Qhpkf5FO1GteEjo9KRVE=/0x0/filters:format(jpeg)/pic2932872.jpg",
+  "miniature": "https://cf.geekdo-images.com/69mwXe7c6HNYmT6S35Y4zg__small/img/97DW-2XWDrSSkgy3XnUJ7f7tLiQ=/fit-in/200x150/filters:strip_icc()/pic2932872.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.67,
+  "votes": 14835,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "scythe": {
+  "bgg_id": 169786,
+  "type": "boardgame",
+  "nom": "Scythe",
+  "noms": [
+   "Scythe",
+   "Sçythe",
+   "Коса",
+   "Серп",
+   "大鎌戦役",
+   "鐮刀戰爭",
+   "사이드",
+   "사이쓰"
+  ],
+  "annee": 2016,
+  "image": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__original/img/HlDb9F365w0tSP8uD1vf1pfniQE=/0x0/filters:format(jpeg)/pic3163924.jpg",
+  "miniature": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__small/img/eQ69OEDdjYjfKg6q5Navee87skU=/fit-in/200x150/filters:strip_icc()/pic3163924.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   115,
+   115
+  ],
+  "age": 14,
+  "poids": 3.45,
+  "votes": 95643,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "sea-salt-paper": {
+  "bgg_id": 367220,
+  "type": "boardgame",
+  "nom": "Sea Salt & Paper",
+  "noms": [
+   "Sea Salt & Paper",
+   "Morska so i papir",
+   "Océanos de Papel",
+   "Papel & Mar Salgado",
+   "Papierowe Morze",
+   "Papírhajó a tengeren",
+   "Papírové moře",
+   "Θάλασσα Χαρτί & Αλάτι",
+   "Море, соль, бумага",
+   "Паперові океани",
+   "ทะเล เกลือ และเรือพับ",
+   "シーソルト＆ペーパー",
+   "海盐折纸",
+   "海鹽摺紙",
+   "종이와 바다"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/CIh_rXKoRw9z8K0PJxT8nQ__original/img/AX2wyHhWFgVh5OArXAjVHY-nFZg=/0x0/filters:format(jpeg)/pic6973911.jpg",
+  "miniature": "https://cf.geekdo-images.com/CIh_rXKoRw9z8K0PJxT8nQ__small/img/Jh6NjibuHeYrZtSsAUXq82B1fTQ=/fit-in/200x150/filters:strip_icc()/pic6973911.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   45
+  ],
+  "age": 8,
+  "poids": 1.5,
+  "votes": 25766,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "seasons": {
+  "bgg_id": 108745,
+  "type": "boardgame",
+  "nom": "Seasons",
+  "noms": [
+   "Seasons",
+   "Évszakok",
+   "Pory Roku",
+   "Пори року",
+   "Сезоны",
+   "十二季節の魔法使い",
+   "四季物語",
+   "시즌스"
+  ],
+  "annee": 2012,
+  "image": "https://cf.geekdo-images.com/awmZ9rYy-hTgea6Vdp_OoQ__original/img/bQ_yFa_JI_B8y3N4nfXcXYU_tE0=/0x0/filters:format(jpeg)/pic1299390.jpg",
+  "miniature": "https://cf.geekdo-images.com/awmZ9rYy-hTgea6Vdp_OoQ__small/img/OBVCWq284XUhX2sKlMwoilFfuGk=/fit-in/200x150/filters:strip_icc()/pic1299390.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 14,
+  "poids": 2.78,
+  "votes": 26835,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "secret-hitler": {
+  "bgg_id": 188834,
+  "type": "boardgame",
+  "nom": "Secret Hitler",
+  "noms": [
+   "Secret Hitler",
+   "揭秘希特勒"
+  ],
+  "annee": 2016,
+  "image": "https://cf.geekdo-images.com/NSHhYZa7alkBYHqKzVwSIQ__original/img/1Azw2ZJ2Pz3hLDH0Lnjr-2Dpur4=/0x0/filters:format(jpeg)/pic9911416.jpg",
+  "miniature": "https://cf.geekdo-images.com/NSHhYZa7alkBYHqKzVwSIQ__small/img/xW_9KATDskdCSjcujBF_Injx5Rk=/fit-in/200x150/filters:strip_icc()/pic9911416.jpg",
+  "joueurs": [
+   5,
+   10
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 13,
+  "poids": 1.74,
+  "votes": 36181,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "shadow-house-mascarade": {
+  "bgg_id": 400268,
+  "type": "boardgame",
+  "nom": "Shadow House: Masquerade",
+  "noms": [
+   "Shadow House: Masquerade",
+   "Mord in der Shadow-Villa",
+   "Vražda v sídle Stínů",
+   "Загадка дома Теней",
+   "섀도우 하우스: 가장무도회"
+  ],
+  "annee": 2023,
+  "image": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__original/img/1SZ3sy-TVdyIUVRbecpITUeBvYc=/0x0/filters:format(png)/pic8308469.png",
+  "miniature": "https://cf.geekdo-images.com/vWIqbEsP347-VO-_UybIdg__small/img/Cqlxjn5OaMp5sygkN3eWb0c7i5g=/fit-in/200x150/filters:strip_icc()/pic8308469.png",
+  "joueurs": [
+   3,
+   8
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 8,
+  "poids": 1.8,
+  "votes": 195,
+  "confiance": "probable",
+  "autres": [
+   {
+    "bgg_id": 406974,
+    "nom": "Shadow House: The Code",
+    "annee": 2024,
+    "votes": 18
+   },
+   {
+    "bgg_id": 348432,
+    "nom": "Necromunda: House of Shadow",
+    "annee": 2021,
+    "votes": 2
+   },
+   {
+    "bgg_id": 452384,
+    "nom": "Rangers of Shadow Deep: House of Spiders",
+    "annee": 2025,
+    "votes": 1
+   }
+  ]
+ },
+ "shadows-amsterdam": {
+  "bgg_id": 246297,
+  "type": "boardgame",
+  "nom": "Shadows: Amsterdam",
+  "noms": [
+   "Shadows: Amsterdam",
+   "Cienie: Amsterdam",
+   "Lépten-nyomon: Amszterdam",
+   "Тени. Амстердам",
+   "シャドウズ－アムステルダム",
+   "암스테르담 탐정사무소"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/8Ng748hjEj51Ewz1dhMIrA__original/img/fs6akH_7usdwZ00qgQK0Ozwq_P8=/0x0/filters:format(jpeg)/pic4176830.jpg",
+  "miniature": "https://cf.geekdo-images.com/8Ng748hjEj51Ewz1dhMIrA__small/img/gNhk6GH8wnGhry6jr6J44FFgSjQ=/fit-in/200x150/filters:strip_icc()/pic4176830.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 1.31,
+  "votes": 2303,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 263984,
+    "nom": "Shadows: Amsterdam Promo tile",
+    "annee": 2018,
+    "votes": 16
+   },
+   {
+    "bgg_id": 269513,
+    "nom": "Shadows: Amsterdam – Tournament Promo Tile #1",
+    "annee": 2018,
+    "votes": 8
+   },
+   {
+    "bgg_id": 269512,
+    "nom": "Shadows: Amsterdam – Tournament Promo Tile #2",
+    "annee": 2018,
+    "votes": 3
+   }
+  ]
+ },
+ "similo-contes": {
+  "bgg_id": 268620,
+  "type": "boardgame",
+  "nom": "Similo",
+  "noms": [
+   "Similo",
+   "SIMILO ΠΑΡΑΜΥΘΙΑ",
+   "Similo: 10 Years of Horribleness",
+   "Similo: Állatok",
+   "Similo: Animales",
+   "Similo: Animales Fantásticos",
+   "Similo: Animales Salvajes",
+   "Similo: Animali",
+   "Similo: Animali Fantastici e Dove Trovarli",
+   "Similo: Animali Selvaggi",
+   "Similo: Animals",
+   "Similo: Animaux",
+   "Similo: Animaux Fantastiques",
+   "Similo: Animaux Sauvages",
+   "Similo: Aquatic Animals",
+   "Similo: Báje",
+   "Similo: Basme",
+   "Similo: Baśnie",
+   "Similo: Batman",
+   "Similo: Board Games '22",
+   "Similo: Board Games '23",
+   "Similo: Board Games '24",
+   "Similo: Board Games '25",
+   "Similo: Board Games '26",
+   "Similo: Brividi",
+   "Similo: Contes",
+   "Similo: Contos",
+   "Similo: Der Herr der Ringe",
+   "Similo: Dieren",
+   "Similo: El Señor de los Anillos",
+   "Similo: Espeluznante",
+   "Similo: Fables",
+   "Similo: Fábulas",
+   "Similo: Fantastic Beasts and Where to Find Them",
+   "Similo: Fantastická zvířata",
+   "Similo: Fiabe",
+   "Similo: Geschichte",
+   "Similo: Halloween",
+   "Similo: Harry Potter",
+   "Similo: Histoire",
+   "Similo: Historia",
+   "Similo: História",
+   "Similo: Historie",
+   "Similo: History",
+   "Similo: Il Signore degli Anelli",
+   "Similo: Istorie",
+   "Similo: Jurassic World",
+   "Similo: Le Seigneur des Anneaux",
+   "Similo: Märchen",
+   "Similo: Meraviglie del Mondo",
+   "Similo: Merveilles",
+   "Similo: Mesék",
+   "Similo: Miti",
+   "Similo: Mitos",
+   "Similo: Mítosz",
+   "Similo: Mity",
+   "Similo: Monstres",
+   "Similo: Monstros",
+   "Similo: Mythen",
+   "Similo: Mythes",
+   "Similo: Myths",
+   "Similo: O Senhor dos Anéis",
+   "Similo: Pán prstenů",
+   "Similo: Phantastische Tierwesen",
+   "Similo: Pod hladinou",
+   "Similo: Pohádky",
+   "Similo: Rémségek",
+   "Similo: Safari",
+   "Similo: Spookies",
+   "Similo: Sprookjes",
+   "Similo: Storia",
+   "Similo: Strašidla",
+   "Similo: The Lord of the Rings",
+   "Similo: Tiere",
+   "Similo: Történelem",
+   "Similo: Vadállatok",
+   "Similo: Wassertiere",
+   "Similo: Wild Animals",
+   "Similo: Wilde Dieren",
+   "Similo: Wilde Tiere",
+   "Similo: Wonders",
+   "Similo: Zvířata",
+   "Similo: ΜΥΘΟΛΟΓΙΑ",
+   "Similo: Животные",
+   "Similo: Зоопарк",
+   "Similo: История",
+   "Similo: Мифы",
+   "Similo: Океаны",
+   "Similo: Сказки",
+   "Similo: Страшилки",
+   "Сіміло. Тварини",
+   "シミロ：アニマル",
+   "シミロ：ワイルドアニマル",
+   "性格靈通：動物",
+   "性格靈通：哈利波特",
+   "性格靈通：寓言",
+   "性格靈通：歷史",
+   "性格靈通：神話",
+   "性格靈通：鬼怪",
+   "시밀로: Halloween",
+   "시밀로: 동화편",
+   "시밀로: 신화편",
+   "시밀로: 역사편"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/Xy1gnRdSifKUXwogrlS9gA__original/img/7bdgd7RnV1nUvcwlYNWIhQd-VlE=/0x0/filters:format(jpeg)/pic9916239.jpg",
+  "miniature": "https://cf.geekdo-images.com/Xy1gnRdSifKUXwogrlS9gA__small/img/ZARehxKjq6GJdBmY8Z9V0cAXbJY=/fit-in/200x150/filters:strip_icc()/pic9916239.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   10,
+   15
+  ],
+  "age": 7,
+  "poids": 1.05,
+  "votes": 8247,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "skull-king": {
+  "bgg_id": 150145,
+  "type": "boardgame",
+  "nom": "Skull King",
+  "noms": [
+   "Skull King",
+   "Grandpa Beck's Scheming and Skulking",
+   "Grandpa Beck's Skull King",
+   "Piraten Bridge",
+   "Skull King: Král lebek",
+   "スカルキング",
+   "骷髏王",
+   "스컬킹"
+  ],
+  "annee": 2013,
+  "image": "https://cf.geekdo-images.com/1qvA21HdRaPYwrn4tGDNaQ__original/img/Vn6PK_Ue5TX14oQ5uau4XICHEJU=/0x0/filters:format(jpeg)/pic8689185.jpg",
+  "miniature": "https://cf.geekdo-images.com/1qvA21HdRaPYwrn4tGDNaQ__small/img/3tBwuRBxhDuhcTvA1g-IjVuUXqY=/fit-in/200x150/filters:strip_icc()/pic8689185.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "poids": 1.73,
+  "votes": 16977,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "sky-team": {
+  "bgg_id": 373106,
+  "type": "boardgame",
+  "nom": "Sky Team",
+  "noms": [
+   "Sky Team",
+   "Halo wieża",
+   "A légi társaság",
+   "Nebeski tim",
+   "Sky Team: Προσδεθείτε!",
+   "Крутое пике",
+   "Пілоти",
+   "スカイチーム",
+   "天合小队",
+   "天合小隊",
+   "스카이 팀"
+  ],
+  "annee": 2023,
+  "image": "https://cf.geekdo-images.com/uXMeQzNenHb3zK7Hoa6b2w__original/img/mWOQnkpyYBorh_Y1-0Y2o-ew17k=/0x0/filters:format(jpeg)/pic7398904.jpg",
+  "miniature": "https://cf.geekdo-images.com/uXMeQzNenHb3zK7Hoa6b2w__small/img/WyPClajMWU9lV5BdCXiZnqdZgmU=/fit-in/200x150/filters:strip_icc()/pic7398904.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 2.04,
+  "votes": 36883,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "skyjo": {
+  "bgg_id": 204135,
+  "type": "boardgame",
+  "nom": "Skyjo",
+  "noms": [
+   "Skyjo"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/NMNeoJY6aU6C2EJz67YEfA__original/img/VR-7OxQlkuNRvSwYg9_M7aUn_zI=/0x0/filters:format(jpeg)/pic4559127.jpg",
+  "miniature": "https://cf.geekdo-images.com/NMNeoJY6aU6C2EJz67YEfA__small/img/qUkEv5300qGWNc_dq9dcChMlaXQ=/fit-in/200x150/filters:strip_icc()/pic4559127.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   15,
+   45
+  ],
+  "age": 8,
+  "poids": 1.06,
+  "votes": 7595,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "small-world-of-warcraft": {
+  "bgg_id": 309630,
+  "type": "boardgame",
+  "nom": "Small World of Warcraft",
+  "noms": [
+   "Small World of Warcraft",
+   "スモールワールド・オブ・ウォークラフト",
+   "小小魔兽世界",
+   "스몰 월드 오브 워크래프트"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/KVLeGFlhzRVDHILRABi-Vg__original/img/bxdc4acrih9phJ951CswF5-aCHg=/0x0/filters:format(png)/pic5643225.png",
+  "miniature": "https://cf.geekdo-images.com/KVLeGFlhzRVDHILRABi-Vg__small/img/bn16cR_XTwbrR6y4OEK3CZBGXD8=/fit-in/200x150/filters:strip_icc()/pic5643225.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   40,
+   80
+  ],
+  "age": 8,
+  "poids": 2.67,
+  "votes": 4849,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "space-gate-odyssey": {
+  "bgg_id": 266179,
+  "type": "boardgame",
+  "nom": "Space Gate Odyssey",
+  "noms": [
+   "Space Gate Odyssey",
+   "太空之门：奥德赛"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/oXSexkDmjfkaomjkUzUI3Q__original/img/zqDQ61dmWI-qTLjVzvC18gyKrmM=/0x0/filters:format(jpeg)/pic4924648.jpg",
+  "miniature": "https://cf.geekdo-images.com/oXSexkDmjfkaomjkUzUI3Q__small/img/EzH7Oge6bjAZK8Tmq3Oq--Gb5ME=/fit-in/200x150/filters:strip_icc()/pic4924648.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "poids": 2.78,
+  "votes": 1200,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "spicy": {
+  "bgg_id": 299169,
+  "type": "boardgame",
+  "nom": "Spicy",
+  "noms": [
+   "Spicy",
+   "3 Tigres",
+   "Papreno",
+   "Pikantní kočky",
+   "Spicy สไปซี่",
+   "Spicy: Khi loài mèo ăn cay",
+   "Spicy: Η Μάχη των Μπαχαρικών",
+   "Спайси",
+   "حار نار",
+   "スパイシー",
+   "唬辣派对",
+   "貓吃3辣",
+   "스파이시"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__original/img/dH1wpQ36ZJDG-uur4JAAcoz8CY8=/0x0/filters:format(png)/pic5181748.png",
+  "miniature": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__small/img/nyTH5PgSWie1DZMZVJ7tnzEL-hk=/fit-in/200x150/filters:strip_icc()/pic5181748.png",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 10,
+  "poids": 1.29,
+  "votes": 8597,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "splendor-marvel": {
+  "bgg_id": 293296,
+  "type": "boardgame",
+  "nom": "Splendor: Marvel",
+  "noms": [
+   "Splendor: Marvel",
+   "Розкіш: Marvel",
+   "璀璨宝石：漫威",
+   "璀璨寶石: 漫威",
+   "스플렌더 마블"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/2thZjcw0ZvrsP09PDz002Q__original/img/2UIhoNUKWD5BxIZ6JPd4vmlPOzY=/0x0/filters:format(jpeg)/pic5585867.jpg",
+  "miniature": "https://cf.geekdo-images.com/2thZjcw0ZvrsP09PDz002Q__small/img/lbZohm7uJ7OcwM0GmrOw9Y5WEVo=/fit-in/200x150/filters:strip_icc()/pic5585867.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 10,
+  "poids": 1.8,
+  "votes": 6780,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 369960,
+    "nom": "Splendor: Marvel – Helicarrier/Hydra Base Promo Location Tile",
+    "annee": 2022,
+    "votes": 7
+   }
+  ]
+ },
+ "spy-club": {
+  "bgg_id": 227545,
+  "type": "boardgame",
+  "nom": "Spy Club",
+  "noms": [
+   "Spy Club"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/xLnhOSVnyztbTCu4R2LpXA__original/img/JBnqWXJHHD_VT0xaTl4Qkq21m4Y=/0x0/filters:format(jpeg)/pic3730607.jpg",
+  "miniature": "https://cf.geekdo-images.com/xLnhOSVnyztbTCu4R2LpXA__small/img/7VjxauzgJ2yKessjrbcwWYHU1FA=/fit-in/200x150/filters:strip_icc()/pic3730607.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   45,
+   45
+  ],
+  "age": 10,
+  "poids": 2.17,
+  "votes": 867,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "star-realms": {
+  "bgg_id": 147020,
+  "type": "boardgame",
+  "nom": "Star Realms",
+  "noms": [
+   "Star Realms",
+   "Tărâmul stelelor",
+   "Звёздные империи",
+   "Зоряні битви",
+   "星域奇航"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__original/img/QXgamCDRuBoRJyU1PQjeh58Pvr8=/0x0/filters:format(jpeg)/pic1903816.jpg",
+  "miniature": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__small/img/s_CE1b1XXUnYj9auTPhLrvkNsYA=/fit-in/200x150/filters:strip_icc()/pic1903816.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 12,
+  "poids": 1.91,
+  "votes": 48744,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 355199,
+    "nom": "Star Realms",
+    "annee": 2021,
+    "votes": 524
+   }
+  ]
+ },
+ "stranger-things-attack-of-the-mind-flayer": {
+  "bgg_id": 361457,
+  "type": "boardgame",
+  "nom": "Stranger Things: Attack of the Mind Flayer",
+  "noms": [
+   "Stranger Things: Attack of the Mind Flayer"
+  ],
+  "annee": 2022,
+  "image": "https://cf.geekdo-images.com/RzwBW2Fm-VOfaGzOxbvVrg__original/img/MtrejFfjuot6VmatNKQU-pRIvps=/0x0/filters:format(png)/pic6832156.png",
+  "miniature": "https://cf.geekdo-images.com/RzwBW2Fm-VOfaGzOxbvVrg__small/img/KvEqiErN_YjiIDaMijuMkRTuoXA=/fit-in/200x150/filters:strip_icc()/pic6832156.png",
+  "joueurs": [
+   4,
+   10
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 1.12,
+  "votes": 289,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "sucre-ou-sale": {
+  "bgg_id": 370444,
+  "type": "boardgame",
+  "nom": "Hard to Get",
+  "noms": [
+   "Hard to Get",
+   "Forró nyomon",
+   "Nie ma lekko",
+   "Sucré ou salé ?",
+   "갈팡질팡"
+  ],
+  "annee": 2023,
+  "image": "https://cf.geekdo-images.com/QgJSL_n6tmyQjW9r86h2AA__original/img/IrVBWJ2kkvwz9PuJJEMaRX5v3g0=/0x0/filters:format(jpeg)/pic7078750.jpg",
+  "miniature": "https://cf.geekdo-images.com/QgJSL_n6tmyQjW9r86h2AA__small/img/RzvK7eqhNEEjKAtR1jZ0MQ1vQro=/fit-in/200x150/filters:strip_icc()/pic7078750.jpg",
+  "joueurs": [
+   2,
+   12
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 10,
+  "poids": 1.14,
+  "votes": 601,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "sur-une-echelle-de-1-a-t-rex": null,
+ "sushi-go": {
+  "bgg_id": 133473,
+  "type": "boardgame",
+  "nom": "Sushi Go!",
+  "noms": [
+   "Sushi Go!",
+   "Tidal",
+   "Суши карты",
+   "Суші? Так!",
+   "סושי Go!",
+   "يلا سوشي",
+   "寿司管够",
+   "迴轉壽司",
+   "초밥왕"
+  ],
+  "annee": 2013,
+  "image": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__original/img/5vRsn2TT9eJmq27i9HtLWKpB_xs=/0x0/filters:format(jpeg)/pic1900075.jpg",
+  "miniature": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__small/img/6XF493O0tSyLyZP5ArlcZrOTMXQ=/fit-in/200x150/filters:strip_icc()/pic1900075.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "poids": 1.16,
+  "votes": 53750,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "symbiose": {
+  "bgg_id": 432451,
+  "type": "boardgame",
+  "nom": "Symbiosis",
+  "noms": [
+   "Symbiosis",
+   "Rybníček",
+   "Simbiosis",
+   "Symbiose",
+   "Symbiose: Les catacombes de Paris",
+   "Симбиоз",
+   "심비오스"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/iusdUDYDLwzbcqnauBOGBw__original/img/bZcNxnKXVyaFBs7MiolUyJGuCro=/0x0/filters:format(png)/pic9581741.png",
+  "miniature": "https://cf.geekdo-images.com/iusdUDYDLwzbcqnauBOGBw__small/img/5fD4-HrS1K5Ld7QIS658UHOHGLM=/fit-in/200x150/filters:strip_icc()/pic9581741.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   10,
+   20
+  ],
+  "age": 8,
+  "poids": 1.11,
+  "votes": 1359,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "t-i-m-e-stories": {
+  "bgg_id": 146508,
+  "type": "boardgame",
+  "nom": "T.I.M.E Stories",
+  "noms": [
+   "T.I.M.E Stories",
+   "T.I.MEストーリーズ",
+   "Time Stories",
+   "Агентство «ВРЕМЯ»",
+   "时间守望",
+   "時空探案",
+   "타임 스토리즈"
+  ],
+  "annee": 2015,
+  "image": "https://cf.geekdo-images.com/XmwCsjQ3C1Ul53ZN2o8Q-Q__original/img/sUuboe9L4_nrIokyjAE74uklCjE=/0x0/filters:format(png)/pic2617634.png",
+  "miniature": "https://cf.geekdo-images.com/XmwCsjQ3C1Ul53ZN2o8Q-Q__small/img/tTU1YVtab-cN5gCdagINowvVA2g=/fit-in/200x150/filters:strip_icc()/pic2617634.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 12,
+  "poids": 2.59,
+  "votes": 28993,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "tag-team": {
+  "bgg_id": 434906,
+  "type": "boardgame",
+  "nom": "Tag Team",
+  "noms": [
+   "Tag Team",
+   "Tag Team. Поєдинок",
+   "Двое на двое",
+   "タッグチーム",
+   "双侠小队",
+   "태그팀"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/sLSlzWRe8Ixnksqawkzb3Q__original/img/EylfRGx2qLzoQ3scqz19GPQYxo0=/0x0/filters:format(jpeg)/pic8805857.jpg",
+  "miniature": "https://cf.geekdo-images.com/sLSlzWRe8Ixnksqawkzb3Q__small/img/O9Kg90i8kSi8N2ndrOKXaTTrQXE=/fit-in/200x150/filters:strip_icc()/pic8805857.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 10,
+  "poids": 2.12,
+  "votes": 5542,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "terraforming-mars": {
+  "bgg_id": 167791,
+  "type": "boardgame",
+  "nom": "Terraforming Mars",
+  "noms": [
+   "Terraforming Mars",
+   "A Mars terraformálása",
+   "Mars: Teraformace",
+   "Teraformiranje Marsa",
+   "Terraformacja Marsa",
+   "Terraformarea Planetei Marte",
+   "Terraforming Mars: Ο Αποικισμός Του Άρη",
+   "Покорение Марса",
+   "Тераформирай Марс",
+   "Тераформування Марса",
+   "חיים על מאדים",
+   "टेराफॉर्मिंग मार्स",
+   "พลิกพิภพดาวอังคาร",
+   "テラフォーミング・マーズ",
+   "殖民火星",
+   "重塑火星",
+   "테라포밍 마스"
+  ],
+  "annee": 2016,
+  "image": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__original/img/thIqWDnH9utKuoKVEUqveDixprI=/0x0/filters:format(jpeg)/pic3536616.jpg",
+  "miniature": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__small/img/BTxqxgYay5tHJfVoJ2NF5g43_gA=/fit-in/200x150/filters:strip_icc()/pic3536616.jpg",
+  "joueurs": [
+   1,
+   5
+  ],
+  "duree": [
+   120,
+   120
+  ],
+  "age": 12,
+  "poids": 3.27,
+  "votes": 116488,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "the-crew-la-quete-de-la-planete-nine": {
+  "bgg_id": 284083,
+  "type": "boardgame",
+  "nom": "The Crew: The Quest for Planet Nine",
+  "noms": [
+   "The Crew: The Quest for Planet Nine",
+   "The Crew",
+   "The Crew: Alla Scoperta del Pianeta Nove",
+   "The Crew: En quête de la neuvième planète",
+   "The Crew: În căutarea celei de-a noua planete",
+   "The Crew: Iskanje devetega planeta",
+   "The Crew: Küldetés a 9. bolygóhoz",
+   "De Crew: Op weg naar de 9e Planeet",
+   "Die Crew: Reist gemeinsam zum 9. Planeten",
+   "Keşif: Gezegen 9 Görevi",
+   "Odysea: Společně k deváté planetě",
+   "Posada: Potraga za devetom planetom",
+   "A Tripulação: Em Busca do Nono Planeta",
+   "La Tripulación: En busca del noveno planeta",
+   "Załoga: W poszukiwaniu dziewiątej planety",
+   "Η Αποστολή: Αναζητώντας τον Ένατο Πλανήτη",
+   "Екипаж",
+   "Екіпаж: Пошуки дев'ятої планети",
+   "Экипаж: Экспедиция к девятой планете",
+   "הצוות: המסע לכוכב הלכת תשע",
+   "ザ・クルー 第９惑星の探索",
+   "星際探險隊",
+   "스페이스 크루: 9번째 행성을 찾아서"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__original/img/Q-ZkgnuBu9OTBr7J3qnqPjqamAE=/0x0/filters:format(jpeg)/pic5687013.jpg",
+  "miniature": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__small/img/et-fnuozyOdBOVL-5kSS3_7I8fw=/fit-in/200x150/filters:strip_icc()/pic5687013.jpg",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 1.97,
+  "votes": 50115,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 213500,
+    "nom": "1672: The Lost Crew",
+    "annee": 2016,
+    "votes": 65
+   },
+   {
+    "bgg_id": 383012,
+    "nom": "The 13th Street Crew",
+    "annee": 2024,
+    "votes": 45
+   },
+   {
+    "bgg_id": 285574,
+    "nom": "Baby Crews",
+    "annee": 2019,
+    "votes": 20
+   }
+  ]
+ },
+ "the-gang": {
+  "bgg_id": 411567,
+  "type": "boardgame",
+  "nom": "The Gang",
+  "noms": [
+   "The Gang",
+   "Gang",
+   "GANG POKER ギャングポーカー",
+   "Kultakopla",
+   "Pokeriștii",
+   "纸牌帮"
+  ],
+  "annee": 2024,
+  "image": "https://cf.geekdo-images.com/ydwU0FMlRVa6wt8tOu1tgg__original/img/RT9ajRhK-eHlBJgsksL9rJQHIuk=/0x0/filters:format(jpeg)/pic7962719.jpg",
+  "miniature": "https://cf.geekdo-images.com/ydwU0FMlRVa6wt8tOu1tgg__small/img/9hYAUB4S9PHAVvUoPEcaRm7jHIg=/fit-in/200x150/filters:strip_icc()/pic7962719.jpg",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 10,
+  "poids": 1.56,
+  "votes": 11695,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 111721,
+    "nom": "The Gang",
+    "annee": 2011,
+    "votes": 41
+   }
+  ]
+ },
+ "the-mind": {
+  "bgg_id": 244992,
+  "type": "boardgame",
+  "nom": "The Mind",
+  "noms": [
+   "The Mind",
+   "Érezz rá",
+   "The Mind ค้นใจ",
+   "The Mind: Souznění myslí",
+   "The Mind: The Sound Experiment",
+   "Разум",
+   "ザ・マインド",
+   "心靈同步",
+   "靈光同線",
+   "더 마인드"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__original/img/8VjZEG278faO9JZwzce3v3EKssI=/0x0/filters:format(png)/pic3979766.png",
+  "miniature": "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__small/img/PUrzEmTo5kOcK5BOb4cbOOcH86I=/fit-in/200x150/filters:strip_icc()/pic3979766.png",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   20,
+   20
+  ],
+  "age": 8,
+  "poids": 1.07,
+  "votes": 38802,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "tichu": {
+  "bgg_id": 215,
+  "type": "boardgame",
+  "nom": "Tichu",
+  "noms": [
+   "Tichu",
+   "Tai Pan",
+   "Taipan",
+   "Тичу",
+   "Тичу",
+   "ティチュー",
+   "地主",
+   "티츄"
+  ],
+  "annee": 1991,
+  "image": "https://cf.geekdo-images.com/gz8_8iYP2SSGVAxpp7CwLg__original/img/9ULfNvkyu0k1m0d63-Mk0k5e0MA=/0x0/filters:format(png)/pic5854968.png",
+  "miniature": "https://cf.geekdo-images.com/gz8_8iYP2SSGVAxpp7CwLg__small/img/5jkPnPGk5LWNzuW5GANPDLa4ZRA=/fit-in/200x150/filters:strip_icc()/pic5854968.png",
+  "joueurs": [
+   3,
+   10
+  ],
+  "duree": [
+   30,
+   90
+  ],
+  "age": 10,
+  "poids": 2.34,
+  "votes": 17191,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "tiny-epic-dinosaurs": {
+  "bgg_id": 291508,
+  "type": "boardgame",
+  "nom": "Tiny Epic Dinosaurs",
+  "noms": [
+   "Tiny Epic Dinosaurs",
+   "Małe Epickie Dinozaury",
+   "Pequeños Grandes Dinosaurios"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/iHH85cDgyfTdoM4BQddhKw__original/img/lVcNkceUfMA8pf1bLPnjJOp0mYE=/0x0/filters:format(jpeg)/pic4995784.jpg",
+  "miniature": "https://cf.geekdo-images.com/iHH85cDgyfTdoM4BQddhKw__small/img/3Gp_7vSRpXHkaZqJhNeUQthcOeQ=/fit-in/200x150/filters:strip_icc()/pic4995784.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   60
+  ],
+  "age": 14,
+  "poids": 2.64,
+  "votes": 4350,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "top-ten": {
+  "bgg_id": 300905,
+  "type": "boardgame",
+  "nom": "Top Ten",
+  "noms": [
+   "Top Ten",
+   "Masomenos",
+   "Top 10",
+   "ΔΕΚΑ",
+   "Тип Топ",
+   "Топ 10",
+   "腦洞量表",
+   "탑텐TV"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/0LVOOyXtNNyFhyj7tFaKCQ__original/img/P8h6npX36CQrxXua-8UWYocpc44=/0x0/filters:format(jpeg)/pic5212719.jpg",
+  "miniature": "https://cf.geekdo-images.com/0LVOOyXtNNyFhyj7tFaKCQ__small/img/a-klyIgrojswCIe3KKOmJrCOgOw=/fit-in/200x150/filters:strip_icc()/pic5212719.jpg",
+  "joueurs": [
+   4,
+   9
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 14,
+  "poids": 1.08,
+  "votes": 5695,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "toy-battle": {
+  "bgg_id": 434654,
+  "type": "boardgame",
+  "nom": "Toy Battle",
+  "noms": [
+   "Toy Battle",
+   "Bitka igračaka",
+   "Játékok harca",
+   "Souboj hraček",
+   "Битва игрушек",
+   "Битва Іграшок",
+   "ทอย แบทเทิล",
+   "토이 배틀"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__original/img/g4qgGJr7qvkSCTArazRXhkDVYQA=/0x0/filters:format(jpeg)/pic8589750.jpg",
+  "miniature": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__small/img/2Gft8rEmdaQW1YJX5DyPX0uWyoM=/fit-in/200x150/filters:strip_icc()/pic8589750.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "poids": 1.5,
+  "votes": 9503,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "trek-12": {
+  "bgg_id": 344415,
+  "type": "boardgame",
+  "nom": "Trek 12: Amazonia",
+  "noms": [
+   "Trek 12: Amazonia",
+   "Trek 12: Amazonas",
+   "Trek 12: Amazonie"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/kGfg7rjLbZaTFQpogAFr2Q__original/img/AukmvloTEk0-S5OPsHLnuGomNyI=/0x0/filters:format(png)/pic6330955.png",
+  "miniature": "https://cf.geekdo-images.com/kGfg7rjLbZaTFQpogAFr2Q__small/img/f6cNfkEXMuCr2hLTlRwTw_fzlQA=/fit-in/200x150/filters:strip_icc()/pic6330955.png",
+  "joueurs": [
+   1,
+   50
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 8,
+  "poids": 1.46,
+  "votes": 538,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 368006,
+    "nom": "Trek 12: ArchéoTREK",
+    "annee": 2021,
+    "votes": 5
+   },
+   {
+    "bgg_id": 325908,
+    "nom": "Trek 12: Base Camp 1",
+    "annee": 2020,
+    "votes": 26
+   },
+   {
+    "bgg_id": 323881,
+    "nom": "Trek 12: At Home – Semaine 1",
+    "annee": 2020,
+    "votes": 56
+   }
+  ]
+ },
+ "tres-fute": {
+  "bgg_id": 244522,
+  "type": "boardgame",
+  "nom": "That's Pretty Clever!",
+  "noms": [
+   "That's Pretty Clever!",
+   "Clever",
+   "Ganz Schön Clever",
+   "Optimus",
+   "Pretty Clever (Έξυπνο;)",
+   "Rzuć na Tacę",
+   "That's Pretty Clever",
+   "To je tak chytrý",
+   "Très Futé!",
+   "Влучний хід",
+   "Хитрый ход",
+   "ガンツ・シェーン・クレバー",
+   "絕頂聰明",
+   "영리한 여우"
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__original/img/e4QJiofBkd18ZffIURPyqNWrhxk=/0x0/filters:format(jpeg)/pic8014078.jpg",
+  "miniature": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__small/img/mOfaidSnvnq2gHEQuAsYTLyIQQQ=/fit-in/200x150/filters:strip_icc()/pic8014078.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 8,
+  "poids": 1.85,
+  "votes": 28817,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 354892,
+    "nom": "That's Pretty Clever! Kids",
+    "annee": 2022,
+    "votes": 602
+   },
+   {
+    "bgg_id": 366162,
+    "nom": "Clever 4Ever",
+    "annee": 2022,
+    "votes": 2403
+   },
+   {
+    "bgg_id": 407180,
+    "nom": "Ganz schön clever: Deluxe",
+    "annee": 2023,
+    "votes": 211
+   }
+  ]
+ },
+ "trio": {
+  "bgg_id": 352515,
+  "type": "boardgame",
+  "nom": "Trio",
+  "noms": [
+   "Trio",
+   "nana",
+   "Трио",
+   "Тріо",
+   "טריו",
+   "トリオ",
+   "ナナ",
+   "回憶三重奏",
+   "나나",
+   "트리오"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/d9F0ZDqcN3J7J92WckyraQ__original/img/3OAIArHm3Z_j5bAJeJlU5LKQie0=/0x0/filters:format(jpeg)/pic7605785.jpg",
+  "miniature": "https://cf.geekdo-images.com/d9F0ZDqcN3J7J92WckyraQ__small/img/8d663Cj-RQy8pA8gZOcO80xYI5I=/fit-in/200x150/filters:strip_icc()/pic7605785.jpg",
+  "joueurs": [
+   3,
+   6
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 6,
+  "poids": 1.08,
+  "votes": 13309,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 23768,
+    "nom": "Trio",
+    "annee": 2006,
+    "votes": 19
+   },
+   {
+    "bgg_id": 8148,
+    "nom": "Trio",
+    "annee": 1972,
+    "votes": 13
+   },
+   {
+    "bgg_id": 28269,
+    "nom": "Trio",
+    "annee": 1994,
+    "votes": 1
+   }
+  ]
+ },
+ "ttmc-tu-te-mets-combien": {
+  "bgg_id": 262341,
+  "type": "boardgame",
+  "nom": "TTMC?: Tu te mets combien?",
+  "noms": [
+   "TTMC?: Tu te mets combien?",
+   "De 1 a 10: Quanto Vales?",
+   "Na ile ogarniasz?",
+   "QNS? Quanto ne sai da 1 a 10?"
+  ],
+  "annee": 2016,
+  "image": "https://cf.geekdo-images.com/Rb_Iz2wCd64wSlB5Ju5GPQ__original/img/TXFS8W7xQvZBNww-lGNroTOPVmg=/0x0/filters:format(jpeg)/pic8331743.jpg",
+  "miniature": "https://cf.geekdo-images.com/Rb_Iz2wCd64wSlB5Ju5GPQ__small/img/GxAuaM2yLSuFxL70jsFBSwt6720=/fit-in/200x150/filters:strip_icc()/pic8331743.jpg",
+  "joueurs": [
+   2,
+   16
+  ],
+  "duree": [
+   42,
+   97
+  ],
+  "age": 14,
+  "poids": 1.13,
+  "votes": 1209,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 374114,
+    "nom": "TTMC 2: Tu Te Re-Mets Combien?",
+    "annee": 2022,
+    "votes": 202
+   },
+   {
+    "bgg_id": 422252,
+    "nom": "TTMC: Tu te mets combien? – Musique",
+    "annee": 2024,
+    "votes": 19
+   },
+   {
+    "bgg_id": 456089,
+    "nom": "TTMC?: Tu te mets combien? – Access",
+    "annee": 2024,
+    "votes": 0
+   }
+  ]
+ },
+ "two-rooms-and-a-boom": {
+  "bgg_id": 134352,
+  "type": "boardgame",
+  "nom": "Two Rooms and a Boom",
+  "noms": [
+   "Two Rooms and a Boom",
+   "2 habitaciones y 1 bomba",
+   "两室一弹"
+  ],
+  "annee": 2013,
+  "image": "https://cf.geekdo-images.com/jmf0M01DsReKLByori6OGg__original/img/GwiB4vBd89GU_aF57BGP-QBnQQc=/0x0/filters:format(png)/pic2335221.png",
+  "miniature": "https://cf.geekdo-images.com/jmf0M01DsReKLByori6OGg__small/img/L5WTzC1_QyuIddhi248RG5hYVvc=/fit-in/200x150/filters:strip_icc()/pic2335221.png",
+  "joueurs": [
+   6,
+   30
+  ],
+  "duree": [
+   7,
+   20
+  ],
+  "age": 8,
+  "poids": 1.48,
+  "votes": 6447,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "under-falling-skies": {
+  "bgg_id": 306735,
+  "type": "boardgame",
+  "nom": "Under Falling Skies",
+  "noms": [
+   "Under Falling Skies",
+   "Cielos de Metal",
+   "Nebe v plamenech",
+   "Pod wrogim niebem",
+   "Вторжение с небес",
+   "Під полум'ям небес",
+   "アンダー・フォーリング・スカイ",
+   "언더 폴링 스카이즈"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/ecO5eAd3RkctQ0-Tbqv37Q__original/img/eVUBGX1Hjp91YAlj3XJtRQ3y444=/0x0/filters:format(jpeg)/pic5428723.jpg",
+  "miniature": "https://cf.geekdo-images.com/ecO5eAd3RkctQ0-Tbqv37Q__small/img/uxrJLWxvi-f8CGbDpxQBStzvGes=/fit-in/200x150/filters:strip_icc()/pic5428723.jpg",
+  "joueurs": [
+   1,
+   1
+  ],
+  "duree": [
+   20,
+   40
+  ],
+  "age": 12,
+  "poids": 2.4,
+  "votes": 14520,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "unlock": {
+  "bgg_id": 312267,
+  "type": "boardgame",
+  "nom": "Star Wars: Unlock!",
+  "noms": [
+   "Star Wars: Unlock!",
+   "Star Wars: Escape Game",
+   "Unlock!: Star Wars",
+   "Unlock!: Star Wars – Das Escape-Spiel",
+   "大搜查：星球大战"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/KTa-65f1B6P4OoFg7B5qzg__original/img/u2aLHmnn49c2NxmO04MGmwnBVUM=/0x0/filters:format(jpeg)/pic5759223.jpg",
+  "miniature": "https://cf.geekdo-images.com/KTa-65f1B6P4OoFg7B5qzg__small/img/GpdRbj0cKji9QTf5OoHXfzYBTQg=/fit-in/200x150/filters:strip_icc()/pic5759223.jpg",
+  "joueurs": [
+   1,
+   6
+  ],
+  "duree": [
+   60,
+   60
+  ],
+  "age": 10,
+  "poids": 1.88,
+  "votes": 3566,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 2310,
+    "nom": "Club Unlock",
+    "annee": 1990,
+    "votes": 209
+   },
+   {
+    "bgg_id": 456193,
+    "nom": "My First Unlock!: Duck Stories",
+    "annee": 2025,
+    "votes": 16
+   },
+   {
+    "bgg_id": 403061,
+    "nom": "Unlock! Epic Adventures: Die sieben Prüfungen des Drachen",
+    "annee": 2020,
+    "votes": 81
+   }
+  ]
+ },
+ "varuna-demeter-2": {
+  "bgg_id": 330664,
+  "type": "boardgame",
+  "nom": "Varuna",
+  "noms": [
+   "Varuna"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/I6MT3bz2s6QsS9MkdW4Ppg__original/img/UI3iTrzBwk-Cgx-1iCxFQNyi2q0=/0x0/filters:format(jpeg)/pic5965880.jpg",
+  "miniature": "https://cf.geekdo-images.com/I6MT3bz2s6QsS9MkdW4Ppg__small/img/DP7cqif1Gxa-2GzSfzzliv7JwKE=/fit-in/200x150/filters:strip_icc()/pic5965880.jpg",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   15,
+   20
+  ],
+  "age": 14,
+  "poids": 2.83,
+  "votes": 342,
+  "confiance": "douteux",
+  "autres": []
+ },
+ "velonimo": {
+  "bgg_id": 323262,
+  "type": "boardgame",
+  "nom": "Velonimo",
+  "noms": [
+   "Velonimo",
+   "Velonimo: Librairie Colibri Collector Edition",
+   "Velonimo: Zwierzę na rowerze",
+   "Велонимо",
+   "Велонімо",
+   "狂飆單車牌",
+   "벨로니모"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/7tlMeA9OW0mji7Zi1NgGBw__original/img/K577aAjVGlUmYrIOp4RP0c-uBy8=/0x0/filters:format(png)/pic6903022.png",
+  "miniature": "https://cf.geekdo-images.com/7tlMeA9OW0mji7Zi1NgGBw__small/img/DbmnH-L8xMtudu6IWhqxGxk4H28=/fit-in/200x150/filters:strip_icc()/pic6903022.png",
+  "joueurs": [
+   2,
+   5
+  ],
+  "duree": [
+   30,
+   40
+  ],
+  "age": 7,
+  "poids": 1.18,
+  "votes": 1644,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 366238,
+    "nom": "Velonimo: Legends",
+    "annee": 2022,
+    "votes": 39
+   },
+   {
+    "bgg_id": 398906,
+    "nom": "Velonimo: Tour de France",
+    "annee": 2023,
+    "votes": 10
+   }
+  ]
+ },
+ "villainous": {
+  "bgg_id": 284760,
+  "type": "boardgame",
+  "nom": "Disney Villainous: Evil Comes Prepared",
+  "noms": [
+   "Disney Villainous: Evil Comes Prepared",
+   "Disney Villainous: Das Böse schläft nie",
+   "Disney Villainous: La fin est proche !",
+   "ディズニー・ヴィランズ：悪者は用意周到"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/iEfri2p4Vqh6QFIxc5IlCg__original/img/it21m6c_rGzW6-K8aGDtbDswGAk=/0x0/filters:format(jpeg)/pic4849477.jpg",
+  "miniature": "https://cf.geekdo-images.com/iEfri2p4Vqh6QFIxc5IlCg__small/img/9xcLYtvW_gKIQV1s0XPm7kkclhw=/fit-in/200x150/filters:strip_icc()/pic4849477.jpg",
+  "joueurs": [
+   2,
+   3
+  ],
+  "duree": [
+   40,
+   60
+  ],
+  "age": 10,
+  "poids": 2.31,
+  "votes": 5150,
+  "confiance": "douteux",
+  "autres": [
+   {
+    "bgg_id": 331050,
+    "nom": "Disney Villainous: Despicable Plots",
+    "annee": 2021,
+    "votes": 2375
+   },
+   {
+    "bgg_id": 391561,
+    "nom": "Disney Villainous: Introduction to Evil",
+    "annee": 2023,
+    "votes": 529
+   },
+   {
+    "bgg_id": 352764,
+    "nom": "Disney Villainous: Bigger and Badder",
+    "annee": 2022,
+    "votes": 1596
+   }
+  ]
+ },
+ "visite-royale": {
+  "bgg_id": 22245,
+  "type": "boardgame",
+  "nom": "Royal Visit",
+  "noms": [
+   "Royal Visit",
+   "Auf der Reeperbahn nachts um halb zwei",
+   "King & Jester",
+   "Times Square",
+   "Visite Royale",
+   "Сумерки Венеции (Twilight of Venice)",
+   "國王與弄臣",
+   "王と道化 King & Jester",
+   "로열 비지트"
+  ],
+  "annee": 2006,
+  "image": "https://cf.geekdo-images.com/x4s694EfCpt7MtxAwzRDuQ__original/img/hM_5x6NHVIO4fOccB4ggsqbb2rY=/0x0/filters:format(jpeg)/pic5854330.jpg",
+  "miniature": "https://cf.geekdo-images.com/x4s694EfCpt7MtxAwzRDuQ__small/img/YeqqzGqiMeAWOGNZlWUv607i9ZY=/fit-in/200x150/filters:strip_icc()/pic5854330.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   20,
+   30
+  ],
+  "age": 12,
+  "poids": 1.66,
+  "votes": 3135,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "viticulture": {
+  "bgg_id": 128621,
+  "type": "boardgame",
+  "nom": "Viticulture",
+  "noms": [
+   "Viticulture",
+   "ワイナリーの四季",
+   "葡萄酒庄园",
+   "葡萄酒莊園"
+  ],
+  "annee": 2013,
+  "image": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__original/img/cGg9S0AH41VxczdybvFsb81AKWw=/0x0/filters:format(jpeg)/pic2619743.jpg",
+  "miniature": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__small/img/udscIXtuApQ6rFYHjfAM5zMKfFs=/fit-in/200x150/filters:strip_icc()/pic2619743.jpg",
+  "joueurs": [
+   2,
+   6
+  ],
+  "duree": [
+   90,
+   90
+  ],
+  "age": 13,
+  "poids": 2.95,
+  "votes": 15941,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "welcome-to-the-moon": {
+  "bgg_id": 339789,
+  "type": "boardgame",
+  "nom": "Welcome to the Moon",
+  "noms": [
+   "Welcome to the Moon",
+   "Köszöntünk a Holdon",
+   "Vítejte na Měsíci",
+   "Добро пожаловать на Луну",
+   "ウェルカム・トゥ・ザ・ムーン",
+   "欢迎来到月球",
+   "웰컴 투 더 문"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/eCdiHCB9OobumwaGl4dbOQ__original/img/U4DY7_OUE1XI1m1Fi0iubbf2sEI=/0x0/filters:format(png)/pic6204967.png",
+  "miniature": "https://cf.geekdo-images.com/eCdiHCB9OobumwaGl4dbOQ__small/img/dyaAIesMyeQWUoLRA25Dj9MhruI=/fit-in/200x150/filters:strip_icc()/pic6204967.png",
+  "joueurs": [
+   1,
+   6
+  ],
+  "duree": [
+   25,
+   30
+  ],
+  "age": 10,
+  "poids": 2.46,
+  "votes": 10091,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "welcome-to-your-perfect-home": {
+  "bgg_id": 233867,
+  "type": "boardgame",
+  "nom": "Welcome To...",
+  "noms": [
+   "Welcome To...",
+   "Köszöntünk... álmaid városában!",
+   "Vítejte ve svém vysněném domově",
+   "Welcome to your perfect Home",
+   "Welcome To Містечко мрій",
+   "Welcome to... Miasteczko marzeń",
+   "Welcome to... Seu Lar Perfeito",
+   "Welcome Στο Σπίτι των Ονείρων σας",
+   "Бумажные кварталы",
+   "歡迎來到",
+   "웰컴 투..."
+  ],
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/g4XmxyKhNVdhC3QPd1purQ__original/img/pb6XFQZFUNOr6OPysOHB3usVDFk=/0x0/filters:format(jpeg)/pic3761012.jpg",
+  "miniature": "https://cf.geekdo-images.com/g4XmxyKhNVdhC3QPd1purQ__small/img/e3bCyIvM1IOGFYnKGj2jIn5mbKY=/fit-in/200x150/filters:strip_icc()/pic3761012.jpg",
+  "joueurs": [
+   1,
+   100
+  ],
+  "duree": [
+   25,
+   25
+  ],
+  "age": 10,
+  "poids": 1.85,
+  "votes": 35603,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 392449,
+    "nom": "Welcome To...: Collector's Edition",
+    "annee": 2023,
+    "votes": 1249
+   }
+  ]
+ },
+ "wonder-book": {
+  "bgg_id": 340237,
+  "type": "boardgame",
+  "nom": "Wonder Book",
+  "noms": [
+   "Wonder Book",
+   "Čarokniha",
+   "Księga cudów",
+   "Wonderboek",
+   "Книга чудес",
+   "奇幻樹冒險物語"
+  ],
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/-XvhnelAUIKrWLgBjLSueg__original/img/ts1kmqApXAVB2SC8JcTDlebAhoo=/0x0/filters:format(jpeg)/pic6366475.jpg",
+  "miniature": "https://cf.geekdo-images.com/-XvhnelAUIKrWLgBjLSueg__small/img/TgaW5N8MjqC-SzafWFPYU22OaOA=/fit-in/200x150/filters:strip_icc()/pic6366475.jpg",
+  "joueurs": [
+   1,
+   4
+  ],
+  "duree": [
+   60,
+   90
+  ],
+  "age": 10,
+  "poids": 2.05,
+  "votes": 1045,
+  "confiance": "sûr",
+  "autres": []
+ },
+ "zenith": {
+  "bgg_id": 424219,
+  "type": "boardgame",
+  "nom": "Zenith",
+  "noms": [
+   "Zenith",
+   "Zenit",
+   "Зенитий",
+   "天顶星宇",
+   "제니스"
+  ],
+  "annee": 2025,
+  "image": "https://cf.geekdo-images.com/NvE9BcCiYXhYT2iV61C6kA__original/img/ZxXhPAnG6YBLQ9wDdWV3AUfc6Ac=/0x0/filters:format(jpeg)/pic8855575.jpg",
+  "miniature": "https://cf.geekdo-images.com/NvE9BcCiYXhYT2iV61C6kA__small/img/_AyGGL7XIk3fuC6czOG5LN1G6ik=/fit-in/200x150/filters:strip_icc()/pic8855575.jpg",
+  "joueurs": [
+   2,
+   4
+  ],
+  "duree": [
+   25,
+   35
+  ],
+  "age": 12,
+  "poids": 2.31,
+  "votes": 4844,
+  "confiance": "sûr",
+  "autres": [
+   {
+    "bgg_id": 61522,
+    "nom": "Zenith",
+    "annee": 2009,
+    "votes": 31
+   }
+  ]
+ }
+}
