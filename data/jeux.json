@@ -2564,7 +2564,21 @@
    "asie"
   ],
   "img_mini": "https://cf.geekdo-images.com/8QDzYumQyj8LR3RxYlh7xA__small/img/hAzkq55gdAzOQbHQx7qS5lTdfZM=/fit-in/200x150/filters:strip_icc()/pic5633955.png",
-  "editeur": "Space Cowboys"
+  "editeur": "Space Cowboys",
+  "photos": [
+   {
+    "src": "img/jeux/jaipur-1.jpg",
+    "credit": "Space Cowboys"
+   },
+   {
+    "src": "img/jeux/jaipur-3.jpg",
+    "credit": "Space Cowboys"
+   },
+   {
+    "src": "img/jeux/jaipur-4.jpg",
+    "credit": "Space Cowboys"
+   }
+  ]
  },
  {
   "id": "jamaica",
@@ -2597,7 +2611,25 @@
    "pirates"
   ],
   "img_mini": "https://cf.geekdo-images.com/6POucNIb7r5-uEoTm6Jd-Q__small/img/nfNdCgNSo7JY4Ormfi9qDPJPv9M=/fit-in/200x150/filters:strip_icc()/pic6380922.png",
-  "editeur": "Space Cowboys"
+  "editeur": "Space Cowboys",
+  "photos": [
+   {
+    "src": "img/jeux/jamaica-2.jpg",
+    "credit": "Space Cowboys"
+   },
+   {
+    "src": "img/jeux/jamaica-1.jpg",
+    "credit": "Space Cowboys"
+   },
+   {
+    "src": "img/jeux/jamaica-3.jpg",
+    "credit": "Space Cowboys"
+   },
+   {
+    "src": "img/jeux/jamaica-4.jpg",
+    "credit": "Space Cowboys"
+   }
+  ]
  },
  {
   "id": "k3",
@@ -5181,7 +5213,13 @@
    "licence"
   ],
   "img_mini": "https://cf.geekdo-images.com/2thZjcw0ZvrsP09PDz002Q__small/img/lbZohm7uJ7OcwM0GmrOw9Y5WEVo=/fit-in/200x150/filters:strip_icc()/pic5585867.jpg",
-  "editeur": "Space Cowboys"
+  "editeur": "Space Cowboys",
+  "photos": [
+   {
+    "src": "img/jeux/splendor-marvel-1.jpg",
+    "credit": "Space Cowboys"
+   }
+  ]
  },
  {
   "id": "spy-club",
@@ -5467,7 +5505,13 @@
    "sf"
   ],
   "img_mini": "https://cf.geekdo-images.com/XmwCsjQ3C1Ul53ZN2o8Q-Q__small/img/tTU1YVtab-cN5gCdagINowvVA2g=/fit-in/200x150/filters:strip_icc()/pic2617634.png",
-  "editeur": "Space Cowboys"
+  "editeur": "Space Cowboys",
+  "photos": [
+   {
+    "src": "img/jeux/t-i-m-e-stories-1.jpg",
+    "credit": "Space Cowboys"
+   }
+  ]
  },
  {
   "id": "tag-team",
