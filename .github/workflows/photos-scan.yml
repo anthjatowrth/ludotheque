@@ -5,6 +5,9 @@ on:
       jeux:
         description: "ids séparés par des virgules (vide = tous les jeux sans photos)"
         required: false
+      boutique:
+        description: "site de boutique à utiliser à la place des éditeurs (ex. https://www.philibertnet.com)"
+        required: false
 permissions:
   contents: write
 concurrency: photos
@@ -18,6 +21,7 @@ jobs:
       - run: python scripts/photos_scan.py
         env:
           JEUX: ${{ github.event.inputs.jeux }}
+          BOUTIQUE: ${{ github.event.inputs.boutique }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"

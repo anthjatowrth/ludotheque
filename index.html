@@ -336,7 +336,7 @@ function openGame(id, push=true){
       ${g.tour?`<h3>Comment on joue</h3><p>${esc(g.tour)}</p>`:""}
       ${(g.photos||[]).length?`<h3>En images${g.photos.length>1?` <small>(${g.photos.length}, fais défiler)</small>`:""}</h3>
         <div class="gal">${g.photos.map((f,i)=>`<a href="${esc(f.src)}" target="_blank" rel="noopener"><img src="${esc(f.src)}" alt="${esc(g.titre+" : photo "+(i+1))}" loading="lazy"></a>`).join("")}</div>
-        <p class="gal-cred">Visuels : ${esc([...new Set(g.photos.map(f=>f.credit).filter(Boolean))].join(", ")||"éditeur du jeu")}</p>`:""}
+        ${g.photos.some(f=>f.credit)?`<p class="gal-cred">Visuels : ${esc([...new Set(g.photos.map(f=>f.credit).filter(Boolean))].join(", "))}</p>`:""}`:""}
       ${(g.mecaniques||[]).length?`<h3>Mécaniques</h3>${kw("meca",g.mecaniques,MECA,"")}`:""}
       ${(g.univers||[]).length?`<h3>Univers</h3>${kw("univ",g.univers,UNIV,"u")}`:""}
       ${!g.resume?`<div class="todo">La fiche détaillée de ce jeu arrive bientôt.</div>`:""}

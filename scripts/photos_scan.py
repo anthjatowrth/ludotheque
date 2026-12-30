@@ -82,7 +82,7 @@ def match(titre, alias, pages):
             if hit < (1 if len(toks) <= 2 else 0.75): continue
             extra = len([t for t in ptoks if t not in toks and t not in ("fr", "en", "jeu", "jeux", "game", "games", "produit", "product", "products", "boutique", "shop")])
             score = hit * 10 - extra * 0.8 - (3 if re.search(r"/(en|de|es|it|nl)/", p) else 0) + (1 if re.search(r"/(jeux?|games?|produits?|products?)/", p) else 0)
-            if re.search(r"(extension|expansion|promo|news|actu|blog|regle|rule|faq|tutoriel|video)", path): score -= 4
+            if re.search(r"(extension|expansion|promo|news|actu|blog|regle|rule|faq|tutoriel|video|occasion|bargain|bundle|tapis|playmat|sleeve|insert|goodies|accessoire|protege|deluxe|kickstarter|collector)", path): score -= 4
             if score > bscore: best, bscore = p, score
     return best if bscore >= 6 else None
 
@@ -109,15 +109,21 @@ def main():
     log = json.load(open("data/photos_log.json", encoding="utf-8")) if os.path.exists("data/photos_log.json") else {}
     deja = {v["jeu"] for v in log.values()}
     cible = os.environ.get("JEUX", "").split(",") if os.environ.get("JEUX") else None
+    boutique = os.environ.get("BOUTIQUE", "")
     manuel = json.load(open("data/photos_pages.json", encoding="utf-8")) if os.path.exists("data/photos_pages.json") else {}
     cache_pages, rapport, nouveaux = {}, [], []
     for g in jeux:
         if g.get("photos"): continue
         if cible and g["id"] not in cible: continue
-        if g["id"] in deja and g["id"] not in manuel: continue
+        if g["id"] in deja and g["id"] not in manuel and not boutique: continue
         eds = [e for e in (g.get("editeur") or "").split(", ") if e in sites]
         page = None
-        if g["id"] in manuel:
+        if boutique and g["id"] not in manuel:
+            if boutique not in cache_pages:
+                cache_pages[boutique] = sitemap_urls(boutique)
+                print(boutique, len(cache_pages[boutique]), "pages", flush=True)
+            page, credit, eds = match(g["titre"], g.get("alias"), cache_pages[boutique]), "", []
+        elif g["id"] in manuel:
             m = manuel[g["id"]]
             page, credit = (m["page"], m.get("credit", "")) if isinstance(m, dict) else (m, (g.get("editeur") or "").split(", ")[0])
             eds = []
@@ -138,7 +144,9 @@ def main():
         except Exception as ex:
             rapport.append(f"| {g['titre']} | {credit} | {page} ({ex}) | 0 |"); continue
         n = 0
+        toks = [t for t in norm(g["titre"] + " " + " ".join(g.get("alias") or [])).split() if len(t) >= 4 and t not in STOP]
         for u in images(data.decode("utf-8", "ignore"), finale):
+            if boutique and toks and not any(t in norm(urllib.parse.unquote(u)) for t in toks): continue
             if n >= MAX_PAR_JEU: break
             if u in log: continue
             try:
