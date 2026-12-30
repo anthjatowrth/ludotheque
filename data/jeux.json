@@ -277,8 +277,10 @@
  },
  {
   "id": "agricola",
-  "titre": "Agricola",
-  "alias": [],
+  "titre": "Agricola (édition révisée)",
+  "alias": [
+   "Agricola"
+  ],
   "extensions": [],
   "joueurs": [
    1,
@@ -295,7 +297,7 @@
   "resume": "Le grand classique du placement d'ouvriers : on développe sa ferme au XVIIe siècle en labourant, semant, élevant des animaux et agrandissant sa maison, tout en nourrissant sa famille.",
   "tour": "La partie dure 14 manches, et chaque manche ajoute une nouvelle action au plateau. Chacun à son tour, on place un membre de sa famille sur une case libre : prendre du bois, de l'argile ou de la nourriture, labourer, semer, poser des clôtures, agrandir la maison, ou faire un enfant, qui deviendra un ouvrier de plus. Une case prise est bloquée pour les autres. À certaines manches, c'est la moisson : il faut nourrir toute la famille, sinon on prend des cartes Mendicité. À la fin, on marque des points pour une ferme variée et bien remplie.",
   "img_boite": "https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__original/img/KSsKQCdlG81GGpkgyzYyHPCzAHc=/0x0/filters:format(jpeg)/pic4893612.jpg",
-  "bgg_id": 31260,
+  "bgg_id": null,
   "poids": 3.64,
   "mecaniques": [
    "placement"

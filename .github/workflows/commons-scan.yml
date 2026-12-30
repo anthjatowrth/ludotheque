@@ -1,0 +1,25 @@
+name: commons-scan
+on:
+  workflow_dispatch:
+    inputs:
+      jeux:
+        description: "ids séparés par des virgules (vide = tous)"
+        required: false
+permissions:
+  contents: write
+concurrency: photos
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python scripts/commons_scan.py
+        env:
+          JEUX: ${{ github.event.inputs.jeux }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add img data/commons_cand.json pilote && git commit -m "Wikimedia Commons : candidats à trier" || exit 0
+          git pull --rebase -q && git push
