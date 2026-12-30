@@ -910,7 +910,13 @@
    "medieval"
   ],
   "img_mini": "https://cf.geekdo-images.com/xEgp7R9Yo7ICvio8lXK_zQ__small/img/3AdgLIDxjXvgSirQxTwznujdO7E=/fit-in/200x150/filters:strip_icc()/pic4895664.jpg",
-  "editeur": "Edge Entertainment"
+  "editeur": "Edge Entertainment",
+  "photos": [
+   {
+    "src": "img/jeux/citadelles-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "codex-naturalis",
@@ -1579,7 +1585,17 @@
    "fantasy"
   ],
   "img_mini": "https://cf.geekdo-images.com/qzmv4rDai8kDR-lbyTZz2g__small/img/GA1mIcV6TRdBxTIcu5vr3-vrLkk=/fit-in/200x150/filters:strip_icc()/pic6674579.jpg",
-  "editeur": "Lucky Duck Games"
+  "editeur": "Lucky Duck Games",
+  "photos": [
+   {
+    "src": "img/jeux/dice-throne-saison-1-moine-vs-paladin-1.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/dice-throne-saison-1-moine-vs-paladin-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "dig-your-way-out",
@@ -2506,7 +2522,21 @@
    "nature"
   ],
   "img_mini": "https://cf.geekdo-images.com/Rz-SHB3C9Xl8Uwr79jM9_w__small/img/j--gdet2YUYf1-3T0ZLmmCLlRN8=/fit-in/200x150/filters:strip_icc()/pic6162445.png",
-  "editeur": "Catch Up Games"
+  "editeur": "Catch Up Games",
+  "photos": [
+   {
+    "src": "img/jeux/gods-love-dinosaurs-4.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/gods-love-dinosaurs-3.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/gods-love-dinosaurs-5.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "greenville-1989",
@@ -4136,7 +4166,13 @@
    "fantastique"
   ],
   "img_mini": "https://cf.geekdo-images.com/BdLW8yO5Nnlzb0V7lJ2oXw__small/img/nyhPD4U6QkFeWk9cbPPHmMkG_So=/fit-in/200x150/filters:strip_icc()/pic3443013.jpg",
-  "editeur": "Ravensburger AG"
+  "editeur": "Ravensburger AG",
+  "photos": [
+   {
+    "src": "img/jeux/loups-garous-pour-une-nuit-2.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "love-letter",
@@ -5436,7 +5472,13 @@
    "humour"
   ],
   "img_mini": "https://cf.geekdo-images.com/1pTVunrFgUq9mTNLJjF6mw__small/img/g5_hXavEpGWswG-Pb-75fV1DcCc=/fit-in/200x150/filters:strip_icc()/pic5657959.jpg",
-  "editeur": "Flip Flap Editions"
+  "editeur": "Flip Flap Editions",
+  "photos": [
+   {
+    "src": "img/jeux/ricochet-a-la-poursuite-du-comte-courant-3.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "riftforce",
@@ -6704,7 +6746,17 @@
    "sf"
   ],
   "img_mini": "https://cf.geekdo-images.com/axbpGrZIGP7X6tf0oMsSFw__small/img/5NpQj3rGJAbQ4u1StWkHnA0S_nQ=/fit-in/200x150/filters:strip_icc()/pic7582924.jpg",
-  "editeur": "IELLO, KOSMOS"
+  "editeur": "IELLO, KOSMOS",
+  "photos": [
+   {
+    "src": "img/jeux/the-crew-la-quete-de-la-planete-nine-2.jpg",
+    "credit": ""
+   },
+   {
+    "src": "img/jeux/the-crew-la-quete-de-la-planete-nine-4.jpg",
+    "credit": ""
+   }
+  ]
  },
  {
   "id": "the-gang",
