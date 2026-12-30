@@ -147,6 +147,8 @@ dialog::backdrop{background:rgba(36,30,28,.55)}
 .answer svg{width:36px;height:36px;flex:none}
 .answer b{display:block}
 .answer small{color:var(--text-muted)}
+.answers.chips{grid-template-columns:1fr 1fr;gap:8px}
+.answers.chips .answer{padding:9px 11px;border-radius:12px;font-size:14px}
 .answers.cols .answer{justify-content:center;font-weight:700;font-size:18px;padding:14px 0}
 .quiz-nav{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px}
 .quiz-nav .back{border:0;background:none;color:var(--text-muted);cursor:pointer;font-weight:600}
@@ -355,6 +357,8 @@ $("#dlg").addEventListener("close",()=>{ if(location.hash) history.replaceState(
 $("#dlg").addEventListener("click",e=>{ if(e.target.id==="dlg") closeGame(); });
 
 /* ---------- Quiz adaptatif ----------
+   Après le nombre de joueurs, on demande ce qui compte le plus : ce critère est posé juste après (avec tous
+   ses choix), pèse double dans le classement et n'est jamais assoupli dans les pistes voisines.
    Chaque réponse filtre les jeux. La question suivante est celle qui départage le mieux les jeux restants
    (on saute celles qui ne trancheraient rien) ; les choix qui ne mènent à aucun jeu ne sont pas proposés,
    et le quiz s'arrête dès qu'il reste 5 jeux ou moins, ou qu'aucune question ne permet plus de trancher. */
@@ -378,10 +382,29 @@ const INTER = {
 const ENVIES = ["aventure","narratif","escape","deduction","horreur","plis","bluff","famille","ambiance"];
 const REDONDANT = {"style:rire":["ambiance"],"style:histoire":["narratif","aventure"],"style:deduire":["deduction","escape"],
   "inter:coop":["coop"],"inter:semicoop":["semicoop"]};
+const PRIO = {
+  duree:{label:"Sa durée",sub:"on a un créneau précis",ic:"rapide"},
+  tete:{label:"Sa difficulté",sub:"simple ou bien costaud",ic:"costaud"},
+  style:{label:"L'ambiance",sub:"rire, histoire, enquête, calcul…",ic:"ambiance"},
+  meca:{label:"La façon de jouer",sub:"deckbuilding, draft, rôles cachés…",ic:"strategie"},
+  inter:{label:"Ensemble ou les uns contre les autres",sub:"coop, traître, chacun pour soi",ic:"coop"},
+  univ:{label:"L'univers",sub:"fantasy, SF, pirates, polar…",ic:"aventure"}};
+// ordre des questions suivantes selon la priorité : d'abord ce qui va avec, puis le reste
+const ORDRE = {
+  duree:["duree","tete","inter","style","envie","univ","meca"],
+  tete:["tete","duree","inter","style","meca","envie","univ"],
+  style:["style","envie","duree","tete","inter","univ","meca"],
+  meca:["meca","tete","duree","inter","style","envie","univ"],
+  inter:["inter","duree","tete","style","envie","univ","meca"],
+  univ:["univ","duree","tete","inter","style","envie","meca"],
+  any:["duree","tete","inter","style","envie","univ","meca"]};
+const prioKey = () => (qHist.find(h=>h.key==="prio")||{v:"any"}).v;
 const fromDict = d => Object.entries(d).map(([v,o])=>({v,...o}));
 const QBANK = [
   {key:"n", title:"Vous êtes combien autour de la table ?", cols:true, first:true,
    opts:()=>[1,2,3,4,5,6,7,8].map(n=>({v:n,label:n===8?"8+":String(n),t:g=>fits(g,n)}))},
+  {key:"prio", title:"Qu'est-ce qui compte le plus pour ce jeu ?", nocount:true, noany:"Rien de particulier",
+   opts:()=>fromDict(PRIO).map(o=>({...o,t:()=>true}))},
   {key:"duree", title:"Plutôt une partie…", opts:()=>fromDict(Q_DUREE)},
   {key:"tete", title:"Côté prise de tête ?", opts:()=>fromDict(TETE).map(o=>({...o,t:g=>!g.poids||poidsCat(g.poids)===o.v}))},
   {key:"inter", title:"En équipe ou chacun pour soi ?", opts:()=>fromDict(INTER)},
@@ -393,7 +416,8 @@ const QBANK = [
   {key:"meca", title:"Une façon de jouer qui vous plaît ?", dyn:true,
    opts:()=>Object.entries(MECA).map(([v,label])=>({v,label,t:g=>(g.mecaniques||[]).includes(v)}))},
 ];
-const QMAX = 7;
+const QMAX = 8;
+const qBy = k => QBANK.find(q=>q.key===k);
 let qHist = [];   // [{key, v}] dans l'ordre des réponses
 
 const qOpt = (key,v) => QBANK.find(q=>q.key===key).opts().find(o=>String(o.v)===String(v));
@@ -408,16 +432,25 @@ function optionsFor(Q, pool){
   if(Q.dyn){
     // on retire les choix qui redisent une réponse déjà donnée (ex. « Ambiance » après « Rigoler ensemble »)
     const deja = new Set(qHist.flatMap(h=>REDONDANT[h.key+":"+h.v]||[]));
-    o = o.filter(x=>x.c<pool.length && !deja.has(x.v)).sort((a,b)=>b.c-a.c).slice(0, Q.key==="envie"?9:8);
+    o = o.filter(x=>x.c<pool.length && !deja.has(x.v)).sort((a,b)=>b.c-a.c);
+    if(Q.key!==prioKey()) o = o.slice(0, Q.key==="envie"?9:8);   // critère prioritaire : tous les choix
+
   }
   return o;
 }
-// questions dans un ordre naturel (du plus général au plus précis), en sautant celles qui ne départagent rien
+// joueurs, priorité, critère prioritaire, puis les autres dans l'ordre lié à la priorité,
+// en sautant celles qui ne départagent rien
 function nextQuestion(pool){
   const asked = new Set(qHist.map(h=>h.key));
   if(!asked.has("n")) return QBANK[0];
   if(qHist.some(h=>h.key==="stop") || pool.length<=5 || qHist.length>QMAX) return null;
-  for(const Q of QBANK){
+  if(!asked.has("prio")) return qBy("prio");
+  const der = qHist.filter(h=>h.key!=="prio").slice(-3);
+  if(der.length===3 && der.every(h=>h.v==="any")) return null;   // 3 « peu importe » d'affilée : on montre ce qu'on a
+  const pk = prioKey();
+  if(pk!=="any" && !asked.has(pk) && optionsFor(qBy(pk),pool).length>=2) return qBy(pk);
+  for(const k of ORDRE[pk]){
+    const Q = qBy(k);
     if(asked.has(Q.key)) continue;
     const o = optionsFor(Q,pool);
     if(o.length>=2 && o.some(x=>x.c<=pool.length*.75)) return Q;   // une réponse doit vraiment réduire la liste
@@ -426,17 +459,19 @@ function nextQuestion(pool){
 }
 // qualité de l'accord, pour classer les jeux qui restent
 function fitScore(g){
-  let s=0;
+  let s=0; const pk=prioKey();
   for(const h of qHist){
-    if(h.v==="any") continue;
+    if(h.v==="any" || h.key==="prio") continue;
+    const s0=s;
     if(h.key==="tete" && g.poids){ const target={simple:1.3,moyen:2.15,costaud:3.2}[h.v]; s+=1-Math.min(1,Math.abs(g.poids-target)/1.5); }
     else if(h.key==="duree" && g.duree){ const m=(g.duree[0]+g.duree[1])/2, target={rapide:20,moyenne:50,longue:120}[h.v]; s+=1-Math.min(1,Math.abs(m-target)/target); }
     else if(h.key==="n" && g.joueurs){ s+= (g.joueurs[0]<h.v && g.joueurs[1]>h.v) ? .5 : .3; }
     else s+=1;
+    if(h.key===pk) s+=s-s0;   // le critère prioritaire compte double
   }
   return s + (g.resume?.1:0) + ((g.photos||[]).length?.1:0);
 }
-const whyOf = g => qHist.filter(h=>h.v!=="any"&&h.key!=="n").map(h=>qOpt(h.key,h.v).label.toLowerCase());
+const whyOf = g => qHist.filter(h=>h.v!=="any"&&h.key!=="n"&&h.key!=="prio").map(h=>qOpt(h.key,h.v).label.toLowerCase());
 
 function recoCard(g,i,extra){
   return `<button class="reco-item" data-id="${g.id}"><div class="thumb">${thumb(g)}</div>
@@ -445,12 +480,11 @@ function recoCard(g,i,extra){
 }
 function renderResults(pool){
   const list = pool.map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s||x.g._rnd-y.g._rnd).slice(0,5);
-  // pistes voisines : les jeux qu'on aurait en lâchant UN seul critère. On lâche d'abord les critères
-  // généraux (durée, difficulté…) et on garde les envies précises (jeu de plis, univers…), sauf en dernier recours.
+  // pistes voisines : les jeux qu'on aurait en lâchant UN seul critère général (durée, difficulté…), jamais le prioritaire.
   const ids = new Set(pool.map(g=>g.id)), alt=[];
-  const relax = qHist.map((h,i)=>({h,i,dyn:!!(QBANK.find(q=>q.key===h.key)||{}).dyn})).filter(x=>x.h.v!=="any"&&x.h.key!=="n"&&x.h.key!=="stop");
-  if(pool.length<5) for(const pass of [false,true]){
-    if(pass && alt.length>=2) break;
+  const relax = qHist.map((h,i)=>({h,i,dyn:!!(QBANK.find(q=>q.key===h.key)||{}).dyn})).filter(x=>x.h.v!=="any"&&!["n","stop","prio",prioKey()].includes(x.h.key));
+  // les envies précises (jeu de plis, univers, mécanique) ne sont jamais lâchées : un jeu « pas jeu de plis » n'aide personne
+  if(pool.length<5) for(const pass of [false]){
     relax.filter(x=>x.dyn===pass).forEach(({h,i})=>{
       const lab = qOpt(h.key,h.v).label.toLowerCase();
       poolFrom(qHist,i).filter(g=>!ids.has(g.id)).map(g=>({g,s:fitScore(g)})).sort((x,y)=>y.s-x.s).slice(0,2)
@@ -480,9 +514,9 @@ function renderQuiz(){
   body.innerHTML = `${close}<div class="quiz">
     <div class="step">Question ${num}${qHist.length?` · <b>${pool.length}</b> jeu${pool.length>1?"x":""} en lice`:""}</div>
     <h2>${Q.title}</h2>
-    <div class="answers ${Q.cols?"cols":""}">${opts.map(o=>
-      `<button class="answer" type="button" data-v="${o.v}">${o.ic?icon(o.ic):""}<span><b>${o.label}</b>${Q.cols?"":`<small>${o.sub?o.sub+" · ":""}${o.c} jeu${o.c>1?"x":""}</small>`}</span></button>`).join("")}
-      ${Q.first?"":`<button class="answer" type="button" data-v="any">${icon("any")}<span><b>${Q.dyn?"Pas spécialement":"Peu importe"}</b></span></button>`}</div>
+    <div class="answers ${Q.cols?"cols":(Q.dyn&&opts.length>9?"chips":"")}">${opts.map(o=>
+      `<button class="answer" type="button" data-v="${o.v}">${o.ic?icon(o.ic):""}<span><b>${o.label}</b>${Q.cols?"":`<small>${Q.nocount?o.sub:`${o.sub?o.sub+" · ":""}${o.c} jeu${o.c>1?"x":""}`}</small>`}</span></button>`).join("")}
+      ${Q.first?"":`<button class="answer" type="button" data-v="any">${icon("any")}<span><b>${Q.noany||(Q.dyn?"Pas spécialement":"Peu importe")}</b></span></button>`}</div>
     <div class="quiz-nav">${back}${qHist.length&&pool.length<=15?`<button class="btn-forest" type="button" onclick="qHist.push({key:'stop',v:'any'});renderQuiz()">Voir les ${pool.length} jeux</button>`:""}</div>
   </div>`;
   body.querySelectorAll(".answer").forEach(b=>b.onclick=()=>{
