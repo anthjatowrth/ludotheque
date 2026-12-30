@@ -67,9 +67,20 @@ def val(el, tag, attr="value", cast=int):
 def things(ids):
     out = {}
     ids = list(dict.fromkeys(ids))
-    for i in range(0, len(ids), 20):
-        root = get("thing", id=",".join(ids[i:i+20]), stats=1)
+    for i in range(0, len(ids), 10):
+        root = get("thing", id=",".join(ids[i:i+10]), stats=1, versions=1)
         for it in root.findall("item"):
+            versions = []
+            for v in it.findall("versions/item"):
+                langs = [l.get("value") for l in v.findall("link") if l.get("type") == "language"]
+                if "French" not in langs:
+                    continue
+                img = (v.findtext("image") or "").strip()
+                if not img:
+                    continue
+                vn = v.find("name")
+                versions.append({"nom": vn.get("value") if vn is not None else "", "annee": val(v, "yearpublished"),
+                                 "langues": langs, "image": img, "miniature": (v.findtext("thumbnail") or "").strip() or None})
             names = [n.get("value") for n in it.findall("name")]
             primary = next((n.get("value") for n in it.findall("name") if n.get("type") == "primary"), names[0] if names else "")
             ratings = it.find("statistics/ratings")
@@ -83,6 +94,7 @@ def things(ids):
                 "age": val(it, "minage"),
                 "poids": round(val(ratings, "averageweight", cast=float) or 0, 2) if ratings is not None else None,
                 "votes": val(ratings, "usersrated") if ratings is not None else 0,
+                "versions_fr": versions,
             }
     return out
 
@@ -122,12 +134,18 @@ def main():
         s = max(sim(ref, n) for n in best["noms"] or [best["nom"]])
         forced_here = g["id"] in forced
         conf = ("requête" if isinstance(forced[g["id"]], str) else "forcé") if forced_here else ("sûr" if s == 1 and (len(opts) == 1 or best["votes"] == maxv) else ("probable" if s >= 0.6 else "douteux"))
+        fr = best.pop("versions_fr", [])
+        for o in opts: o.pop("versions_fr", None)
+        if fr:
+            fr.sort(key=lambda v: (sim(g["titre"], v["nom"]) + (0.3 if v["langues"] == ["French"] else 0), v["annee"] or 0), reverse=True)
+            best["image_fr"], best["miniature_fr"], best["version_fr"] = fr[0]["image"], fr[0]["miniature"], f"{fr[0]['nom']} ({fr[0]['annee']})"
         res[g["id"]] = {**best, "confiance": conf, "autres": [{"bgg_id": o["bgg_id"], "nom": o["nom"], "annee": o["annee"], "votes": o["votes"]} for o in opts[1:7]]}
         ecarts = []
         if best["joueurs"] != g.get("joueurs"): ecarts.append(f"joueurs {g.get('joueurs')} → {best['joueurs']}")
         if best["duree"] != g.get("duree"): ecarts.append(f"durée {g.get('duree')} → {best['duree']}")
         if best["age"] and best["age"] != g.get("age"): ecarts.append(f"âge {g.get('age')} → {best['age']}")
         if best["poids"] and g.get("poids") and abs(best["poids"] - g["poids"]) >= 0.5: ecarts.append(f"poids {g['poids']} → {best['poids']}")
+        if not fr: ecarts.append("pas de boîte FR sur BGG")
         alt = ", ".join(f"{a['nom']} ({a['annee']}, #{a['bgg_id']})" for a in res[g['id']]["autres"])
         lignes.append(f"| {g['titre']} | {best['nom']} ({best['annee']}, #{best['bgg_id']}) | {conf} | {'; '.join(ecarts)} | {alt} |")
     json.dump(res, open("data/bgg.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
