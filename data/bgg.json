@@ -388,6 +388,24 @@
     "nom": "Blanc Manger Coco DUO: Plaisir à deux",
     "annee": 2025,
     "votes": 6
+   },
+   {
+    "bgg_id": 357988,
+    "nom": "Blanc Manger Coco: Plein les Urnes",
+    "annee": 2022,
+    "votes": 1
+   },
+   {
+    "bgg_id": 422104,
+    "nom": "Blanc Manger Coco 7: Le bonheur partagé",
+    "annee": 2024,
+    "votes": 2
+   },
+   {
+    "bgg_id": 452665,
+    "nom": "Blanc Manger Coco: Plaquage cathédrale",
+    "annee": 2023,
+    "votes": 0
    }
   ]
  },
@@ -1102,6 +1120,18 @@
     "nom": "Detective: A Modern Crime Board Game – Case 6: Suburbia",
     "annee": 2018,
     "votes": 429
+   },
+   {
+    "bgg_id": 264414,
+    "nom": "Detective: A Modern Crime Board Game – Zahra Arvala / Mei Thompson",
+    "annee": 2018,
+    "votes": 68
+   },
+   {
+    "bgg_id": 289917,
+    "nom": "Detective: A Modern Crime Board Game – Stand-Alone Case: Natural Causes",
+    "annee": 2019,
+    "votes": 137
    }
   ]
  },
@@ -1400,96 +1430,46 @@
   "autres": []
  },
  "enigma": {
-  "bgg_id": 1294,
+  "bgg_id": 127312,
   "type": "boardgame",
-  "nom": "Clue",
+  "nom": "Enigma",
   "noms": [
-   "Clue",
-   "Clue Nostalgia Edition",
-   "Clue Signature Collection",
-   "Clue: Alfred Hitchcock Edition",
-   "Clue: Brooklyn Nine-Nine",
-   "Clue: Chilling Adventures of Sabrina",
-   "Clue: Giant Deluxe Edition",
-   "Clue: Juicy Couture",
-   "Clue: Murder at the Winery",
-   "Clue: Scooby-Doo! Where Are You?",
-   "Clue: The Classic Edition",
-   "Clue: The Simpsons",
-   "Cluedo",
-   "Cluedo Barcelona Edition",
-   "Cluedo Nostalgia Edition",
-   "Cluedo Premium Collection",
-   "Cluedo Signature Collection",
-   "Cluedo: Asterix und die Normannen",
-   "Cluedo: Bilbao Edition",
-   "Cluedo: Chi Ha Mangiato I Sofficini?",
-   "Cluedo: Detectives op reis!",
-   "Cluedo: Downton Abbey",
-   "Cluedo: Dracula",
-   "Cluedo: Edición Sevilla",
-   "Cluedo: El gran juego de detectives",
-   "Cluedo: English Heritage",
-   "Cluedo: FC Barcelona",
-   "Cluedo: Feyenoord Rotterdam",
-   "Cluedo: Le Bristol Paris",
-   "Cluedo: le jeu des grands détectives",
-   "Cluedo: Les Catacombes de Paris",
-   "Cluedo: Louvre",
-   "Cluedo: Meurtre au Louvre",
-   "Cluedo: Miss Fisher's Murder Mysteries Edition",
-   "Cluedo: München Edition",
-   "Cluedo: Sherlock Edition",
-   "Cluedo: The Mary Rose Edition",
-   "Cluedo: The Simpsons",
-   "Cluedo: The Tank Museum",
-   "Cluedo: The World of David Walliams",
-   "Cluedo: Velika detektivska igra",
-   "Cluedo: VfL Wolfsburg",
-   "Cluedo: Wien Edition",
-   "Cluedo: Μυστήριο στην Έπαυλη",
-   "Cluedo: Φόνος στην έπαυλη Τυδόρ",
-   "Cluedo?",
-   "Detective",
-   "O Detective Amador",
-   "Detectives",
-   "Detektyw",
-   "Detetive",
-   "Detetive: Os Simpsons",
    "Enigma",
-   "The Golden Girls Clue",
-   "House of Psychotic Women Mystery Game",
-   "Inchiesta Aperta",
-   "Mayk Hammer",
-   "A Night at the Lizzie Borden House",
-   "Original Cluedo?",
-   "Sospecha",
-   "Wer ist Meisterdetektiv?",
-   "Коломбо: Классическая детективная игра",
-   "הרמז",
-   "클루"
+   "에니그마"
   ],
-  "annee": 1949,
-  "image": "https://cf.geekdo-images.com/wNcbhLJGGjakYjjm1gV_kQ__original/img/Ji1MKh8gogtczoDecOi5D5yo9hQ=/0x0/filters:format(png)/pic7563466.png",
-  "miniature": "https://cf.geekdo-images.com/wNcbhLJGGjakYjjm1gV_kQ__small/img/yaeAeMVffkAZEjgYs0DvT4Zk2z0=/fit-in/200x150/filters:strip_icc()/pic7563466.png",
+  "annee": 2012,
+  "image": "https://cf.geekdo-images.com/KjwXYjbafwDFe7g-3mY3vg__original/img/N7AAvWS2Vh1yV9uU5hiUCwoRbIs=/0x0/filters:format(jpeg)/pic1939155.jpg",
+  "miniature": "https://cf.geekdo-images.com/KjwXYjbafwDFe7g-3mY3vg__small/img/Lfcj8gCZX1GKRn_dMVYhyjCSRxU=/fit-in/200x150/filters:strip_icc()/pic1939155.jpg",
   "joueurs": [
    2,
-   6
+   4
   ],
   "duree": [
    45,
    45
   ],
   "age": 8,
-  "poids": 1.64,
-  "votes": 23023,
-  "confiance": "sûr",
+  "poids": 2.06,
+  "votes": 970,
+  "confiance": "requête",
   "autres": [
    {
-    "bgg_id": 127312,
+    "bgg_id": 1294,
+    "nom": "Clue",
+    "annee": 1949,
+    "votes": 23023
+   },
+   {
+    "bgg_id": 9607,
     "nom": "Enigma",
-    "annee": 2012,
-    "votes": 970
+    "annee": 1988,
+    "votes": 56
+   },
+   {
+    "bgg_id": 158508,
+    "nom": "Enigma",
+    "annee": 2014,
+    "votes": 10
    },
    {
     "bgg_id": 285570,
@@ -1498,10 +1478,10 @@
     "votes": 262
    },
    {
-    "bgg_id": 9607,
-    "nom": "Enigma",
-    "annee": 1988,
-    "votes": 56
+    "bgg_id": 6991,
+    "nom": "Battle Words",
+    "annee": 1993,
+    "votes": 16
    }
   ]
  },
@@ -1569,7 +1549,53 @@
   "confiance": "sûr",
   "autres": []
  },
- "esquisse-8-joueurs": null,
+ "esquisse-8-joueurs": {
+  "bgg_id": 46213,
+  "type": "boardgame",
+  "nom": "Telestrations",
+  "noms": [
+   "Telestrations",
+   "Esquissé?",
+   "Huhupuheita",
+   "Huhupuheita 2.0",
+   "Interferencias",
+   "Képzavar",
+   "Passa o Desenho",
+   "Podaj dalej!",
+   "Pošli to dál",
+   "Ryktet går",
+   "Ryktet går 2.0",
+   "Sig det videre",
+   "Stille Post Extrem",
+   "TeleSketch",
+   "Telestrații",
+   "Telestrations El Original",
+   "Wat schets je me nou?!",
+   "Σκιτσομπερδέματα",
+   "Испорченный телефон",
+   "วาด วาด ทาย ทาย",
+   "テレストレーション",
+   "传情画意",
+   "傳情畫意",
+   "텔레스트레이션"
+  ],
+  "annee": 2009,
+  "image": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__original/img/SAMxnv21q2rwvViEOu2nti4H0Is=/0x0/filters:format(jpeg)/pic8855812.jpg",
+  "miniature": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__small/img/CcgassIExgVh2dwANVY_Srp6be0=/fit-in/200x150/filters:strip_icc()/pic8855812.jpg",
+  "joueurs": [
+   4,
+   8
+  ],
+  "duree": [
+   30,
+   30
+  ],
+  "age": 12,
+  "poids": 1.07,
+  "votes": 21366,
+  "confiance": "requête",
+  "autres": []
+ },
  "exploding-kittens-party-pack": {
   "bgg_id": 256804,
   "type": "boardgame",
@@ -1667,15 +1693,27 @@
   "autres": []
  },
  "five-tribes": {
-  "bgg_id": 167309,
-  "type": "boardgameexpansion",
-  "nom": "Five Tribes: Dhenim",
+  "bgg_id": 157354,
+  "type": "boardgame",
+  "nom": "Five Tribes: The Djinns of Naqala",
   "noms": [
-   "Five Tribes: Dhenim"
+   "Five Tribes: The Djinns of Naqala",
+   "Five Tribes: Die Dschinn von Naqala",
+   "Five Tribes: I Geni di Naqala",
+   "Five Tribes: Les Djinns de Naqala",
+   "Five Tribes: Los genios de Naqala",
+   "Five Tribes: Naquala dzsinnjei",
+   "Five Tribes: Os Gênios de Naqala",
+   "Pięć Klanów: Dżiny Naqali",
+   "П'ять Каст",
+   "Пять племён",
+   "ファイブ・トライブズ",
+   "五大部落",
+   "다섯 부족"
   ],
   "annee": 2014,
-  "image": "https://cf.geekdo-images.com/iUTsaD_zQ95lkATsoSjiHQ__original/img/jJ02nE1YTcf9fh1ycRnJAImf8QU=/0x0/filters:format(jpeg)/pic2262914.jpg",
-  "miniature": "https://cf.geekdo-images.com/iUTsaD_zQ95lkATsoSjiHQ__small/img/eGsLXsIqAaa9rUHdJ99gX07kzTw=/fit-in/200x150/filters:strip_icc()/pic2262914.jpg",
+  "image": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__original/img/PS9HXrThM8Pepbd-cuA1tX8KCYU=/0x0/filters:format(jpeg)/pic2055255.jpg",
+  "miniature": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__small/img/I6KVJlQgS1GfWDPSWAFNqce4Cgc=/fit-in/200x150/filters:strip_icc()/pic2055255.jpg",
   "joueurs": [
    2,
    4
@@ -1685,29 +1723,10 @@
    80
   ],
   "age": 13,
-  "poids": 2.17,
-  "votes": 615,
-  "confiance": "probable",
-  "autres": [
-   {
-    "bgg_id": 176234,
-    "nom": "Five Tribes: Wilwit",
-    "annee": 2015,
-    "votes": 391
-   },
-   {
-    "bgg_id": 157354,
-    "nom": "Five Tribes: The Djinns of Naqala",
-    "annee": 2014,
-    "votes": 46090
-   },
-   {
-    "bgg_id": 220551,
-    "nom": "Five Tribes: Galbells",
-    "annee": 2017,
-    "votes": 145
-   }
-  ]
+  "poids": 2.84,
+  "votes": 46090,
+  "confiance": "forcé",
+  "autres": []
  },
  "flip-7": {
   "bgg_id": 420087,
@@ -2148,6 +2167,24 @@
     "nom": "Harry Potter: Hogwarts Battle – Defence Against the Dark Arts",
     "annee": 2019,
     "votes": 3052
+   },
+   {
+    "bgg_id": 215820,
+    "nom": "Harry Potter: Hogwarts Battle – Ally: Seamus Finnigan",
+    "annee": 2016,
+    "votes": 125
+   },
+   {
+    "bgg_id": 216012,
+    "nom": "Harry Potter: Hogwarts Battle – Item: Basilisk Fang",
+    "annee": 2016,
+    "votes": 145
+   },
+   {
+    "bgg_id": 215123,
+    "nom": "Harry Potter: Hogwarts Battle – Spell: Eye of Rabbit, Harp String Hum, Turn This Water Into Rum!",
+    "annee": 2016,
+    "votes": 118
    }
   ]
  },
@@ -2186,77 +2223,49 @@
   "autres": []
  },
  "hit": {
-  "bgg_id": 590,
+  "bgg_id": 339214,
   "type": "boardgame",
-  "nom": "Mille Bornes",
+  "nom": "Fruit Fight",
   "noms": [
-   "Mille Bornes",
-   "1000 Bornes",
-   "1000 Bornes",
-   "1000 HITOS",
-   "1000 Kilométer",
-   "1000 Kilometer",
-   "1000 Kilometers",
-   "1000 Kilómetros",
-   "1000 km",
-   "1000 km Mariokart",
-   "1000 KM: Juego de mesa",
-   "1000 Meilen",
-   "1000 Miles",
-   "1000 Millas",
-   "1000 Χιλιόμετρα",
-   "1000km Mariokart World",
-   "El As de la Carretera",
-   "Fast and Furious",
-   "Michael Schumacher Formel 1: Gib Gas!",
-   "Mil Kilómetros: Fun & Speed",
-   "Mil Millas",
-   "Mille Bornes Green",
-   "Mille Bornes Tintin",
-   "Mille Bornes: Sur un Plateau",
-   "Millemiglia",
-   "Routes du Monde",
-   "Ruta",
-   "La Ruta del Fantasma",
-   "Speed 1200km",
-   "Super Race: 1000 Kilometer",
-   "Super Race: Cars 2",
-   "Αγώνας: 1.000 χλμ.",
-   "ミール・ボーンズ"
+   "Fruit Fight",
+   "Abgestaubt!",
+   "Bichos",
+   "Borbotos",
+   "Gluty",
+   "HIT!",
+   "No Mercy",
+   "Pelusas",
+   "Procioni in cassa 4!",
+   "だるまあつめ",
+   "노 머시"
   ],
-  "annee": 1954,
-  "image": "https://cf.geekdo-images.com/kzLZY_DHTh-hBcqXP34a5w__original/img/v5fEmVXDcDomVNhd9O02bGsVskI=/0x0/filters:format(jpeg)/pic4330533.jpg",
-  "miniature": "https://cf.geekdo-images.com/kzLZY_DHTh-hBcqXP34a5w__small/img/82b4hCqE8tTLkwexnLrp3ubGU_c=/fit-in/200x150/filters:strip_icc()/pic4330533.jpg",
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/vUJSxLip7ZQiYMu0PEuCWg__original/img/tqxvSh1E9d4bpdE8YOOfY07KnFQ=/0x0/filters:format(png)/pic9930718.png",
+  "miniature": "https://cf.geekdo-images.com/vUJSxLip7ZQiYMu0PEuCWg__small/img/1GLeZGA1yccNd1Ej26MgI3hhr8M=/fit-in/200x150/filters:strip_icc()/pic9930718.png",
   "joueurs": [
    2,
-   6
+   5
   ],
   "duree": [
-   45,
-   45
+   20,
+   20
   ],
   "age": 8,
-  "poids": 1.25,
-  "votes": 9188,
-  "confiance": "douteux",
+  "poids": 1.02,
+  "votes": 3137,
+  "confiance": "requête",
   "autres": [
    {
-    "bgg_id": 11749,
-    "nom": "My First Board Games",
-    "annee": 1995,
-    "votes": 14
+    "bgg_id": 278903,
+    "nom": "HIT!",
+    "annee": 2019,
+    "votes": 42
    },
    {
-    "bgg_id": 39180,
-    "nom": "Wordquest",
-    "annee": 2009,
-    "votes": 209
-   },
-   {
-    "bgg_id": 2487,
-    "nom": "Why",
-    "annee": 1958,
-    "votes": 119
+    "bgg_id": 325382,
+    "nom": "Family Inc.",
+    "annee": 2021,
+    "votes": 462
    }
   ]
  },
@@ -2425,6 +2434,24 @@
     "nom": "Isle of Skye: From Chieftain to King – Brettspiel Adventskalender 2015 Promo Tiles",
     "annee": 2015,
     "votes": 144
+   },
+   {
+    "bgg_id": 211116,
+    "nom": "Isle of Skye: From Chieftain to King – Themed Tiles",
+    "annee": 2016,
+    "votes": 267
+   },
+   {
+    "bgg_id": 238470,
+    "nom": "Isle of Skye: From Chieftain to King – Tunnelplättchen",
+    "annee": 2017,
+    "votes": 182
+   },
+   {
+    "bgg_id": 211945,
+    "nom": "Isle of Skye: From Chieftain to King – Adjacency Scrolls",
+    "annee": 2016,
+    "votes": 196
    }
   ]
  },
@@ -2725,6 +2752,12 @@
     "nom": "Kronologic: Paris 1920 – L'Invité Mystère",
     "annee": 2025,
     "votes": 13
+   },
+   {
+    "bgg_id": 435421,
+    "nom": "Kronologic: Paris 1920 – Panic at the Opera & The Cursed Lovers",
+    "annee": 2024,
+    "votes": 51
    }
   ]
  },
@@ -2862,16 +2895,28 @@
     "votes": 507
    },
    {
-    "bgg_id": 24949,
-    "nom": "Vegas",
-    "annee": 1985,
-    "votes": 5
-   },
-   {
     "bgg_id": 40356,
     "nom": "Las Vegas",
     "annee": 0,
     "votes": 3
+   },
+   {
+    "bgg_id": 24588,
+    "nom": "Las Vegas",
+    "annee": 1983,
+    "votes": 2
+   },
+   {
+    "bgg_id": 57533,
+    "nom": "Las Vegas",
+    "annee": 0,
+    "votes": 2
+   },
+   {
+    "bgg_id": 24949,
+    "nom": "Vegas",
+    "annee": 1985,
+    "votes": 5
    }
   ]
  },
@@ -3200,33 +3245,31 @@
   "autres": []
  },
  "llama-land": {
-  "bgg_id": 322039,
+  "bgg_id": 330038,
   "type": "boardgame",
-  "nom": "The Key: Sabotage at Lucky Llama Land",
+  "nom": "Llamaland",
   "noms": [
-   "The Key: Sabotage at Lucky Llama Land",
-   "The Key: Sabotage im Lucky Lama Land",
-   "The Key: Sabotage im Lucky Llama Land",
-   "The Key: Sabotage in Lucky Lama Land",
-   "The Key: Sabotages à Lucky Lama Land",
-   "The Key: Sabotaggio a Lucky Lama Land",
-   "The Key: Sabotaje en el Parque de Atracciones"
+   "Llamaland",
+   "Lámák Földje",
+   "Lamaland",
+   "ラ・ラマ・ランド",
+   "라마랜드"
   ],
-  "annee": 2020,
-  "image": "https://cf.geekdo-images.com/Qo1Vz3qOdn-fgjLOacKDGg__original/img/viuZMlGIiCcirSH70l8qkDcGgwk=/0x0/filters:format(jpeg)/pic5714501.jpg",
-  "miniature": "https://cf.geekdo-images.com/Qo1Vz3qOdn-fgjLOacKDGg__small/img/jMn-dBR61lcKl4Qb7MXfynlTKCg=/fit-in/200x150/filters:strip_icc()/pic5714501.jpg",
+  "annee": 2021,
+  "image": "https://cf.geekdo-images.com/SZS3cUukT7DFA04aNMjD5A__original/img/916JpcDbN66156QkN2AcBNZnOY4=/0x0/filters:format(jpeg)/pic6036704.jpg",
+  "miniature": "https://cf.geekdo-images.com/SZS3cUukT7DFA04aNMjD5A__small/img/2nYAiUDGDP8x_2kXhBYUaMsQ7ZI=/fit-in/200x150/filters:strip_icc()/pic6036704.jpg",
   "joueurs": [
-   1,
+   2,
    4
   ],
   "duree": [
-   20,
-   20
+   45,
+   45
   ],
-  "age": 8,
-  "poids": 1.8,
-  "votes": 437,
-  "confiance": "douteux",
+  "age": 10,
+  "poids": 2.01,
+  "votes": 2855,
+  "confiance": "requête",
   "autres": []
  },
  "loading": {
@@ -3342,7 +3385,49 @@
   "confiance": "sûr",
   "autres": []
  },
- "loups-garous-pour-une-nuit": null,
+ "loups-garous-pour-une-nuit": {
+  "bgg_id": 147949,
+  "type": "boardgame",
+  "nom": "One Night Ultimate Werewolf",
+  "noms": [
+   "One Night Ultimate Werewolf",
+   "1 Nacht Weerwolven & Waaghalzen",
+   "๑ คืนปริศนาเกมล่ามนุษย์หมาป่า",
+   "Licántropo",
+   "Loup Garou pour Une Nuit",
+   "Una Nit: L'Home Llop",
+   "Una Noche: El Hombre Lobo",
+   "One Night Ultimate Werewolf: ΛΥΚΑΝΘΡΩΠΟΣ ΓΙΑ ΜΙΑ ΝΥΧΤΑ",
+   "A rettegés éjszakája: Vérfarkas",
+   "Vlkodlaci za úplňku",
+   "Vollmondnacht: Werwölfe",
+   "Weerwolven 1 Nacht",
+   "Werwölfe: Vollmondnacht",
+   "Wilkołaki",
+   "Wilkołaki: Pełnia księżyca",
+   "Однажды ночью: Оборотни",
+   "Остання ніч: Перевертні",
+   "איש זאב ללילה אחד",
+   "一夜終極狼人",
+   "한밤의 늑대인간"
+  ],
+  "annee": 2014,
+  "image": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__original/img/eOxUlbCuix0lOjuyBYpjtIXVihc=/0x0/filters:format(png)/pic8783294.png",
+  "miniature": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__small/img/viW0s_SZmeEo53dKbM84WbVjIaY=/fit-in/200x150/filters:strip_icc()/pic8783294.png",
+  "joueurs": [
+   3,
+   10
+  ],
+  "duree": [
+   10,
+   10
+  ],
+  "age": 8,
+  "poids": 1.38,
+  "votes": 31729,
+  "confiance": "forcé",
+  "autres": []
+ },
  "love-letter": {
   "bgg_id": 129622,
   "type": "boardgame",
@@ -3538,6 +3623,24 @@
     "nom": "MicroMacro: Crime City – Full House: Another Bank Robbery",
     "annee": 2021,
     "votes": 91
+   },
+   {
+    "bgg_id": 400114,
+    "nom": "MicroMacro: Crime City – Bonus Box",
+    "annee": 2023,
+    "votes": 272
+   },
+   {
+    "bgg_id": 372511,
+    "nom": "MicroMacro: Crime City – All In: In Hot Pursuit of the Bank Robbers",
+    "annee": 2022,
+    "votes": 38
+   },
+   {
+    "bgg_id": 430886,
+    "nom": "MicroMacro Jigsaw: Funfair",
+    "annee": 2024,
+    "votes": 36
    }
   ]
  },
@@ -3935,6 +4038,24 @@
     "nom": "First Giants",
     "annee": 2026,
     "votes": 998
+   },
+   {
+    "bgg_id": 19630,
+    "nom": "Bone Wars: The Game of Ruthless Paleontology",
+    "annee": 2005,
+    "votes": 84
+   },
+   {
+    "bgg_id": 377639,
+    "nom": "Chamber of Wonders: Paleontologists Club KS Promo",
+    "annee": 2022,
+    "votes": 10
+   },
+   {
+    "bgg_id": 355616,
+    "nom": "Jurassic Parts: Paleo-Journalist Promo Card",
+    "annee": 2022,
+    "votes": 2
    }
   ]
  },
@@ -4299,47 +4420,29 @@
   "autres": []
  },
  "revelations": {
-  "bgg_id": 92098,
+  "bgg_id": 269072,
   "type": "boardgame",
-  "nom": "Revelations",
+  "nom": "Feelinks Revelations",
   "noms": [
-   "Revelations"
+   "Feelinks Revelations",
+   "同感-悄悄話"
   ],
-  "annee": 0,
-  "image": "https://cf.geekdo-images.com/XeuenBUXNbOG8WrbWrVLUg__original/img/F8WoOrOr9EQKRsSuaNM_6B2tNLs=/0x0/filters:format(jpeg)/pic963207.jpg",
-  "miniature": "https://cf.geekdo-images.com/XeuenBUXNbOG8WrbWrVLUg__small/img/v9bianJNnyX_IOKcuVRR-XxsZSg=/fit-in/200x150/filters:strip_icc()/pic963207.jpg",
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/TBeAq-F3-A-JRef7Wg5zeg__original/img/J-FFF46YhtFY7V9pMauLjuKFvVM=/0x0/filters:format(jpeg)/pic4870251.jpg",
+  "miniature": "https://cf.geekdo-images.com/TBeAq-F3-A-JRef7Wg5zeg__small/img/zG9ah3ElcKFdjQKRUWe16KCGXBY=/fit-in/200x150/filters:strip_icc()/pic4870251.jpg",
   "joueurs": [
-   5,
-   10
+   2,
+   8
   ],
   "duree": [
-   0,
-   0
+   30,
+   30
   ],
-  "age": 18,
+  "age": 16,
   "poids": 1.0,
-  "votes": 8,
-  "confiance": "probable",
-  "autres": [
-   {
-    "bgg_id": 205761,
-    "nom": "Dixit: Revelations",
-    "annee": 2016,
-    "votes": 2305
-   },
-   {
-    "bgg_id": 269072,
-    "nom": "Feelinks Revelations",
-    "annee": 2019,
-    "votes": 89
-   },
-   {
-    "bgg_id": 284695,
-    "nom": "Legendary: A Marvel Deck Building Game – Revelations",
-    "annee": 2019,
-    "votes": 547
-   }
-  ]
+  "votes": 89,
+  "confiance": "forcé",
+  "autres": []
  },
  "ricochet-a-la-poursuite-du-comte-courant": {
   "bgg_id": 319604,
@@ -4393,7 +4496,33 @@
   "confiance": "sûr",
   "autres": []
  },
- "romeo-et-juliette": null,
+ "romeo-et-juliette": {
+  "bgg_id": 287638,
+  "type": "boardgame",
+  "nom": "Roméo & Juliette",
+  "noms": [
+   "Roméo & Juliette",
+   "Romeo e Giulietta",
+   "Romeo und Julia",
+   "Romeo y Julieta"
+  ],
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/xtyJIUyRammqfDqU2wPsTw__original/img/qykKhh4EZOT-yua8htbEGIpOjP0=/0x0/filters:format(jpeg)/pic5188323.jpg",
+  "miniature": "https://cf.geekdo-images.com/xtyJIUyRammqfDqU2wPsTw__small/img/3z4ugE0UzoWBX0lxuJIfywFKJ0s=/fit-in/200x150/filters:strip_icc()/pic5188323.jpg",
+  "joueurs": [
+   2,
+   2
+  ],
+  "duree": [
+   10,
+   35
+  ],
+  "age": 12,
+  "poids": 2.67,
+  "votes": 590,
+  "confiance": "requête",
+  "autres": []
+ },
  "root": {
   "bgg_id": 237182,
   "type": "boardgame",
@@ -5123,7 +5252,38 @@
   "confiance": "sûr",
   "autres": []
  },
- "sur-une-echelle-de-1-a-t-rex": null,
+ "sur-une-echelle-de-1-a-t-rex": {
+  "bgg_id": 289018,
+  "type": "boardgame",
+  "nom": "On a Scale of One to T-Rex",
+  "noms": [
+   "On a Scale of One to T-Rex",
+   "Auf einer Skala von Eins bis T-Rex",
+   "En Una Escala de 1 a T-Rex",
+   "Nagyon T-Rex!",
+   "Su Una Scala da 1 a T-Rex",
+   "Sur une échelle de un à T-Rex",
+   "По шкале от одного до Тирекса",
+   "アクションスケール：一から獣まで",
+   "裝龍作啞"
+  ],
+  "annee": 2019,
+  "image": "https://cf.geekdo-images.com/9qbxsnp1CWpI6OUiV1cL2w__original/img/L_64t52CFZDFXOAgWeypRNu2SOY=/0x0/filters:format(jpeg)/pic4960288.jpg",
+  "miniature": "https://cf.geekdo-images.com/9qbxsnp1CWpI6OUiV1cL2w__small/img/f9eYtnLr5ojiemZAefdT6qR10Xk=/fit-in/200x150/filters:strip_icc()/pic4960288.jpg",
+  "joueurs": [
+   2,
+   8
+  ],
+  "duree": [
+   15,
+   15
+  ],
+  "age": 7,
+  "poids": 1.0,
+  "votes": 715,
+  "confiance": "forcé",
+  "autres": []
+ },
  "sushi-go": {
   "bgg_id": 133473,
   "type": "boardgame",
@@ -5347,6 +5507,24 @@
     "nom": "Baby Crews",
     "annee": 2019,
     "votes": 20
+   },
+   {
+    "bgg_id": 215884,
+    "nom": "Batman Miniature Game: Bane Crew",
+    "annee": 0,
+    "votes": 0
+   },
+   {
+    "bgg_id": 215319,
+    "nom": "Batman Miniature Game: Joker's Crew",
+    "annee": 2012,
+    "votes": 3
+   },
+   {
+    "bgg_id": 291402,
+    "nom": "Aeronautica Imperialis: Crew Cards",
+    "annee": 2019,
+    "votes": 2
    }
   ]
  },
@@ -5539,49 +5717,33 @@
   "autres": []
  },
  "trek-12": {
-  "bgg_id": 344415,
+  "bgg_id": 303672,
   "type": "boardgame",
-  "nom": "Trek 12: Amazonia",
+  "nom": "Trek 12: Himalaya",
   "noms": [
-   "Trek 12: Amazonia",
-   "Trek 12: Amazonas",
-   "Trek 12: Amazonie"
+   "Trek 12: Himalaya",
+   "Trek 12: Himalaja",
+   "Trek 12: Himalaje",
+   "Трек 12: Гималаи",
+   "トレック12",
+   "트레킹 12"
   ],
-  "annee": 2021,
-  "image": "https://cf.geekdo-images.com/kGfg7rjLbZaTFQpogAFr2Q__original/img/AukmvloTEk0-S5OPsHLnuGomNyI=/0x0/filters:format(png)/pic6330955.png",
-  "miniature": "https://cf.geekdo-images.com/kGfg7rjLbZaTFQpogAFr2Q__small/img/f6cNfkEXMuCr2hLTlRwTw_fzlQA=/fit-in/200x150/filters:strip_icc()/pic6330955.png",
+  "annee": 2020,
+  "image": "https://cf.geekdo-images.com/Dk-J77g7K25I1uepIUbLCg__original/img/fAp_kut60aWFl1QIkehGBJiLLmk=/0x0/filters:format(png)/pic6671262.png",
+  "miniature": "https://cf.geekdo-images.com/Dk-J77g7K25I1uepIUbLCg__small/img/SLsXvENZs0NL79-vcXHOKtqBJBY=/fit-in/200x150/filters:strip_icc()/pic6671262.png",
   "joueurs": [
    1,
    50
   ],
   "duree": [
    15,
-   15
+   30
   ],
   "age": 8,
-  "poids": 1.46,
-  "votes": 538,
-  "confiance": "douteux",
-  "autres": [
-   {
-    "bgg_id": 368006,
-    "nom": "Trek 12: ArchéoTREK",
-    "annee": 2021,
-    "votes": 5
-   },
-   {
-    "bgg_id": 325908,
-    "nom": "Trek 12: Base Camp 1",
-    "annee": 2020,
-    "votes": 26
-   },
-   {
-    "bgg_id": 323881,
-    "nom": "Trek 12: At Home – Semaine 1",
-    "annee": 2020,
-    "votes": 56
-   }
-  ]
+  "poids": 1.45,
+  "votes": 3077,
+  "confiance": "requête",
+  "autres": []
  },
  "tres-fute": {
   "bgg_id": 244522,
@@ -5636,6 +5798,18 @@
     "nom": "Ganz schön clever: Deluxe",
     "annee": 2023,
     "votes": 211
+   },
+   {
+    "bgg_id": 269210,
+    "nom": "Twice as Clever!",
+    "annee": 2019,
+    "votes": 10523
+   },
+   {
+    "bgg_id": 316546,
+    "nom": "Clever Cubed",
+    "annee": 2020,
+    "votes": 4114
    }
   ]
  },
@@ -5688,6 +5862,24 @@
     "nom": "Trio",
     "annee": 1994,
     "votes": 1
+   },
+   {
+    "bgg_id": 24950,
+    "nom": "Trio",
+    "annee": 1980,
+    "votes": 0
+   },
+   {
+    "bgg_id": 156206,
+    "nom": "Trio",
+    "annee": 1917,
+    "votes": 0
+   },
+   {
+    "bgg_id": 416662,
+    "nom": "Trio",
+    "annee": 1930,
+    "votes": 0
    }
   ]
  },
@@ -5734,6 +5926,24 @@
     "nom": "TTMC?: Tu te mets combien? – Access",
     "annee": 2024,
     "votes": 0
+   },
+   {
+    "bgg_id": 279742,
+    "nom": "TTMC Tu te mets combien: la Carte Goodie",
+    "annee": 2019,
+    "votes": 4
+   },
+   {
+    "bgg_id": 465907,
+    "nom": "TTMC: Tu te mets combien en Martinique ?",
+    "annee": 0,
+    "votes": 0
+   },
+   {
+    "bgg_id": 432406,
+    "nom": "TTMC: Tu te mets combien? – Bonne Bouffe avec Marmiton",
+    "annee": 2024,
+    "votes": 10
    }
   ]
  },
@@ -5795,49 +6005,51 @@
   "autres": []
  },
  "unlock": {
-  "bgg_id": 312267,
+  "bgg_id": 228867,
   "type": "boardgame",
-  "nom": "Star Wars: Unlock!",
+  "nom": "Unlock!: Mystery Adventures",
   "noms": [
-   "Star Wars: Unlock!",
-   "Star Wars: Escape Game",
-   "Unlock!: Star Wars",
-   "Unlock!: Star Wars – Das Escape-Spiel",
-   "大搜查：星球大战"
+   "Unlock!: Mystery Adventures",
+   "Unlock 2: Rejtélyes kalandok",
+   "Unlock! Mysterieuze Avonturen",
+   "Unlock! Mysterieze Avonturen",
+   "アンロック！ ミステリーアドベンチャー",
+   "大搜查! 神秘冒險",
+   "언락 2"
   ],
-  "annee": 2020,
-  "image": "https://cf.geekdo-images.com/KTa-65f1B6P4OoFg7B5qzg__original/img/u2aLHmnn49c2NxmO04MGmwnBVUM=/0x0/filters:format(jpeg)/pic5759223.jpg",
-  "miniature": "https://cf.geekdo-images.com/KTa-65f1B6P4OoFg7B5qzg__small/img/GpdRbj0cKji9QTf5OoHXfzYBTQg=/fit-in/200x150/filters:strip_icc()/pic5759223.jpg",
+  "annee": 2017,
+  "image": "https://cf.geekdo-images.com/GeFlXKbZORHBWca3Sl8tSQ__original/img/2cinzeClI1xwX9eyc4j7Kr_V88U=/0x0/filters:format(jpeg)/pic3588255.jpg",
+  "miniature": "https://cf.geekdo-images.com/GeFlXKbZORHBWca3Sl8tSQ__small/img/NnKhfRNB30Yal6Terjm_hNndvK0=/fit-in/200x150/filters:strip_icc()/pic3588255.jpg",
   "joueurs": [
    1,
    6
   ],
   "duree": [
-   60,
-   60
+   45,
+   75
   ],
   "age": 10,
-  "poids": 1.88,
-  "votes": 3566,
-  "confiance": "douteux",
+  "poids": 2.12,
+  "votes": 4269,
+  "confiance": "requête",
   "autres": [
    {
-    "bgg_id": 2310,
-    "nom": "Club Unlock",
-    "annee": 1990,
-    "votes": 209
+    "bgg_id": 230303,
+    "nom": "Unlock!: Mystery Adventures – The House on the Hill",
+    "annee": 2017,
+    "votes": 2253
    },
    {
-    "bgg_id": 456193,
-    "nom": "My First Unlock!: Duck Stories",
-    "annee": 2025,
-    "votes": 16
+    "bgg_id": 230304,
+    "nom": "Unlock!: Mystery Adventures – The Nautilus' Traps",
+    "annee": 2017,
+    "votes": 2208
    },
    {
-    "bgg_id": 403061,
-    "nom": "Unlock! Epic Adventures: Die sieben Prüfungen des Drachen",
-    "annee": 2020,
-    "votes": 81
+    "bgg_id": 230305,
+    "nom": "Unlock!: Mystery Adventures – The Tonipal's Treasure",
+    "annee": 2017,
+    "votes": 2106
    }
   ]
  },
@@ -5909,50 +6121,31 @@
   ]
  },
  "villainous": {
-  "bgg_id": 284760,
+  "bgg_id": 256382,
   "type": "boardgame",
-  "nom": "Disney Villainous: Evil Comes Prepared",
+  "nom": "Disney Villainous: The Worst Takes it All",
   "noms": [
-   "Disney Villainous: Evil Comes Prepared",
-   "Disney Villainous: Das Böse schläft nie",
-   "Disney Villainous: La fin est proche !",
-   "ディズニー・ヴィランズ：悪者は用意周到"
+   "Disney Villainous: The Worst Takes it All",
+   "Disney Villainous: Böse Miene zum guten Spiel!",
+   "Disney Villainous: Quel méchant sommeille en vous?",
+   "ディズニー・ヴィランズ"
   ],
-  "annee": 2019,
-  "image": "https://cf.geekdo-images.com/iEfri2p4Vqh6QFIxc5IlCg__original/img/it21m6c_rGzW6-K8aGDtbDswGAk=/0x0/filters:format(jpeg)/pic4849477.jpg",
-  "miniature": "https://cf.geekdo-images.com/iEfri2p4Vqh6QFIxc5IlCg__small/img/9xcLYtvW_gKIQV1s0XPm7kkclhw=/fit-in/200x150/filters:strip_icc()/pic4849477.jpg",
+  "annee": 2018,
+  "image": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__original/img/XHykA7cqZ0F4tYiKXw095TvHRno=/0x0/filters:format(jpeg)/pic4216110.jpg",
+  "miniature": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__small/img/8tU6KCVSI5dlcibYTT6mq3K9ljk=/fit-in/200x150/filters:strip_icc()/pic4216110.jpg",
   "joueurs": [
    2,
-   3
+   6
   ],
   "duree": [
-   40,
-   60
+   45,
+   120
   ],
   "age": 10,
-  "poids": 2.31,
-  "votes": 5150,
-  "confiance": "douteux",
-  "autres": [
-   {
-    "bgg_id": 331050,
-    "nom": "Disney Villainous: Despicable Plots",
-    "annee": 2021,
-    "votes": 2375
-   },
-   {
-    "bgg_id": 391561,
-    "nom": "Disney Villainous: Introduction to Evil",
-    "annee": 2023,
-    "votes": 529
-   },
-   {
-    "bgg_id": 352764,
-    "nom": "Disney Villainous: Bigger and Badder",
-    "annee": 2022,
-    "votes": 1596
-   }
-  ]
+  "poids": 2.48,
+  "votes": 23485,
+  "confiance": "forcé",
+  "autres": []
  },
  "visite-royale": {
   "bgg_id": 22245,
