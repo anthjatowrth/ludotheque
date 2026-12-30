@@ -1,0 +1,26 @@
+name: Synchro BoardGameGeek
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [data/bgg_ids.json, scripts/bgg_sync.py]
+permissions:
+  contents: write
+concurrency: bgg-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Interroger l'API BGG
+        env:
+          BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
+        run: python3 scripts/bgg_sync.py
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add data/bgg.json data/bgg_report.md
+          git diff --cached --quiet || git commit -m "Synchro BoardGameGeek"
+          git push
