@@ -60,7 +60,7 @@ def sitemap_urls(site):
         locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", data.decode("utf-8", "ignore"))
         for l in locs:
             l = html.unescape(l)
-            if re.search(r"\.xml(\.gz)?($|\?)", l):
+            if re.search(r"\.xml(\.gz)?($|\?)", l) or "sitemap" in l.lower():
                 if not re.search(r"(image|video|author|tag|categor|attachment|media)", l): todo.append(l)
             else:
                 pages.append(l)
@@ -102,7 +102,7 @@ def images(page_html, page_url):
     out, vus = [], set()
     for c in cands:
         u = urllib.parse.urljoin(page_url, html.unescape(c))
-        u = re.sub(r"-(small|medium|home|cart|thickbox|default|category)_default", "-large_default", u)
+        u = re.sub(r"-(small|medium|home|cart|thickbox|default|category|product)_default", "-large_default", u)
         if BAD.search(u): continue
         if re.search(r"-(\d{2,3})x(\d{2,3})\.(jpe?g|png|webp)", u): continue  # vignettes WordPress
         cle = re.sub(r"(-\d+x\d+|-scaled|_\d+x\d+)", "", urllib.parse.urlparse(u).path.lower())
