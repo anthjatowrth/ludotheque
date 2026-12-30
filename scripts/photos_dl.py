@@ -7,6 +7,8 @@ pour ne rien retélécharger. Une planche des nouveautés est écrite dans pilot
 import io, json, os, urllib.request
 from PIL import Image, ImageDraw
 
+os.makedirs("img/jeux", exist_ok=True)
+os.makedirs("pilote", exist_ok=True)
 src = json.load(open("data/photos_src.json", encoding="utf-8"))
 log = json.load(open("data/photos_log.json", encoding="utf-8")) if os.path.exists("data/photos_log.json") else {}
 nouveaux, erreurs = [], []
